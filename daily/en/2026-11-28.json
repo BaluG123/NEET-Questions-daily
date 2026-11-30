@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-28",
+  "language": "en",
+  "title": "Daily Dose — 28 Nov 2026",
+  "questions": [
+    {
+      "id": "daily_20261128_en_01",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "Kirchhoff's junction rule (first law) at a node in an electrical circuit is a statement of conservation of:",
+      "options": [
+        "Energy",
+        "Electric charge",
+        "Momentum",
+        "Electric potential"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At any junction the sum of currents entering equals the sum leaving, since charge can neither be created nor destroyed. Kirchhoff's second law (loop rule), by contrast, follows from conservation of energy.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_02",
+      "subject": "Physics",
+      "topic": "Ray Optics and Optical Instruments",
+      "question": "A convex lens forms a virtual, erect, and magnified image of an object when the object is placed:",
+      "options": [
+        "Beyond 2F",
+        "At 2F",
+        "Between F and the optical centre",
+        "At infinity"
+      ],
+      "correctAnswer": 2,
+      "explanation": "With the object inside the focal length, rays diverging from it cannot be made to converge after refraction, so they appear to meet on the same side, producing a magnified virtual image — this is exactly how a simple magnifying glass works.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 9: Ray Optics and Optical Instruments",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_03",
+      "subject": "Physics",
+      "topic": "Electromagnetic Induction",
+      "question": "A bar magnet is dropped, north pole first, through a horizontal copper ring. According to Lenz's law, the induced current in the ring as the magnet approaches will:",
+      "options": [
+        "Flow such that the ring's near face becomes a north pole, repelling the magnet",
+        "Flow such that the ring's near face becomes a south pole, attracting the magnet",
+        "Not flow at all, since copper is non-magnetic",
+        "Flow in a direction that has no effect on the magnet's motion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Lenz's law says the induced current opposes the very change producing it, so the ring repels the approaching magnet (and attracts it once it's moving away) — this is also why the falling magnet is slowed down, with some kinetic energy converted to heat.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 6: Electromagnetic Induction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_04",
+      "subject": "Chemistry",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "question": "On moving from left to right across a period in the periodic table, the atomic radius generally:",
+      "options": [
+        "Increases due to added shells",
+        "Decreases due to increasing effective nuclear charge",
+        "Remains constant",
+        "Increases then decreases randomly"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Electrons added across a period enter the same shell while the nuclear charge increases, so the effective pull on them grows and the atom shrinks. The trend reverses on moving down a group, where a new shell is added each time.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 3: Classification of Elements and Periodicity in Properties",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_05",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "In the Haber process, N2(g) + 3H2(g) ⇌ 2NH3(g), ΔH < 0. According to Le Chatelier's principle, raising the temperature of the reaction mixture will:",
+      "options": [
+        "Shift equilibrium forward, increasing ammonia yield",
+        "Shift equilibrium backward, decreasing ammonia yield",
+        "Have no effect on the equilibrium position",
+        "Increase both forward and backward rates equally so yield is unchanged"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since the forward reaction is exothermic, raising the temperature favours the endothermic reverse reaction, which is why industrial ammonia plants operate at a moderate ~700 K rather than very high temperature, trading some yield for a faster rate.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_06",
+      "subject": "Chemistry",
+      "topic": "d and f Block Elements",
+      "question": "Among the following lanthanide ions, the one expected to be colourless is:",
+      "options": [
+        "Ce³⁺ (4f¹)",
+        "Nd³⁺ (4f³)",
+        "Lu³⁺ (4f¹⁴)",
+        "Sm³⁺ (4f⁵)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Colour in lanthanide ions arises from f–f transitions, which need partially filled f orbitals; Lu³⁺ has a completely filled 4f¹⁴ configuration, so no such transition is possible and the ion is colourless, much like La³⁺ with an empty 4f⁰.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: d and f Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_07",
+      "subject": "Botany",
+      "topic": "Morphology of Flowering Plants",
+      "question": "The edible part of the onion that we commonly cook with is botanically a:",
+      "options": [
+        "Root tuber",
+        "Bulb formed of fleshy leaf bases",
+        "Fruit",
+        "Rhizome"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An onion bulb is a modified underground stem with a short disc-like stem bearing fleshy, overlapping leaf bases that store food — garlic and tulip bulbs are built on the same plan.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 5: Morphology of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_08",
+      "subject": "Botany",
+      "topic": "Respiration in Plants",
+      "question": "During anaerobic respiration in plant cells, pyruvic acid is typically converted into:",
+      "options": [
+        "Lactic acid only",
+        "Ethanol and carbon dioxide",
+        "Glucose and oxygen",
+        "Acetyl CoA and water"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Plant cells usually ferment pyruvate to ethanol and CO2 via pyruvate decarboxylase and alcohol dehydrogenase, unlike exercising animal muscle, which ferments it to lactic acid instead.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Respiration in Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_09",
+      "subject": "Zoology",
+      "topic": "Locomotion and Movement",
+      "question": "Softening of bones due to deficiency of Vitamin D in adults is known as:",
+      "options": [
+        "Rickets",
+        "Osteomalacia",
+        "Osteoporosis",
+        "Myasthenia gravis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Osteomalacia is the adult counterpart of rickets, which affects growing children; both arise from poor calcium and phosphate deposition in bone caused by low Vitamin D.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 20: Locomotion and Movement",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261128_en_10",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "A simple reflex action, such as withdrawing the hand on touching a hot object, is primarily integrated by the:",
+      "options": [
+        "Cerebrum",
+        "Spinal cord",
+        "Cerebellum",
+        "Hypothalamus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Reflex arcs route the signal through the spinal cord for a fast, involuntary response, reaching the brain only afterward — which is why we pull back before we consciously register the pain.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 21: Neural Control and Coordination",
+      "language": "en"
+    }
+  ]
+}
