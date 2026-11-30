@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-30",
+  "language": "en",
+  "title": "Daily Dose — 30 Nov 2026",
+  "questions": [
+    {
+      "id": "daily_20261130_en_01",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "According to Kepler's second law, a planet moving in an elliptical orbit around the Sun moves fastest when it is:",
+      "options": [
+        "At aphelion (farthest from the Sun)",
+        "At perihelion (closest to the Sun)",
+        "At the semi-latus rectum",
+        "Equally fast at all points of the orbit"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Kepler's second law says a planet sweeps out equal areas in equal time, so when it is closest to the Sun it must move fastest to sweep the same area as it does more slowly at its farthest point — Earth is actually slightly faster in January (near perihelion) than in July.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 8: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_02",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "Inside a long, tightly-wound solenoid carrying a steady current, the magnetic field is:",
+      "options": [
+        "Zero everywhere inside",
+        "Strongest near the two ends",
+        "Essentially uniform and parallel to the axis",
+        "Directly proportional to the distance from the axis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Like the field inside a toroid or between the plates of a capacitor, the solenoid's field lines run parallel to the axis and have nearly constant magnitude well away from the ends — this is what lets solenoids generate a controlled, uniform field for electromagnets and MRI machines.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 4: Moving Charges and Magnetism",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_03",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "A radioactive nuclide X decays to a stable nuclide Y with a half-life T. After a time equal to 3T, the fraction of the original sample of X remaining undecayed is:",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each half-life halves the remaining amount, so after three half-lives only (1/2)³ = 1/8 of the original radioactive nuclei survive, while 7/8 have already transformed into the daughter nuclide Y.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_04",
+      "subject": "Chemistry",
+      "topic": "Some Basic Concepts of Chemistry",
+      "question": "The number of moles of oxygen atoms present in 1 mole of CaCO3 is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "CaCO3 has the formula unit Ca, one C, and three O atoms, so one mole of CaCO3 contains exactly 3 moles of oxygen atoms — this kind of atom-counting from a formula is the basis of all stoichiometric calculations.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 1: Some Basic Concepts of Chemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_05",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "For a first-order reaction, a plot of ln[A] (natural log of reactant concentration) versus time t is:",
+      "options": [
+        "A straight line with positive slope",
+        "A straight line with negative slope equal to -k",
+        "A curve that bends upward",
+        "A horizontal straight line"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Integrating the first-order rate law gives ln[A] = ln[A]₀ − kt, so the plot is linear with slope −k; a straight line here is exactly how chemists confirm experimentally that a reaction is first order and extract its rate constant.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_06",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "In aqueous solution, the correct order of basicity among methylamine (1°), dimethylamine (2°), and trimethylamine (3°) is:",
+      "options": [
+        "Trimethylamine > Dimethylamine > Methylamine",
+        "Methylamine > Dimethylamine > Trimethylamine",
+        "Dimethylamine > Methylamine > Trimethylamine",
+        "All three have identical basicity in water"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Although the +I effect alone would predict 3° > 2° > 1°, in water the bulkier trimethylamine is harder to solvate and its conjugate acid is less stabilised by hydrogen bonding, so the actual order is 2° > 1° > 3° — a classic case where steric and solvation effects override simple inductive reasoning.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_07",
+      "subject": "Botany",
+      "topic": "Mineral Nutrition",
+      "question": "Which mineral element is a structural component at the centre of the chlorophyll molecule, whose deficiency causes interveinal chlorosis?",
+      "options": [
+        "Nitrogen",
+        "Magnesium",
+        "Potassium",
+        "Sulphur"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Magnesium sits at the centre of the chlorophyll molecule's porphyrin ring, so its deficiency shows up as yellowing between the leaf veins; being a mobile element, this chlorosis typically appears first in older leaves as magnesium is relocated to new growth.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 12: Mineral Nutrition",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_08",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "Which plant hormone is primarily responsible for apical dominance, where the growing shoot tip inhibits the growth of lateral buds?",
+      "options": [
+        "Cytokinin",
+        "Auxin",
+        "Gibberellin",
+        "Ethylene"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Auxin produced by the apical bud moves down and suppresses lateral bud growth, which is exactly why gardeners pinch off the growing tip of a plant — removing the auxin source lets the side branches grow out and makes the plant bushier.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Plant Growth and Development",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "Most of the carbon dioxide (about 70%) transported in human blood from tissues to the lungs is carried as:",
+      "options": [
+        "Dissolved CO2 in plasma",
+        "Carbamino-haemoglobin",
+        "Bicarbonate ions (HCO3−) in plasma",
+        "Carbonic acid in red blood cells"
+      ],
+      "correctAnswer": 2,
+      "explanation": "CO2 entering red blood cells is converted by carbonic anhydrase to carbonic acid, which dissociates into bicarbonate and H+; the bicarbonate diffuses out into plasma, making it by far the largest carrier of CO2 to the lungs, where the reaction reverses to release CO2 for exhalation.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 17: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261130_en_10",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Hyposecretion of insulin from the beta cells of the pancreatic islets of Langerhans results in a condition called:",
+      "options": [
+        "Cretinism",
+        "Diabetes mellitus",
+        "Acromegaly",
+        "Addison's disease"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Without enough insulin, cells cannot take up glucose efficiently, so blood glucose stays high and spills into urine — insulin's counterpart, glucagon, is secreted by the islets' alpha cells and raises blood glucose by promoting glycogen breakdown in the liver.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 22: Chemical Coordination and Integration",
+      "language": "en"
+    }
+  ]
+}
