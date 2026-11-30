@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-29",
+  "language": "en",
+  "title": "Daily Dose — 29 Nov 2026",
+  "questions": [
+    {
+      "id": "daily_20261129_en_01",
+      "subject": "Physics",
+      "topic": "Work, Energy and Power",
+      "question": "The work done by a centripetal force on a particle moving in uniform circular motion is:",
+      "options": [
+        "Positive",
+        "Negative",
+        "Zero",
+        "Infinite"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Centripetal force is always directed toward the centre, perpendicular to the instantaneous velocity, so it does no work — this is exactly why a satellite in a stable circular orbit neither speeds up nor slows down.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 6: Work, Energy and Power",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_02",
+      "subject": "Physics",
+      "topic": "Wave Optics",
+      "question": "In Young's double-slit experiment, if the distance between the slits and the screen is increased, the fringe width:",
+      "options": [
+        "Decreases",
+        "Increases",
+        "Remains unchanged",
+        "Becomes zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fringe width β = λD/d, so it grows linearly with the slit-to-screen distance D — doubling D doubles the spacing between bright and dark fringes, while using light of shorter wavelength narrows them again.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 10: Wave Optics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_03",
+      "subject": "Physics",
+      "topic": "Semiconductor Electronics",
+      "question": "In a p-n junction diode under reverse bias, the width of the depletion region:",
+      "options": [
+        "Decreases",
+        "Increases",
+        "Stays exactly the same",
+        "Becomes negative"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Reverse bias pulls majority carriers further away from the junction, widening the depletion region and raising its resistance, which is why only a tiny reverse saturation current flows until the diode eventually breaks down.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 14: Semiconductor Electronics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_04",
+      "subject": "Chemistry",
+      "topic": "States of Matter",
+      "question": "According to Boyle's law, at constant temperature, the pressure of a fixed mass of gas is:",
+      "options": [
+        "Directly proportional to its volume",
+        "Inversely proportional to its volume",
+        "Independent of its volume",
+        "Proportional to the square of its volume"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Boyle's law states PV = constant at fixed temperature, so compressing a gas to half its volume roughly doubles its pressure, a principle visible every time a bicycle pump gets stiffer to push near the end of a stroke.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: States of Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_05",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "In a Daniell cell (Zn | ZnSO4 || CuSO4 | Cu), oxidation occurs at the electrode made of:",
+      "options": [
+        "Copper, the cathode",
+        "Zinc, the anode",
+        "Copper, the anode",
+        "Zinc, the cathode"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Zinc, being more reactive, loses electrons to form Zn²⁺ at the anode, and those electrons travel through the external circuit to reduce Cu²⁺ to copper at the cathode — the standard convention 'anode oxidation, cathode reduction' applies in both galvanic and electrolytic cells.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_06",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "The IUPAC name of the complex [Co(NH3)5Cl]Cl2 is:",
+      "options": [
+        "Pentaamminecobalt(III) chloride",
+        "Pentaamminechloridocobalt(III) chloride",
+        "Pentaamminechloridocobalt(II) chloride",
+        "Chloropentaamminecobalt(II) chloride"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ligands are named alphabetically (ammine before chlorido) inside the complex ion, and since the two chloride counter-ions each carry -1 charge against one Cl⁻ ligand, cobalt must be in the +3 oxidation state to balance the overall charge.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_07",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "The organelle often called the 'powerhouse of the cell' because it generates most of the cell's ATP is the:",
+      "options": [
+        "Golgi apparatus",
+        "Mitochondrion",
+        "Ribosome",
+        "Lysosome"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mitochondria carry out oxidative phosphorylation on their inner membrane's cristae to produce ATP efficiently, and uniquely among organelles they contain their own circular DNA and ribosomes, hinting at their endosymbiotic bacterial origin.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_08",
+      "subject": "Botany",
+      "topic": "Transport in Plants",
+      "question": "The ascent of sap to the top of tall trees is best explained mainly by the:",
+      "options": [
+        "Root pressure theory alone",
+        "Cohesion-tension theory, driven by transpiration pull",
+        "Active pumping by xylem cells",
+        "Osmotic pressure of phloem sap"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Water molecules cohere to each other and adhere to the walls of narrow xylem vessels, so the pull created by water evaporating from leaves (transpiration) is transmitted all the way down as a continuous column, lifting water even to the crown of trees over 100 metres tall.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Transport in Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_09",
+      "subject": "Zoology",
+      "topic": "Digestion and Absorption",
+      "question": "The enzyme pepsin, which begins protein digestion in the stomach, works best in a medium that is:",
+      "options": [
+        "Strongly alkaline",
+        "Neutral",
+        "Strongly acidic",
+        "Independent of pH"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Gastric glands secrete hydrochloric acid that lowers stomach pH to around 1.5–2.5, the range in which pepsinogen is activated to pepsin and pepsin itself cleaves proteins most efficiently.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Digestion and Absorption",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261129_en_10",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "The SA node, which initiates and sets the rhythm of the heartbeat, is located in the wall of the:",
+      "options": [
+        "Left atrium",
+        "Right atrium",
+        "Left ventricle",
+        "Right ventricle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Because it generates impulses faster than any other cardiac tissue, the SA node is called the heart's natural pacemaker, and impulses from it spread through both atria before reaching the AV node to coordinate the ventricles.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Body Fluids and Circulation",
+      "language": "en"
+    }
+  ]
+}
