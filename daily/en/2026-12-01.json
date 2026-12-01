@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-01",
+  "language": "en",
+  "title": "Daily Dose — 1 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261201_en_01",
+      "subject": "Physics",
+      "topic": "Thermal Properties of Matter",
+      "question": "Absolute zero, the lowest temperature on the Kelvin scale, corresponds to:",
+      "options": [
+        "0 °C",
+        "-100 °C",
+        "-273.15 °C",
+        "-373.15 °C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A degree on the Kelvin scale is the same size as a degree Celsius, so T(K) = t(°C) + 273.15. At absolute zero the pressure of an ideal gas would fall to zero.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 10: Thermal Properties of Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_02",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "The mobility of a charge carrier in a conductor is defined as:",
+      "options": [
+        "Its drift velocity per unit electric field",
+        "Its charge per unit mass",
+        "The current per unit area",
+        "Its drift velocity per unit time"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mobility μ = v(d)/E, with the unit m² V⁻¹ s⁻¹. Electrons are lighter and so more mobile than holes, which is why n-type devices are generally faster than p-type ones.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_03",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "Two isolated charged conductors at different potentials are joined by a thin conducting wire. Charge flows between them until:",
+      "options": [
+        "Both carry equal charge",
+        "Both reach the same potential",
+        "Both have equal capacitance",
+        "Both become electrically neutral"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Potential difference, not charge, is what drives the flow. Since Q = CV, the conductor of larger capacitance ends up holding the larger charge, and some energy is always lost as heat in the wire.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 2: Electrostatic Potential and Capacitance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_04",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "Which of the following is a weak electrolyte in aqueous solution?",
+      "options": [
+        "NaCl",
+        "HCl",
+        "CH₃COOH",
+        "KOH"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Acetic acid ionises only partly, so an equilibrium exists between the molecules and the ions. NaCl, HCl and KOH are essentially completely ionised and are strong electrolytes.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_05",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "Nitrobenzene on reduction with tin and concentrated hydrochloric acid gives:",
+      "options": [
+        "Aniline",
+        "Phenol",
+        "Benzoic acid",
+        "Benzene diazonium chloride"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The nitro group is reduced to an amino group, which is the standard industrial route to aniline. Catalytic hydrogenation with H₂ and palladium does the same job more cleanly.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_06",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "A complex of the type MA₂B₂ shows cis and trans geometrical isomerism when it is square planar, but shows none when it is tetrahedral. The reason is that in a tetrahedron:",
+      "options": [
+        "All four positions are adjacent to one another, so no two ligands can be opposite",
+        "The ligands cannot bond to the metal",
+        "The metal has no d orbitals",
+        "The complex is always ionic"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In a square plane two ligands can sit either next to each other or directly across, giving cis and trans forms. In a tetrahedron every vertex is adjacent to every other, so only one arrangement exists.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_07",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "Cytoplasmic channels that pass through the cell walls and directly connect the cytoplasm of adjacent plant cells are called:",
+      "options": [
+        "Plasmodesmata",
+        "Pits",
+        "Microvilli",
+        "Desmosomes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Plasmodesmata let water, small solutes and even signalling molecules move from cell to cell without crossing the plasma membrane, which is the symplast route of transport.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_08",
+      "subject": "Botany",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "The ABO blood group system in humans illustrates both multiple allelism and codominance because:",
+      "options": [
+        "There is only one allele for the gene",
+        "The gene has three alleles, and I(A) and I(B) are both expressed together in group AB",
+        "Blood group is decided by the environment",
+        "Group O is dominant over A and B"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Three alleles exist in the population although any person carries only two, and in group AB neither allele masks the other, so both antigens appear on the red cells.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_09",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Thyroxine is often called a metabolic hormone because it:",
+      "options": [
+        "Regulates the basal metabolic rate of the body",
+        "Lowers blood calcium",
+        "Controls the menstrual cycle",
+        "Stimulates milk secretion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It also supports normal growth, red cell formation and the metabolism of carbohydrates, proteins and fats, which is why a thyroid disorder affects so many systems at once.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261201_en_10",
+      "subject": "Zoology",
+      "topic": "Structural Organisation in Animals",
+      "question": "The mouthparts of the cockroach Periplaneta are of the:",
+      "options": [
+        "Piercing and sucking type",
+        "Biting and chewing type",
+        "Sponging type",
+        "Siphoning type"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The labrum, mandibles, maxillae and labium together bite and grind solid food, which is why the cockroach is an omnivorous scavenger. Mosquitoes have the piercing and sucking type.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 7: Structural Organisation in Animals",
+      "language": "en"
+    }
+  ]
+}
