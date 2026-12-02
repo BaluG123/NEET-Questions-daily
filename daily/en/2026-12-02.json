@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-02",
+  "language": "en",
+  "title": "Daily Dose — 2 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261202_en_01",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "Which of the following is a correct property of the nuclear force that binds nucleons together?",
+      "options": [
+        "It is a long range force like gravitation",
+        "It is short range and charge independent, acting equally between protons and neutrons",
+        "It acts only between protons",
+        "It is weaker than the electrostatic force at nuclear distances"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The nuclear force acts only up to a few femtometres but within that range it is the strongest of all forces, which is how it overcomes the proton-proton repulsion and holds the nucleus together.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_02",
+      "subject": "Physics",
+      "topic": "Ray Optics and Optical Instruments",
+      "question": "For a spherical mirror, a negative value of the magnification m indicates that the image is:",
+      "options": [
+        "Virtual and erect",
+        "Real and inverted",
+        "Always magnified",
+        "Always diminished"
+      ],
+      "correctAnswer": 1,
+      "explanation": "With m = -v/u, a negative magnification means a real inverted image, while a positive value means a virtual erect one. The size of m, whether above or below 1, is a separate matter.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 9: Ray Optics and Optical Instruments",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_03",
+      "subject": "Physics",
+      "topic": "Oscillations",
+      "question": "A particle executes simple harmonic motion with amplitude A. Its kinetic energy equals its potential energy at a displacement of:",
+      "options": [
+        "A/2",
+        "A/√2",
+        "A",
+        "Zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "PE = ½mω²x² and KE = ½mω²(A² - x²). Setting them equal gives x² = A² - x², so x = A/√2, and at that point each holds exactly half the total energy.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 13: Oscillations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_04",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "The highest oxidation state shown by manganese in its compounds is:",
+      "options": [
+        "+2",
+        "+4",
+        "+6",
+        "+7"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Manganese has seven electrons available in 3d⁵ 4s², all of which take part in bonding in the permanganate ion. This is the highest oxidation state in the whole first transition series.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_05",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "The correct order of boiling points of the halomethanes is:",
+      "options": [
+        "CH₃F > CH₃Cl > CH₃Br > CH₃I",
+        "CH₃I > CH₃Br > CH₃Cl > CH₃F",
+        "CH₃Cl > CH₃I > CH₃Br > CH₃F",
+        "All have the same boiling point"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Boiling point rises with molecular size and mass, because the larger, more polarisable halogen gives stronger van der Waals forces. Note that this order is opposite to electronegativity.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_06",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "According to collision theory, only a very small fraction of the collisions between reactant molecules actually lead to a reaction. This is because an effective collision needs:",
+      "options": [
+        "Only a very high collision frequency",
+        "Both sufficient energy above the threshold and the correct mutual orientation of the molecules",
+        "Only the correct orientation, whatever the energy",
+        "Only the presence of a catalyst"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This is why the rate equation carries a probability or steric factor P alongside the collision frequency and the Arrhenius exponential. Energy alone is not enough if the molecules strike at the wrong angle.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_07",
+      "subject": "Botany",
+      "topic": "Microbes in Human Welfare",
+      "question": "Rhizobium is used as a biofertiliser because it:",
+      "options": [
+        "Kills soil pests",
+        "Fixes atmospheric nitrogen while living symbiotically in the root nodules of legumes",
+        "Dissolves rock phosphate",
+        "Makes the soil acidic"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The bacterium gets shelter and food from the plant and gives back usable nitrogen, which is why a legume crop is rotated with cereals to restore soil fertility.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 8: Microbes in Human Welfare",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_08",
+      "subject": "Botany",
+      "topic": "Cell Cycle and Cell Division",
+      "question": "The synaptonemal complex, which holds homologous chromosomes together in pairs, is formed during which sub-stage of prophase I?",
+      "options": [
+        "Leptotene",
+        "Zygotene",
+        "Diplotene",
+        "Diakinesis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Zygotene is the stage of synapsis, and the paired structure formed is called a bivalent or tetrad. Crossing over follows in pachytene, once the pairing is complete.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 10: Cell Cycle and Cell Division",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "Oxygen moves from the alveoli into the blood by simple diffusion because:",
+      "options": [
+        "It is actively pumped across the alveolar wall",
+        "The partial pressure of oxygen is much higher in the alveoli (about 104 mm Hg) than in the deoxygenated blood (about 40 mm Hg)",
+        "Carbon dioxide pushes it across",
+        "The alveolar wall is impermeable to gases"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No energy is spent at all; the whole exchange runs on pressure gradients. For CO₂ the gradient runs the other way, 45 mm Hg in the blood against 40 in the alveoli.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261202_en_10",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "In the sequence of human evolution, which of the following is believed to be the first form that did not eat meat?",
+      "options": [
+        "Homo erectus",
+        "Homo habilis",
+        "Homo sapiens",
+        "Neanderthal man"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Homo habilis had a brain capacity of about 650 to 800 cc and probably did not eat meat, while Homo erectus, with around 900 cc, probably did.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    }
+  ]
+}
