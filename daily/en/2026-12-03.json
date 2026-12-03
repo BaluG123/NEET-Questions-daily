@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03",
+  "language": "en",
+  "title": "Daily Dose — 3 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261203_en_01",
+      "subject": "Physics",
+      "topic": "Waves",
+      "question": "The intensity of a wave is proportional to:",
+      "options": [
+        "Its amplitude",
+        "The square of its amplitude",
+        "Its wavelength",
+        "The square of its wavelength"
+      ],
+      "correctAnswer": 1,
+      "explanation": "I ∝ A², so doubling the amplitude makes a sound four times as intense. This is why intensity falls as 1/r² from a point source, since the amplitude itself falls as 1/r.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 14: Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_02",
+      "subject": "Physics",
+      "topic": "System of Particles and Rotational Motion",
+      "question": "A shell fired from a cannon explodes into several fragments in mid-air. After the explosion, the centre of mass of the fragments:",
+      "options": [
+        "Stops moving at once",
+        "Continues along the original parabolic path",
+        "Moves vertically downward",
+        "Moves in a straight line"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The explosion is caused by internal forces, which cancel in pairs and so cannot shift the centre of mass. Only the external force of gravity acts, so the path is unchanged.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 6: System of Particles and Rotational Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_03",
+      "subject": "Physics",
+      "topic": "Kinetic Theory",
+      "question": "For the molecules of a gas at a given temperature, the correct order of the most probable speed, the average speed and the root mean square speed is:",
+      "options": [
+        "v(mp) < v(avg) < v(rms)",
+        "v(rms) < v(avg) < v(mp)",
+        "v(avg) < v(mp) < v(rms)",
+        "All three are exactly equal"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Maxwell distribution is not symmetrical but has a long tail at high speeds, so the few very fast molecules pull the rms value highest. Their ratio is 1 : 1.128 : 1.224.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 12: Kinetic Theory",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_04",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "question": "In a binary solution, the sum of the mole fractions of the solute and the solvent is always:",
+      "options": [
+        "Zero",
+        "One",
+        "Equal to the molality",
+        "Dependent on temperature"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mole fraction is a ratio of moles to total moles, so x(A) + x(B) = 1 by definition. Being based on moles and not volume, it is also independent of temperature.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 1: Solutions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_05",
+      "subject": "Chemistry",
+      "topic": "Alcohols, Phenols and Ethers",
+      "question": "The correct order of ease of acid catalysed dehydration of alcohols to alkenes is:",
+      "options": [
+        "Primary > secondary > tertiary",
+        "Tertiary > secondary > primary",
+        "Secondary > tertiary > primary",
+        "All dehydrate equally easily"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The reaction goes through a carbocation, so the order follows carbocation stability. A tertiary alcohol therefore needs a milder acid and a lower temperature than a primary one.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 7: Alcohols, Phenols and Ethers",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_06",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "The actinoid contraction is greater than the lanthanoid contraction along the respective series. This is because:",
+      "options": [
+        "5f orbitals shield the nuclear charge even more poorly than 4f orbitals do",
+        "Actinoids have a smaller nuclear charge",
+        "5f orbitals are completely filled",
+        "Actinoids have no f electrons"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 5f orbitals are more diffuse and spatially extended, so the outer electrons feel the rising nuclear charge more strongly and the size shrinks faster than in the lanthanoids.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_07",
+      "subject": "Botany",
+      "topic": "Morphology of Flowering Plants",
+      "question": "Mango and coconut are examples of a drupe, a fruit in which:",
+      "options": [
+        "The fruit develops from the thalamus",
+        "The endocarp is hard and stony, enclosing the seed",
+        "There is no pericarp at all",
+        "Many seeds are present in a fleshy pulp"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In mango the mesocarp is the edible fleshy part, while in coconut it is fibrous and the edible portion is actually the endosperm of the seed.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 5: Morphology of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_08",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "The central dogma of molecular biology states that genetic information flows as DNA to RNA to protein. Retroviruses are an apparent exception because they:",
+      "options": [
+        "Make protein directly without any nucleic acid",
+        "Use reverse transcriptase to make DNA from their RNA",
+        "Have no genetic material",
+        "Convert protein back into RNA"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Temin and Mizutani described this reversal, and the same enzyme is now a routine laboratory tool for making cDNA from mRNA. HIV is the best known retrovirus.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_09",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "Besides the kidneys, which of the following also plays an excretory role in humans?",
+      "options": [
+        "The lungs, which remove carbon dioxide, and the liver, which removes bile pigments",
+        "The pancreas only",
+        "The spleen only",
+        "The thyroid gland"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The lungs expel large volumes of CO₂ and some water vapour, the liver eliminates bile pigments, cholesterol and drugs, and the skin removes salts, urea and lactic acid in sweat.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261203_en_10",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "Nicotine from tobacco raises blood pressure and heart rate mainly because it:",
+      "options": [
+        "Directly constricts the heart muscle",
+        "Stimulates the adrenal medulla to release adrenaline and noradrenaline",
+        "Destroys the haemoglobin",
+        "Blocks the sinoatrial node"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Smoking also raises the carbon monoxide content of blood, which lowers the oxygen carrying capacity of haemoglobin, so the heart must work harder still.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    }
+  ]
+}
