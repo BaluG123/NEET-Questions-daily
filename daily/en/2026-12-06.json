@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-06",
+  "language": "en",
+  "title": "Daily Dose — 6 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261206_en_01",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "The Reynolds number of a flowing liquid is important because it tells us:",
+      "options": [
+        "The viscosity of the liquid",
+        "Whether the flow will be streamlined or turbulent",
+        "The surface tension of the liquid",
+        "The density of the liquid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Re = ρvd/η is a pure number comparing inertial to viscous forces. Below about 1000 the flow is streamlined and above about 2000 it is turbulent. Also worth knowing: (1) being dimensionless, Re has the same value in any system of units, which is why model aircraft and ships can be tested at scale; (2) Bernoulli's theorem and the equation of continuity apply only to streamlined flow, so they fail once turbulence sets in; (3) turbulence dissipates far more energy, which is why pipelines and aerofoils are designed to keep the flow streamlined; (4) a narrower pipe or a more viscous liquid lowers Re, so honey flows smoothly where water of the same speed would swirl.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 9: Mechanical Properties of Fluids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_02",
+      "subject": "Physics",
+      "topic": "Thermal Properties of Matter",
+      "question": "Two slabs of the same thickness and area but of thermal conductivities K and 2K are joined face to face. The equivalent thermal conductivity of the combination is:",
+      "options": [
+        "3K/2",
+        "4K/3",
+        "2K/3",
+        "3K"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For slabs in series the thermal resistances add, so for equal thicknesses K(eq) = 2K₁K₂/(K₁ + K₂) = 2(K)(2K)/(3K) = 4K/3. Also worth knowing: (1) thermal resistance R = L/KA behaves exactly like electrical resistance, and heat current replaces electric current; (2) in series the same heat flows through both slabs but the temperature drops differ, while in parallel the drop is shared and the conductivities simply add; (3) the equivalent value always lies between the two individual ones, closer to the poorer conductor, which is why a thin layer of insulation is so effective; (4) double glazed windows use a trapped air layer of very low K in series with the glass for exactly this reason.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 10: Thermal Properties of Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_03",
+      "subject": "Physics",
+      "topic": "Electromagnetic Waves",
+      "question": "The sky appears blue during the day mainly because the scattering of light by air molecules is:",
+      "options": [
+        "Proportional to the wavelength",
+        "Inversely proportional to the fourth power of the wavelength",
+        "Independent of the wavelength",
+        "Proportional to the square of the wavelength"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By Rayleigh's law the intensity of scattering goes as 1/λ⁴, so blue is scattered far more strongly than red and reaches the eye from every direction. Also worth knowing: (1) at sunrise and sunset the light travels a long slant path, so most of the blue is scattered away and the Sun looks red; (2) violet has an even shorter wavelength than blue, but the eye is less sensitive to it and sunlight contains less of it, so the sky reads as blue; (3) clouds look white because their water droplets are much larger than the wavelength, so all colours scatter nearly equally; (4) danger signals and fog lights are red because red is scattered least and so travels farthest through haze.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 8: Electromagnetic Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_04",
+      "subject": "Chemistry",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "question": "Across the second period from lithium to carbon, the valency of the elements with respect to hydrogen:",
+      "options": [
+        "Stays constant at 1",
+        "Increases from 1 to 4",
+        "Decreases from 4 to 1",
+        "Is always zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "LiH, BeH₂, BH₃ and CH₄ show valencies of 1, 2, 3 and 4, matching the number of valence electrons available for bonding. Also worth knowing: (1) beyond carbon the valency with hydrogen falls again, giving NH₃, H₂O and HF with 3, 2 and 1, because the atom now completes its octet with fewer bonds; (2) the valency with respect to oxygen keeps rising across the period, as in Na₂O through to Cl₂O₇; (3) within a group the valency usually stays the same, which is the chemical basis of grouping elements together; (4) transition elements show variable valency because 3d and 4s electrons are close in energy, so the simple group rule does not apply to them.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 3: Classification of Elements and Periodicity in Properties",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_05",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "According to crystal field theory, an octahedral complex will be low spin when:",
+      "options": [
+        "The crystal field splitting energy is smaller than the electron pairing energy",
+        "The crystal field splitting energy is larger than the electron pairing energy",
+        "There are no d electrons",
+        "The ligands are always weak field"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When the gap is large it costs less energy to pair electrons in the lower t2g set than to promote one to the higher eg set, so pairing wins and the complex is low spin. Also worth knowing: (1) a weak field ligand gives a small gap, electrons spread out to stay unpaired by Hund's rule, and the complex is high spin and more paramagnetic; (2) the number of unpaired electrons decides the spin only magnetic moment, so a magnetic measurement reveals which case applies; (3) the gap also decides which wavelength is absorbed, so strong field complexes are usually differently coloured from weak field ones of the same metal; (4) in a tetrahedral field the splitting is only about four ninths of the octahedral value, which is why tetrahedral complexes are almost always high spin.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_06",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "Sodium acetate on heating with soda lime gives:",
+      "options": [
+        "Ethane",
+        "Methane",
+        "Acetic acid",
+        "Ethanol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Decarboxylation removes CO₂ from the sodium salt of the acid, so the product has one carbon less than the parent acid. Also worth knowing: (1) the general rule is that a sodium carboxylate gives the alkane with one fewer carbon, so sodium propanoate would give ethane; (2) Kolbe's electrolysis of the same salt instead gives a symmetrical alkane with twice the alkyl group, that is ethane from acetate; (3) soda lime is a mixture of NaOH and CaO and is used because it is easier to handle as a solid than NaOH alone; (4) the reverse operation, adding a carbon, is done by converting the halide to a nitrile and hydrolysing it to the acid.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_07",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "A centriole shows a characteristic cartwheel organisation made of:",
+      "options": [
+        "Nine evenly spaced peripheral triplet fibrils and a central hub",
+        "Nine peripheral doublets and two central singlets",
+        "Twelve peripheral singlets",
+        "A single hollow tube"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 9 + 0 triplet pattern with a hub joined to the triplets by radial spokes is the mark of a centriole. Also worth knowing: (1) a cilium or flagellum has the different 9 + 2 axoneme pattern, nine peripheral doublets plus two central singlets; (2) the two centrioles of a centrosome form the basal body of cilia and flagella and organise the spindle fibres during cell division; (3) centrioles are made of the protein tubulin, the same protein as microtubules; (4) a typical higher plant cell lacks centrioles, so its spindle forms without them, which is one clear structural difference from an animal cell.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_08",
+      "subject": "Botany",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "Two genes that are located very close together on the same chromosome will show:",
+      "options": [
+        "A high frequency of recombination",
+        "A low frequency of recombination, that is tight linkage",
+        "Independent assortment, exactly as Mendel predicted",
+        "No inheritance at all"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The closer two genes lie, the smaller the chance that a crossover falls between them, so they tend to be inherited together. Also worth knowing: (1) Morgan found this in Drosophila, where some gene pairs gave far fewer recombinants than the expected 50 percent; (2) recombination frequency is therefore a measure of distance, and one percent recombination is defined as one map unit or centimorgan; (3) Sturtevant used these frequencies to draw the first genetic maps, which later guided sequencing projects; (4) linkage is the reason the dihybrid ratio departs from 9 : 3 : 3 : 1, since independent assortment holds only for genes on different chromosomes or far apart on the same one.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_09",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "Which of the following is a defining characteristic shared by all mammals?",
+      "options": [
+        "The presence of mammary glands and hair on the skin",
+        "Laying of eggs with a calcareous shell",
+        "A three chambered heart",
+        "Moist scaleless skin used for respiration"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mammary glands that nourish the young with milk, along with hair, are the two features found in every mammal without exception. Also worth knowing: (1) most mammals are viviparous, but the platypus and the echidna lay eggs and are still mammals, which is why egg laying cannot be the defining test; (2) all mammals have a four chambered heart, as do birds and the crocodile; (3) mammals also have external ears called pinnae, a muscular diaphragm and heterodont teeth set in sockets; (4) moist scaleless skin used in respiration is the mark of Amphibia, not Mammalia.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 4: Animal Kingdom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261206_en_10",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Cortisol, a glucocorticoid secreted by the adrenal cortex, mainly:",
+      "options": [
+        "Lowers blood glucose by promoting glycogen storage",
+        "Stimulates gluconeogenesis and the breakdown of proteins and fats, and suppresses the immune response",
+        "Raises blood calcium from bone",
+        "Triggers ovulation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cortisol raises blood glucose by making new glucose from non-carbohydrate sources, which is why it is called a stress hormone. Also worth knowing: (1) its anti-inflammatory and immunosuppressive action is why synthetic glucocorticoids are prescribed for allergies and autoimmune disease; (2) cortisol also helps maintain cardiovascular function and produces an anti-inflammatory rise in red blood cells; (3) aldosterone from the same cortex is a mineralocorticoid instead and handles sodium, potassium and water balance; (4) a deficiency of adrenal cortical hormones causes Addison's disease, marked by weakness and loss of appetite.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    }
+  ]
+}

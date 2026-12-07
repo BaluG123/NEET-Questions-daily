@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-07",
+  "language": "en",
+  "title": "Daily Dose — 7 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261207_en_01",
+      "subject": "Physics",
+      "topic": "Oscillations",
+      "question": "In a damped harmonic oscillation, the amplitude of the oscillator:",
+      "options": [
+        "Stays constant forever",
+        "Decreases exponentially with time",
+        "Increases with time",
+        "Falls abruptly to zero after one oscillation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A damping force proportional to velocity removes energy steadily, so the amplitude falls as A₀e^(-bt/2m) while the motion stays nearly periodic. Also worth knowing: (1) the energy of the oscillator falls twice as fast as the amplitude, since energy goes as the square of amplitude; (2) the damped frequency is slightly lower than the natural frequency, and heavy damping can stop oscillation altogether; (3) in forced oscillation the amplitude settles at a steady value decided by the driving force, and damping is what keeps resonance finite; (4) shock absorbers in a vehicle and the damping of a galvanometer coil are deliberate uses of this effect.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 13: Oscillations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_02",
+      "subject": "Physics",
+      "topic": "Wave Optics",
+      "question": "The resolving power of a microscope can be increased by:",
+      "options": [
+        "Using light of longer wavelength",
+        "Using light of shorter wavelength or a medium of higher refractive index",
+        "Reducing the aperture of the objective",
+        "Increasing the focal length of the eyepiece"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The limit of resolution is 1.22λ/2μ sin θ, so a smaller λ or a larger μ sin θ lets two close points be seen as separate. Also worth knowing: (1) this is why oil immersion objectives are used, the oil raising μ between the specimen and the lens; (2) an electron microscope achieves vastly higher resolution because the de Broglie wavelength of fast electrons is thousands of times shorter than that of visible light; (3) magnification and resolving power are not the same, since magnifying a blurred image only gives a bigger blur; (4) for a telescope the resolving power is D/1.22λ, so a larger objective diameter is what separates two close stars.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 10: Wave Optics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_03",
+      "subject": "Physics",
+      "topic": "Magnetism and Matter",
+      "question": "When a ferromagnetic material is heated above its Curie temperature, it:",
+      "options": [
+        "Becomes more strongly ferromagnetic",
+        "Becomes paramagnetic",
+        "Becomes diamagnetic",
+        "Loses all magnetic response completely"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Thermal agitation destroys the aligned domains, so the strong ferromagnetism gives way to weak paramagnetism, and the change reverses on cooling. Also worth knowing: (1) the Curie temperature of iron is about 1043 K, which is why a red hot iron nail is not attracted to a magnet as a cold one is; (2) ferromagnetism arises from domains, regions in which atomic moments are already aligned, and magnetising simply grows and aligns these domains; (3) paramagnetic susceptibility itself falls as 1/T by Curie's law, since heat disturbs alignment; (4) diamagnetism is the only form that is independent of temperature, because it comes from induced moments rather than permanent ones.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 5: Magnetism and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_04",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "question": "Raoult's law for a solution of two volatile liquids can be regarded as a special case of Henry's law. The reason is that in Raoult's law the Henry constant K(H) becomes equal to:",
+      "options": [
+        "Zero",
+        "The vapour pressure of the pure component",
+        "The total pressure of the solution",
+        "The molar mass of the solute"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Henry's law says p = K(H)x, and Raoult's law says p = p°x. Comparing the two shows that K(H) is simply p° when the volatile component also obeys Raoult's law. Also worth knowing: (1) Henry's law is usually applied to a gas dissolving in a liquid, which is only the case of a very volatile solute; (2) a higher K(H) means a lower solubility at the same partial pressure, and K(H) rises with temperature; (3) an ideal solution obeys Raoult's law over the whole composition range and has ΔH(mix) and ΔV(mix) both zero; (4) a real solution follows Raoult's law only approximately, and departures give the positive and negative deviations that make azeotropes possible.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 1: Solutions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_05",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "For a strong electrolyte, a plot of molar conductivity against the square root of concentration is:",
+      "options": [
+        "A curve that never reaches a limit",
+        "A straight line that can be extrapolated to give the limiting molar conductivity",
+        "A horizontal line",
+        "A line passing through the origin"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Debye-Huckel-Onsager equation gives a straight line of negative slope, so extending it to zero concentration yields the limiting molar conductivity directly. Also worth knowing: (1) a weak electrolyte gives a curve that rises steeply near zero concentration and never becomes linear, so its limiting value must be found from Kohlrausch's law instead; (2) molar conductivity rises on dilution while conductivity itself falls, because the two are measured per mole and per unit volume respectively; (3) for a strong electrolyte the rise on dilution comes only from weaker interionic attraction, not from more ionisation, since it is already fully ionised; (4) the limiting values of individual ions let one calculate the degree of dissociation and hence the dissociation constant of a weak acid.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_06",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "Aniline does not undergo the Friedel-Crafts reaction. The reason is that:",
+      "options": [
+        "Aniline has no benzene ring",
+        "The lone pair of nitrogen forms a complex with the Lewis acid AlCl₃, which deactivates the ring",
+        "Aniline is too volatile",
+        "The amino group is strongly deactivating by itself"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The nitrogen donates its lone pair to aluminium, so the nitrogen becomes positively charged and now withdraws electrons strongly from the ring. Also worth knowing: (1) on its own the amino group is strongly activating and ortho and para directing, so the problem is the reagent and not the group; (2) for the same reason nitration of aniline needs protection, since in strong acid it becomes the anilinium ion, which directs meta; (3) acetylation of the amino group to acetanilide is the usual protection, as it moderates the activation and is removed later by hydrolysis; (4) bromination of aniline with bromine water gives 2,4,6-tribromoaniline directly, showing just how activated the ring really is.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_07",
+      "subject": "Botany",
+      "topic": "Ecosystem",
+      "question": "The standing crop of a trophic level in an ecosystem refers to:",
+      "options": [
+        "The amount of living material present in that level at a given time",
+        "The rate of energy flow through that level",
+        "The number of species in that level",
+        "The total energy lost as heat"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Standing crop is measured as biomass or as the number of organisms per unit area, and biomass is best expressed as dry weight. Also worth knowing: (1) standing crop is a stock at one moment, while productivity is a rate per unit time, so the two must not be confused; (2) a small standing crop can support a large one if it turns over fast, which is why ocean phytoplankton support far more fish biomass than their own; (3) that same fact makes the pyramid of biomass in an aquatic ecosystem inverted, though the pyramid of energy never is; (4) dry weight is preferred over fresh weight because the water content of tissue varies widely and would distort the comparison.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 12: Ecosystem",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_08",
+      "subject": "Botany",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "In a biotechnological process, downstream processing refers to:",
+      "options": [
+        "Inserting the gene into the vector",
+        "Separation, purification, formulation and quality testing of the product after the biosynthetic stage",
+        "Making the host cells competent",
+        "Amplifying the DNA by PCR"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Only after the product is recovered, purified, suitably formulated with preservatives and passed through quality control is it ready for the market. Also worth knowing: (1) downstream processing differs from product to product, so there is no single standard protocol; (2) it is often the costliest stage of the whole process, which is one reason recombinant drugs stay expensive; (3) it must also satisfy strict clinical trial and regulatory requirements before a drug can be sold; (4) the stages before it are the upstream work, namely creating the recombinant DNA, transferring it into a host and growing that host in a bioreactor under controlled conditions.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 9: Biotechnology: Principles and Processes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "One molecule of haemoglobin can bind a maximum of how many molecules of oxygen?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Haemoglobin has four polypeptide chains, each with one haem group carrying one iron atom, and each iron binds one O₂ molecule. Also worth knowing: (1) binding is cooperative, so the first O₂ makes the next ones easier to attach, which is what gives the dissociation curve its sigmoid shape; (2) about 97 percent of oxygen is carried bound to haemoglobin and only about 3 percent dissolved in plasma; (3) carbon monoxide binds the same iron about 200 times more strongly than oxygen, which is why CO poisoning is so dangerous; (4) 100 mL of oxygenated blood delivers roughly 5 mL of oxygen to the tissues under normal conditions.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261207_en_10",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "Glomerular filtration is called ultrafiltration because the blood is filtered through three layers. These are:",
+      "options": [
+        "The endothelium of the capillaries, the basement membrane and the epithelium of Bowman's capsule",
+        "The renal pelvis, the ureter and the bladder",
+        "Three layers of the loop of Henle",
+        "The cortex, the medulla and the pelvis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The epithelial cells of Bowman's capsule are called podocytes and leave narrow filtration slits, so water and small solutes pass while blood cells and most proteins are held back. Also worth knowing: (1) filtration is driven by the high hydrostatic pressure in the glomerular capillaries, which is maintained because the afferent arteriole is wider than the efferent one; (2) nearly 1100 to 1200 mL of blood, that is about a fifth of the cardiac output, is filtered by the kidneys each minute; (3) the presence of protein or blood cells in urine signals damage to this filtration barrier; (4) the juxtaglomerular apparatus regulates the filtration rate through the renin-angiotensin mechanism when blood flow falls.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-05",
+  "language": "en",
+  "title": "Daily Dose — 5 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261205_en_01",
+      "subject": "Physics",
+      "topic": "Motion in a Straight Line",
+      "question": "A body is dropped from rest. Taking g = 10 m s⁻², the distance it covers during the third second of its fall is:",
+      "options": [
+        "45 m",
+        "25 m",
+        "20 m",
+        "5 m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Distance in the nth second is u + (g/2)(2n - 1) = 0 + 5(2 × 3 - 1) = 25 m. Also worth knowing: (1) the distance in the nth second is not the same as the total distance in n seconds, which here would be 45 m; (2) these per-second distances go as 5, 15, 25, 35 m, that is in the ratio 1 : 3 : 5 : 7, the odd numbers, a result known as Galileo's law of odd numbers; (3) the formula is a difference of two displacements, so it gives a distance only while the motion does not reverse; (4) in free fall the result is independent of the mass of the body, which is why a feather and a stone fall together in vacuum.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 2: Motion in a Straight Line",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_02",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "The gravitational potential energy of a body of mass m at a distance r from the centre of the Earth of mass M is -GMm/r. The negative sign signifies that:",
+      "options": [
+        "The energy is actually a negative quantity with no physical meaning",
+        "The force is attractive, and work must be done on the body to move it to infinity",
+        "The body repels the Earth",
+        "Potential energy is always lost"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Potential energy is taken as zero at infinity, so a body in the attractive field is at a lower energy and its value is negative. Also worth knowing: (1) the body is bound while its total energy is negative and escapes once that total reaches zero, which is exactly how escape velocity is derived; (2) near the surface the change reduces to the familiar mgh, which is only a special case of the general formula; (3) gravitational potential is the energy per unit mass, V = -GM/r, a scalar; (4) a satellite in a circular orbit has kinetic energy GMm/2r and total energy -GMm/2r, so its total energy is numerically half the potential energy.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 7: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_03",
+      "subject": "Physics",
+      "topic": "Semiconductor Electronics",
+      "question": "The approximate energy band gap of an insulator, a semiconductor and a conductor respectively is:",
+      "options": [
+        "Zero, 1 eV and more than 3 eV",
+        "More than 3 eV, about 1 eV and effectively zero or overlapping",
+        "1 eV, 3 eV and 5 eV",
+        "All three have the same band gap"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A large gap keeps the conduction band empty, a small one lets thermal energy push some electrons across, and in a metal the two bands overlap so carriers are always available. Also worth knowing: (1) germanium has a gap of about 0.7 eV and silicon about 1.1 eV, so germanium devices are more affected by temperature; (2) raising the temperature lowers the resistance of a semiconductor but raises that of a metal; (3) doping creates donor levels just below the conduction band or acceptor levels just above the valence band, so far less energy is needed; (4) in an LED the gap decides the photon energy and so the colour of the light emitted.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 14: Semiconductor Electronics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_04",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "According to the third law of thermodynamics, the entropy of a perfectly crystalline substance at absolute zero is:",
+      "options": [
+        "Infinite",
+        "Zero",
+        "Equal to its enthalpy",
+        "Always positive and large"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At 0 K a perfect crystal has only one possible arrangement of its particles, so the disorder and hence the entropy is zero. Also worth knowing: (1) this law gives the absolute zero of the entropy scale, which is why standard entropies can be quoted as absolute values while enthalpies are only differences; (2) a substance that is not perfectly crystalline, such as glass or a solid solution, retains a residual entropy at 0 K; (3) entropy rises in the order solid, liquid, gas, since each step increases the freedom of movement; (4) the second law says the entropy of the universe increases in a spontaneous process, and the third law simply fixes the starting point of the scale.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_05",
+      "subject": "Chemistry",
+      "topic": "Redox Reactions",
+      "question": "The equivalent mass of potassium permanganate acting as an oxidising agent in acidic medium, where M is its molar mass, is:",
+      "options": [
+        "M/2",
+        "M/3",
+        "M/5",
+        "M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In acidic medium Mn goes from +7 to +2, a gain of five electrons, so the n-factor is 5 and the equivalent mass is M/5. Also worth knowing: (1) in neutral or faintly alkaline medium Mn goes only to +4, so the n-factor is 3 and the equivalent mass M/3; (2) in strongly alkaline medium it goes to +6 as manganate, giving an n-factor of 1; (3) the same substance can therefore have different equivalent masses depending on the reaction, which is why n-factor is defined per reaction and not per compound; (4) in a redox titration the number of equivalents of oxidant equals that of reductant, which is the basis of the relation N₁V₁ = N₂V₂.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Redox Reactions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_06",
+      "subject": "Chemistry",
+      "topic": "Organic Chemistry: Some Basic Principles and Techniques",
+      "question": "The tert-butyl carbocation is more stable than the ethyl carbocation partly because of hyperconjugation. The number of alpha hydrogens available for hyperconjugation in the tert-butyl carbocation is:",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Three methyl groups are attached to the positive carbon and each carries three hydrogens, so nine alpha hydrogens can take part. Also worth knowing: (1) the ethyl carbocation has only three such hydrogens, which is why it is far less stable; (2) hyperconjugation is also called the no-bond resonance or Baker-Nathan effect and involves overlap of a C-H sigma bond with the empty p orbital; (3) the same effect stabilises alkenes and free radicals, which is why but-2-ene is more stable than but-1-ene; (4) the inductive effect of the alkyl groups works alongside hyperconjugation, and both explain why the order of carbocation stability is 3° greater than 2° greater than 1°.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 8: Organic Chemistry: Some Basic Principles and Techniques",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_07",
+      "subject": "Botany",
+      "topic": "Biological Classification",
+      "question": "The sexual spores produced by members of Ascomycetes, such as Penicillium and yeast, are called:",
+      "options": [
+        "Zoospores",
+        "Ascospores",
+        "Basidiospores",
+        "Conidia"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ascospores are produced endogenously inside a sac-like ascus, which is why the class is called the sac fungi. Also worth knowing: (1) conidia are the asexual spores of the same group and are produced exogenously on conidiophores; (2) Basidiomycetes form basidiospores exogenously on a basidium, as in mushrooms, puffballs and rusts; (3) Phycomycetes form zoospores or aplanospores and their mycelium is aseptate and coenocytic; (4) Deuteromycetes are called imperfect fungi because only the asexual stage is known, and many are decomposers and mineralisers.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 2: Biological Classification",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_08",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "When the number of cells in a growing tissue doubles at each division, the growth is described as:",
+      "options": [
+        "Arithmetic growth",
+        "Geometric growth",
+        "Negative growth",
+        "Zero growth"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In geometric growth both daughter cells keep dividing, so the number rises exponentially and the plot is a sigmoid or S-shaped curve once resources become limiting. Also worth knowing: (1) in arithmetic growth only one daughter cell keeps dividing while the other matures, giving a straight line, as in a root elongating at a constant rate; (2) the geometric curve has a lag phase, a log or exponential phase and a stationary phase; (3) the exponential equation is W₁ = W₀e^rt, where r is the relative growth rate and is the measure of a plant's ability to produce new material; (4) absolute growth rate measures total growth per unit time, while relative growth rate measures it per unit starting size, which is why a small leaf can have a higher relative rate than a large one.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 13: Plant Growth and Development",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_09",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "Blood platelets, or thrombocytes, in human blood are:",
+      "options": [
+        "Complete cells with a nucleus, numbering about 5 million per mm³",
+        "Cell fragments without a nucleus, numbering about 1.5 to 3.5 lakh per mm³",
+        "The same as lymphocytes",
+        "Present only during an injury"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Platelets are produced from megakaryocytes of the bone marrow and release factors that start the clotting cascade. Also worth knowing: (1) a count well below the normal range causes clotting disorders and excessive bleeding; (2) red blood cells number about 5 to 5.5 million per mm³ and white blood cells only about 6000 to 8000; (3) mature mammalian red cells also lack a nucleus, which leaves more room for haemoglobin, but they are whole cells rather than fragments; (4) the formed elements make up about 45 percent of blood volume and plasma the remaining 55 percent.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261205_en_10",
+      "subject": "Zoology",
+      "topic": "Reproductive Health",
+      "question": "Among sexually transmitted infections, which of the following is curable if detected early and treated properly?",
+      "options": [
+        "HIV infection",
+        "Gonorrhoea and syphilis",
+        "Hepatitis B",
+        "Genital herpes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gonorrhoea and syphilis are bacterial, so antibiotics can clear them completely if treatment begins early. Also worth knowing: (1) HIV, hepatitis B and genital herpes are viral and at present not completely curable; (2) early symptoms such as itching, discharge and pain are often mild or absent, especially in women, which is why many cases go unreported until complications appear; (3) untreated infection can lead to pelvic inflammatory disease, infertility, stillbirth or even cancer of the reproductive tract; (4) prevention rests on avoiding multiple partners, using condoms and consulting a qualified doctor early rather than hiding the problem out of shame.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 3: Reproductive Health",
+      "language": "en"
+    }
+  ]
+}

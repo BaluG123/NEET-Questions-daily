@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-04",
+  "language": "en",
+  "title": "Daily Dose — 4 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261204_en_01",
+      "subject": "Physics",
+      "topic": "Units and Measurements",
+      "question": "The dimensional formula of Planck's constant h is:",
+      "options": [
+        "[M L² T⁻¹]",
+        "[M L² T⁻²]",
+        "[M L T⁻¹]",
+        "[M L⁻¹ T⁻²]"
+      ],
+      "correctAnswer": 0,
+      "explanation": "From E = hv, h = E/v = [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹]. Also worth knowing: (1) angular momentum has these same dimensions, which is why Bohr could write L = nh/2π without any mismatch; (2) the SI unit of h is joule second, and h = 6.626 × 10⁻³⁴ J s; (3) two quantities with equal dimensions need not be the same physical quantity, as work and torque show; (4) h/2π is written as h-bar and appears in the uncertainty principle Δx·Δp ≥ h-bar/2.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 1: Units and Measurements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_02",
+      "subject": "Physics",
+      "topic": "Laws of Motion",
+      "question": "Two blocks of masses 4 kg and 2 kg are in contact on a frictionless floor. A horizontal force of 12 N is applied on the 4 kg block, pushing both. The contact force between the blocks is:",
+      "options": [
+        "12 N",
+        "8 N",
+        "4 N",
+        "2 N"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The system accelerates at a = 12/6 = 2 m/s². The contact force is the only force on the 2 kg block, so N = 2 × 2 = 4 N. Also worth knowing: (1) always find the acceleration of the whole system first, then isolate one body; (2) the contact force is an action-reaction pair, so the 2 kg block pushes back on the 4 kg block with 4 N; (3) if the 12 N were applied on the 2 kg block instead, the contact force would be 8 N, so it depends on which body is pushed; (4) for bodies connected by a string the same method gives the tension, which is why tension differs in each segment of a multi-block system.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 4: Laws of Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_03",
+      "subject": "Physics",
+      "topic": "Electric Charges and Fields",
+      "question": "An electric dipole placed in a non-uniform electric field experiences:",
+      "options": [
+        "Only a torque, with no net force",
+        "Both a net force and, in general, a torque",
+        "Only a net force, with no torque ever",
+        "Neither a force nor a torque"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In a non-uniform field the two charges sit where the field strengths differ, so the equal and opposite forces no longer cancel and a net force appears, along with a torque unless the dipole is already aligned. Also worth knowing: (1) in a uniform field the net force is exactly zero and only the torque τ = pE sin θ acts; (2) this is why a comb rubbed on hair attracts small bits of paper, the induced dipole being pulled towards the stronger field; (3) the potential energy of a dipole is U = -pE cos θ, minimum at θ = 0 and maximum at θ = 180°; (4) the same reasoning explains dielectric polarisation, where induced dipoles align and reduce the effective field inside the material.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 1: Electric Charges and Fields",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_04",
+      "subject": "Chemistry",
+      "topic": "Some Basic Concepts of Chemistry",
+      "question": "The result of the multiplication 2.5 × 1.25, reported to the correct number of significant figures, is:",
+      "options": [
+        "3.125",
+        "3.13",
+        "3.1",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In multiplication and division the answer carries as many significant figures as the measurement with the fewest, here 2.5 with two, so 3.125 is rounded to 3.1. Also worth knowing: (1) in addition and subtraction it is the number of decimal places, not significant figures, that is matched; (2) leading zeros are never significant but trailing zeros after a decimal point are, so 0.0250 has three; (3) exact counted numbers and defined constants have infinite significant figures and never limit the answer; (4) rounding is done only at the final step, since rounding at every intermediate stage builds up error.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 1: Some Basic Concepts of Chemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_05",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "The pH of pure water at 310 K is slightly less than 7. Pure water at this temperature is therefore:",
+      "options": [
+        "Acidic",
+        "Still exactly neutral, because [H⁺] still equals [OH⁻]",
+        "Basic",
+        "A buffer solution"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ionisation of water is endothermic, so heating raises Kw above 10⁻¹⁴ and both [H⁺] and [OH⁻] rise equally. Neutrality means the two are equal, not that pH is 7. Also worth knowing: (1) pH = 7 marks neutrality only at 298 K, where Kw = 10⁻¹⁴; (2) pH + pOH = -log Kw, so this sum is 14 only at 298 K and smaller at higher temperature; (3) Le Chatelier's principle predicts the shift, since heating favours the endothermic forward ionisation; (4) a buffer resists pH change on adding small amounts of acid or alkali, which pure water certainly cannot do.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_06",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "Friedel-Crafts alkylation of benzene with excess chloromethane and anhydrous AlCl₃ often gives a mixture rather than pure toluene. The main reason is that:",
+      "options": [
+        "Benzene does not react with chloromethane at all",
+        "The methyl group activates the ring, so the product undergoes further alkylation",
+        "AlCl₃ destroys the benzene ring",
+        "Toluene is unstable and decomposes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The alkyl group is electron releasing, so toluene is more reactive than benzene and is attacked again, giving xylenes and higher products. Also worth knowing: (1) Friedel-Crafts acylation does not suffer from this, because the acyl group deactivates the ring; (2) aniline and phenol fail in Friedel-Crafts because the lone pair complexes with AlCl₃, deactivating the ring; (3) rearrangement of the carbocation means a primary halide can give a branched product, as 1-chloropropane gives mainly isopropylbenzene; (4) the electrophile here is the methyl carbocation generated by AlCl₃ acting as a Lewis acid.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_07",
+      "subject": "Botany",
+      "topic": "Anatomy of Flowering Plants",
+      "question": "The periderm of a woody stem consists of:",
+      "options": [
+        "Phellem, phellogen and phelloderm",
+        "Only the cork cells",
+        "Xylem and phloem",
+        "Epidermis and cortex"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The cork cambium or phellogen cuts off phellem (cork) outwards and phelloderm (secondary cortex) inwards, and the three together make the periderm. Also worth knowing: (1) phellem cells are dead and suberised, which makes them impervious to water and gas; (2) lenticels are breaks in the periderm that allow gas exchange in a woody stem; (3) bark is a non-technical term for everything outside the vascular cambium, so it includes the periderm and the secondary phloem; (4) commercial cork comes from the thick phellem of Quercus suber, the cork oak.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 6: Anatomy of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_08",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "The action spectrum of photosynthesis does not coincide exactly with the absorption spectrum of chlorophyll a. This tells us that:",
+      "options": [
+        "Chlorophyll a plays no role in photosynthesis",
+        "Pigments other than chlorophyll a also absorb light and transfer energy to it",
+        "Photosynthesis does not need light at all",
+        "Only green light drives photosynthesis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Chlorophyll b, carotenoids and xanthophylls absorb at wavelengths where chlorophyll a absorbs weakly and pass the energy on, so the action spectrum is broader. Also worth knowing: (1) the highest rate of photosynthesis occurs in the blue and red regions, and the lowest in green, which is why leaves look green; (2) the red drop experiment of Emerson showed efficiency falling sharply beyond 680 nm; (3) the Emerson enhancement effect, where two wavelengths together give more than the sum of each alone, led to the discovery of two photosystems; (4) accessory pigments also protect chlorophyll a from photo-oxidation in bright light.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_09",
+      "subject": "Zoology",
+      "topic": "Locomotion and Movement",
+      "question": "The pectoral girdle of the human appendicular skeleton is made up of:",
+      "options": [
+        "The clavicle and the scapula",
+        "The ilium, ischium and pubis",
+        "The femur and the patella",
+        "The sternum and the ribs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each half of the pectoral girdle has a clavicle, or collar bone, and a scapula with its glenoid cavity that receives the head of the humerus. Also worth knowing: (1) the pelvic girdle is the one made of ilium, ischium and pubis, fused on each side into a coxal bone; (2) the appendicular skeleton has 126 bones and the axial skeleton 80, giving 206 in all; (3) the shoulder joint is a ball and socket joint and so is the hip, but the shoulder is far more mobile and therefore dislocates more easily; (4) the acetabulum of the pelvic girdle receives the head of the femur, exactly as the glenoid cavity receives the humerus.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 17: Locomotion and Movement",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261204_en_10",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "Stimulation of the sympathetic division of the autonomic nervous system typically causes:",
+      "options": [
+        "A fall in heart rate and increased digestion",
+        "An increase in heart rate and dilation of the pupil",
+        "Constriction of the pupil and slowed breathing",
+        "No measurable change"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sympathetic division prepares the body for emergency action, raising heart rate, dilating the pupil and the bronchi and diverting blood to the muscles. Also worth knowing: (1) the parasympathetic division does the opposite and restores the resting state, so the two are antagonistic; (2) the autonomic system is part of the peripheral nervous system and controls involuntary organs, while the somatic system carries impulses to skeletal muscle; (3) the sympathetic division works closely with the adrenal medulla, whose adrenaline reinforces the same effects chemically; (4) the vagus is the main parasympathetic nerve and slowing the heart through it is why deep breathing calms a person.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Neural Control and Coordination",
+      "language": "en"
+    }
+  ]
+}
