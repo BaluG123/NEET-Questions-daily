@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "language": "en",
+  "title": "Daily Dose — 8 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261208_en_01",
+      "subject": "Physics",
+      "topic": "Motion in a Plane",
+      "question": "For a particle moving in a circle of radius r with angular velocity ω, the linear speed v is given by:",
+      "options": [
+        "v = ω/r",
+        "v = ωr",
+        "v = r/ω",
+        "v = ω²r"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Linear displacement is s = rθ, and dividing by time gives v = rω, with ω in radian per second. Also worth knowing: (1) all points of a rotating rigid body share the same ω but have different v, which is why the rim of a fan blade moves faster than a point near the hub; (2) the centripetal acceleration can be written either as v²/r or as ω²r, and the second form is often easier when ω is fixed; (3) ω = 2π/T = 2πn links angular velocity to the time period and the frequency of revolution; (4) the radian is a pure ratio of arc to radius, which is why ω carries the dimensions of T⁻¹ and not of an angle.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 3: Motion in a Plane",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_02",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "In a velocity selector, a charged particle passes undeflected through mutually perpendicular electric and magnetic fields E and B. The selected speed is:",
+      "options": [
+        "E × B",
+        "E/B",
+        "B/E",
+        "√(EB)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The particle goes straight only when qE balances qvB, so v = E/B. Also worth knowing: (1) the selected speed does not depend on the charge or the mass at all, so the device picks out one speed from a beam of mixed particles; (2) J. J. Thomson used exactly this arrangement with a deflection measurement to find the charge to mass ratio of the electron; (3) a cyclotron instead uses a magnetic field alone to bend the particles, while an oscillating electric field across the gap speeds them up; (4) a magnetic force can never change the speed of a particle because it is always perpendicular to the velocity, so it does no work and only changes direction.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 4: Moving Charges and Magnetism",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_03",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Solids",
+      "question": "Compressibility is defined as the reciprocal of the bulk modulus. Among solids, liquids and gases, compressibility is greatest for:",
+      "options": [
+        "Solids",
+        "Liquids",
+        "Gases",
+        "It is the same for all three"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A gas has the smallest bulk modulus because its molecules are far apart, so a given pressure produces a large fractional change in volume. Also worth knowing: (1) bulk modulus K = -P/(ΔV/V), and the minus sign appears because volume decreases as pressure rises; (2) bulk modulus is the only elastic modulus that applies to all three states, since liquids and gases have no shape elasticity and so no Young's or shear modulus; (3) for a gas the value depends on the process, being P for an isothermal change and γP for an adiabatic one, which is why Laplace corrected Newton's formula for the speed of sound; (4) the near incompressibility of liquids is what makes hydraulic brakes and lifts possible.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 8: Mechanical Properties of Solids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_04",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "According to Planck's quantum theory, the energy of one quantum of radiation of frequency v is:",
+      "options": [
+        "Proportional to the intensity of the radiation",
+        "E = hv, proportional to the frequency",
+        "Independent of the frequency",
+        "E = hv², proportional to the square of the frequency"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Planck proposed that energy is absorbed or emitted only in whole multiples of hv, not continuously. Also worth knowing: (1) the total energy is therefore nhv, where n is a whole number, which is what the word quantised means; (2) the idea explained the black body radiation curve, which classical physics had failed to fit at short wavelengths; (3) Einstein extended it to light itself as photons and so explained the photoelectric effect, for which he received the Nobel Prize; (4) since E = hc/λ as well, a shorter wavelength carries more energy per photon, which is why ultraviolet light damages skin while visible light does not.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_05",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "A lead storage battery is called a secondary cell because:",
+      "options": [
+        "It produces only a very small voltage",
+        "It can be recharged by passing current in the opposite direction, reversing the cell reaction",
+        "It uses a solid electrolyte",
+        "It can be used only once"
+      ],
+      "correctAnswer": 1,
+      "explanation": "On discharge both electrodes become lead sulphate, and on recharging the reaction runs backwards to restore lead and lead dioxide. Also worth knowing: (1) the anode is lead, the cathode is lead dioxide and the electrolyte is about 38 percent sulphuric acid; (2) sulphuric acid is consumed during discharge, so the density of the electrolyte falls and can be used to judge the state of charge; (3) a dry cell is a primary cell and cannot be recharged, because its reaction is not reversible; (4) a fuel cell differs from both, since it is not charged or discharged at all but simply runs as long as the reactants are supplied.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_06",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "The lattice enthalpy of an ionic solid is highest when:",
+      "options": [
+        "The ions are large and carry low charges",
+        "The ions are small and carry high charges",
+        "The ions are large and carry high charges",
+        "Lattice enthalpy does not depend on the ions at all"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lattice enthalpy rises with the product of the charges and falls as the interionic distance grows, so small highly charged ions bind most strongly. Also worth knowing: (1) this is why MgO has a far higher lattice enthalpy and melting point than NaCl, since both ions carry two units of charge; (2) lattice enthalpy cannot be measured directly and is found instead from the Born-Haber cycle, which is an application of Hess's law; (3) a high lattice enthalpy tends to lower solubility, because the hydration enthalpy released must overcome it for the solid to dissolve; (4) Fajans' rules use the same two factors, size and charge, to predict covalent character, so a small highly charged cation both binds strongly and polarises its partner.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_07",
+      "subject": "Botany",
+      "topic": "Biological Classification",
+      "question": "Slime moulds are saprophytic protists in which the body, under suitable conditions, forms an aggregation called a:",
+      "options": [
+        "Mycelium",
+        "Plasmodium",
+        "Thallus",
+        "Protonema"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The plasmodium is a mass of protoplasm that can grow to several feet and creeps over decaying twigs and leaves, engulfing organic matter. Also worth knowing: (1) under unfavourable conditions the plasmodium differentiates and forms fruiting bodies bearing spores at their tips; (2) the spores have true walls, are extremely resistant and survive for many years, and they spread by air currents; (3) do not confuse this plasmodium with Plasmodium the malarial parasite, which is a sporozoan protozoan and a completely different organism; (4) slime moulds are placed in Kingdom Protista and not Fungi, even though the name says mould, which is a reminder that common names can mislead.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 2: Biological Classification",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_08",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "The occurrence of more than one embryo in a single seed is called:",
+      "options": [
+        "Parthenocarpy",
+        "Polyembryony",
+        "Apomixis",
+        "Double fertilisation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If the seeds of an orange are taken out and squeezed, more than one embryo is often seen, which is a familiar example of polyembryony. Also worth knowing: (1) the extra embryos usually arise from the nucellus or the integuments, so they are genetically identical to the mother plant; (2) such nucellar embryos make it possible to raise many identical seedlings, which is valuable for preserving the quality of a hybrid variety; (3) hybrid vigour is normally lost in the next generation, so farmers must buy hybrid seed each year, and apomictic or polyembryonic seed would remove that cost; (4) polyembryony is not the same as parthenocarpy, which gives a fruit with no seed at all, nor as apomixis, which gives a seed formed without fertilisation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_09",
+      "subject": "Zoology",
+      "topic": "Structural Organisation in Animals",
+      "question": "Hyaline cartilage differs from bone in that cartilage:",
+      "options": [
+        "Has a matrix of collagen fibres with very little calcium, so it stays pliable",
+        "Is harder than bone",
+        "Contains no cells at all",
+        "Is found only in the limbs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The chondrocytes of cartilage sit in small cavities called lacunae within a solid but pliable matrix, while bone matrix is heavily mineralised with calcium salts. Also worth knowing: (1) hyaline cartilage is found in the tips of the nose, the ends of long bones, the trachea and the larynx; (2) bone cells or osteocytes also lie in lacunae, but bone has a rich blood supply through Haversian canals whereas cartilage is largely avascular, which is why cartilage heals so slowly; (3) the limb bones of a human foetus are first laid down as cartilage and are later replaced by bone, a process called ossification; (4) both are connective tissues, so their cells are widely spaced in an abundant matrix, which is the defining feature of that tissue type.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 7: Structural Organisation in Animals",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261208_en_10",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "A few individuals of a species are carried by a storm to a distant island and found a new population whose allele frequencies differ markedly from the parent population. This is an example of:",
+      "options": [
+        "Natural selection favouring the fittest",
+        "Genetic drift, specifically the founder effect",
+        "Directional mutation",
+        "Convergent evolution"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Genetic drift is a change in allele frequency due to chance alone, and it is strongest in a small population, where the few founders happen to carry an unrepresentative sample of alleles. Also worth knowing: (1) drift is random and does not depend on whether an allele is useful, which is exactly what distinguishes it from natural selection; (2) when the drifted population becomes so different that it can no longer interbreed with the original, it is recognised as a new species; (3) a bottleneck effect is the other main form of drift, where a disaster reduces a large population to a few survivors; (4) genetic drift is one of the five factors, along with gene flow, mutation, recombination and natural selection, whose absence the Hardy-Weinberg equilibrium assumes.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    }
+  ]
+}
