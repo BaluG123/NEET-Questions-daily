@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "language": "en",
+  "title": "Daily Dose — 9 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261209_en_01",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "A semiconductor diode is called a non-ohmic device because for it:",
+      "options": [
+        "The current is always zero",
+        "The graph of V against I is not a straight line, so V/I is not constant",
+        "Ohm's law applies perfectly",
+        "The resistance is always infinite"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ohm's law holds only when V/I stays constant, and for a diode the ratio changes with the applied voltage and even with its sign. Also worth knowing: (1) a diode also conducts very differently in the two directions, so the V-I graph is not even symmetrical about the origin, which is exactly what makes rectification possible; (2) a metallic conductor at constant temperature is ohmic, but heating it changes its resistance, so Ohm's law assumes constant physical conditions; (3) for a non-ohmic device one speaks of dynamic resistance ΔV/ΔI at a particular operating point rather than a single resistance; (4) other non-ohmic examples in the NCERT text include a vacuum tube, an electrolyte like water with impurities, and a thermistor, whose resistance changes sharply with temperature.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_02",
+      "subject": "Physics",
+      "topic": "Thermodynamics",
+      "question": "The second law of thermodynamics, in the Kelvin-Planck statement, asserts that it is impossible to build an engine which:",
+      "options": [
+        "Converts heat into work with any efficiency at all",
+        "Takes heat from a single reservoir and converts it completely into work, with no other effect",
+        "Obeys the first law of thermodynamics",
+        "Has an efficiency less than one"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Such an engine would not violate the first law, since energy would still be conserved, yet it is impossible, which shows the second law carries genuinely new information. Also worth knowing: (1) a heat engine must always reject some heat to a sink, so its efficiency is necessarily less than 100 percent; (2) the Clausius statement is the equivalent refrigerator form, that heat cannot flow by itself from a colder body to a hotter one; (3) the second law is what gives thermodynamic processes a direction in time, which the first law alone does not; (4) no engine working between two given temperatures can beat the Carnot efficiency 1 - T₂/T₁, and a Carnot engine achieves it only because every step is reversible.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 11: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_03",
+      "subject": "Physics",
+      "topic": "Electromagnetic Induction",
+      "question": "The mutual inductance of a pair of coils depends on:",
+      "options": [
+        "The current flowing in the primary coil",
+        "Their geometry, separation, relative orientation and the medium between them",
+        "The resistance of the coils only",
+        "The emf induced in the secondary coil"
+      ],
+      "correctAnswer": 1,
+      "explanation": "M is defined by e = -M dI/dt, so like self inductance it is fixed by the arrangement and not by the current or the emf at any instant. Also worth knowing: (1) M is the same whichever coil is treated as primary, a reciprocity that is far from obvious but always holds; (2) an iron core sharply raises M, because the relative permeability of iron is in the hundreds, which is why transformer coils share a core; (3) M is maximum when the two coils are coaxial and coplanar and falls to nearly zero when their axes are perpendicular, since the flux linkage vanishes; (4) the transformer is the chief application of mutual inductance, while a choke coil and the back emf of a motor are applications of self inductance.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 6: Electromagnetic Induction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_04",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "Bromoform, iodoform and carbon tetrachloride are heavier than water. In general, for the same alkyl group the density of a haloalkane:",
+      "options": [
+        "Decreases from the chloride to the iodide",
+        "Increases from the chloride to the iodide",
+        "Is the same for all the halogens",
+        "Is always less than that of water"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Density rises as the halogen gets heavier, because the mass per molecule increases much faster than the molecular volume. Also worth knowing: (1) for the same halogen, density falls as the alkyl chain gets longer, so the trend works both ways; (2) density also rises with the number of halogen atoms, which is why CCl₄ is denser than CHCl₃; (3) this is why a chloroform or carbon tetrachloride layer settles below water in a separating funnel, a point often tested in practical questions; (4) despite being polar, haloalkanes are insoluble in water but mix freely with organic solvents, since they cannot form hydrogen bonds with water.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_05",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "Which of the following correctly distinguishes the rate of a reaction from its rate constant?",
+      "options": [
+        "Both are the same quantity with different names",
+        "The rate changes as the reaction proceeds, while the rate constant is fixed at a given temperature",
+        "The rate constant changes with concentration but the rate does not",
+        "Neither depends on temperature"
+      ],
+      "correctAnswer": 1,
+      "explanation": "As reactants are used up their concentration falls, so the rate falls, but k depends only on temperature and the presence of a catalyst. Also worth knowing: (1) k equals the rate when all reactant concentrations are unity, which is why it is also called the specific reaction rate; (2) the unit of rate is always mol L⁻¹ s⁻¹, whereas the unit of k changes with the order of the reaction; (3) average rate is measured over a time interval while instantaneous rate is the slope of the concentration-time curve at one instant; (4) k rises sharply with temperature as described by the Arrhenius equation, roughly doubling for every ten degree rise.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_06",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "If the equilibrium constant for the reaction A + B ⇌ C + D is K, then the equilibrium constant for the reverse reaction C + D ⇌ A + B is:",
+      "options": [
+        "K",
+        "1/K",
+        "-K",
+        "K²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The equilibrium constant is a ratio of product to reactant concentrations, so reversing the equation simply inverts the ratio. Also worth knowing: (1) if the equation is multiplied throughout by n, the new constant is Kⁿ, and halving the equation gives the square root of K; (2) when two reactions are added, their constants are multiplied, which is the equilibrium analogue of Hess's law; (3) a very large K means the reaction goes nearly to completion, while a very small K means it barely proceeds, and K near 1 means appreciable amounts of all species are present; (4) K depends only on temperature, so changing concentration or pressure shifts the position of equilibrium but never changes K itself.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_07",
+      "subject": "Botany",
+      "topic": "The Living World",
+      "question": "A taxonomic aid that contains a comprehensive account of all the known species of one particular taxon is called a:",
+      "options": [
+        "Flora",
+        "Monograph",
+        "Manual",
+        "Catalogue"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A monograph is devoted to one taxon and covers every species known in it, which makes it the most detailed of these aids. Also worth knowing: (1) a flora lists the actual habitat and distribution of the plants of a given area, so it answers where rather than what; (2) a manual is a handbook that helps identify the names and characters of organisms found in an area; (3) a taxonomic key works on pairs of contrasting characters, and because each couplet offers two choices it is called a dichotomous key; (4) herbaria, botanical gardens, museums and zoological parks are the other aids, and together these are the tools on which all classification work rests.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 1: The Living World",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_08",
+      "subject": "Botany",
+      "topic": "Respiration in Plants",
+      "question": "The formation of ATP directly from a phosphorylated intermediate, as happens twice during glycolysis, is called:",
+      "options": [
+        "Oxidative phosphorylation",
+        "Substrate level phosphorylation",
+        "Photophosphorylation",
+        "Chemiosmosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A phosphate group is handed straight from the substrate to ADP, with no electron transport chain and no proton gradient involved. Also worth knowing: (1) this happens when 1,3-bisphosphoglycerate becomes 3-phosphoglycerate and again when phosphoenolpyruvate becomes pyruvate; (2) one more substrate level phosphorylation occurs in the Krebs cycle, at the succinyl CoA to succinic acid step, giving GTP or ATP; (3) oxidative phosphorylation instead makes ATP using the energy of electrons flowing down the respiratory chain, and it needs oxygen as the final acceptor; (4) photophosphorylation is the same chemiosmotic mechanism driven by light in the chloroplast rather than by respiratory substrates.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 12: Respiration in Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_09",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "The receptors for taste and smell in humans are best described as:",
+      "options": [
+        "Photoreceptors",
+        "Chemoreceptors that detect dissolved and volatile chemicals respectively",
+        "Mechanoreceptors",
+        "Thermoreceptors"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gustatory receptors in the taste buds respond to chemicals dissolved in saliva, while olfactory receptors in the nasal epithelium respond to chemicals carried in air. Also worth knowing: (1) the two work closely together, which is why food seems tasteless when a cold blocks the nose; (2) the rods and cones of the retina are photoreceptors, the hair cells of the cochlea are mechanoreceptors and free nerve endings in the skin include thermoreceptors and pain receptors; (3) olfactory receptors are unusual among neurons in being replaced through life, which is why a damaged sense of smell can sometimes recover; (4) all these receptors convert a stimulus into a nerve impulse, and the sensation itself is produced only when the cerebral cortex interprets that impulse.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Neural Control and Coordination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261209_en_10",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "Which of the following is correctly described as a biological carcinogen?",
+      "options": [
+        "Ionising X-rays and gamma rays",
+        "Oncogenic viruses carrying viral oncogenes",
+        "Tobacco smoke",
+        "Ultraviolet radiation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Carcinogens are grouped as physical, chemical and biological, and the oncogenic viruses are the biological group. Also worth knowing: (1) X-rays, gamma rays and ultraviolet radiation are physical carcinogens and act by damaging DNA; (2) the chemicals in tobacco smoke are chemical carcinogens and account for a large share of lung and throat cancers; (3) normal cells carry cellular oncogenes or proto-oncogenes, which can turn a normal cell cancerous when activated under certain conditions; (4) cancer treatment relies on surgery, radiotherapy and chemotherapy, and interferon given as a biological response modifier helps activate the patient's own immune system against the tumour.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    }
+  ]
+}
