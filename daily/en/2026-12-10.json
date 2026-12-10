@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "language": "en",
+  "title": "Daily Dose — 10 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261210_en_01",
+      "subject": "Physics",
+      "topic": "System of Particles and Rotational Motion",
+      "question": "The angular momentum of a rigid body rotating about a fixed axis is L = Iω. Its SI unit is:",
+      "options": [
+        "kg m s⁻¹",
+        "kg m² s⁻¹",
+        "kg m² s⁻²",
+        "N m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Moment of inertia is in kg m² and angular velocity in s⁻¹, so L is in kg m² s⁻¹, which is the same as J s. Also worth knowing: (1) angular momentum is the rotational analogue of linear momentum, and torque is related to it by τ = dL/dt just as F = dp/dt; (2) with no external torque L stays constant, which is why a diver tucking in spins faster and a planet speeds up near the Sun; (3) for a particle L = mvr sin θ, so a body moving in a straight line still has angular momentum about any point not on its line of motion; (4) Planck's constant has these very dimensions, which is why Bohr's condition L = nh/2π is dimensionally consistent.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 6: System of Particles and Rotational Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_02",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "For a radioactive sample with decay constant λ, the relation between the half-life T and the mean life τ is:",
+      "options": [
+        "T = τ",
+        "T = 0.693 τ",
+        "T = 1.44 τ",
+        "T = 2 τ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since T = 0.693/λ and τ = 1/λ, dividing gives T = 0.693 τ, so the half-life is always shorter than the mean life. Also worth knowing: (1) the mean life is the average life of all the nuclei, and after one mean life the undecayed fraction is 1/e, about 37 percent, rather than 50 percent; (2) the decay law N = N₀e^(-λt) means decay is exponential, so a radioactive sample never becomes completely free of the parent nuclide; (3) activity is the rate of decay, A = λN, measured in becquerel for one disintegration per second, and 1 curie is 3.7 × 10¹⁰ Bq; (4) λ depends only on the nuclide and cannot be changed by temperature, pressure or chemical state, which is why carbon dating works reliably.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_03",
+      "subject": "Physics",
+      "topic": "Ray Optics and Optical Instruments",
+      "question": "A thin convex lens of glass is taken from air and completely immersed in water. Its focal length will:",
+      "options": [
+        "Remain unchanged",
+        "Increase, so the lens becomes less converging",
+        "Decrease, so the lens becomes more converging",
+        "Become negative, so the lens becomes diverging"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By the lens maker's formula 1/f = (μ - 1)(1/R₁ - 1/R₂), where μ is the refractive index of the lens relative to the surrounding medium. In water that relative value drops from about 1.5 to about 1.13, so (μ - 1) shrinks and f grows. Also worth knowing: (1) if the lens were made of a material of refractive index lower than the surrounding medium, (μ - 1) would turn negative and a convex lens would actually diverge light; (2) a lens of the same refractive index as the medium becomes invisible and has infinite focal length, since no refraction occurs at its surfaces; (3) power P = 1/f falls in water, which is why vision is blurred underwater, the cornea losing much of its converging effect; (4) the focal length also depends on wavelength, so violet focuses closer than red, and this is the origin of chromatic aberration.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 9: Ray Optics and Optical Instruments",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_04",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "The ground state electronic configuration of copper (Z = 29) is [Ar] 3d¹⁰ 4s¹ rather than [Ar] 3d⁹ 4s². This is because:",
+      "options": [
+        "The 4s orbital is always filled last",
+        "A completely filled d subshell is extra stable, from symmetrical distribution and greater exchange energy",
+        "Copper has only 28 electrons",
+        "The 3d orbital is higher in energy than 4p"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One 4s electron shifts to 3d because the energy gained by completing the d subshell outweighs the small energy cost of the shift. Also worth knowing: (1) chromium is the other first row exception, being 3d⁵ 4s¹ for the same reason, a half filled subshell also being extra stable; (2) exchange energy is released when electrons of the same spin in degenerate orbitals swap positions, and more such swaps are possible in a half or fully filled subshell; (3) the 4s orbital fills before 3d by the (n + l) rule, but once filled the 3d level falls below 4s, which is why transition metals lose 4s electrons first on ionisation; (4) this is also why Cu⁺ with 3d¹⁰ is colourless and diamagnetic while Cu²⁺ with 3d⁹ is blue and paramagnetic.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_05",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "Fibrous proteins differ from globular proteins in that fibrous proteins are:",
+      "options": [
+        "Generally soluble in water and have a compact rounded shape",
+        "Generally insoluble in water, with polypeptide chains running parallel and held by hydrogen and disulphide bonds",
+        "Always enzymes",
+        "Made of nucleotides rather than amino acids"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The parallel sheet or rod like arrangement makes fibrous proteins tough and insoluble, which suits a structural role. Also worth knowing: (1) keratin in hair and nails, collagen in tendons and myosin in muscle are fibrous, while insulin and albumin are globular; (2) globular proteins fold into a compact tertiary shape with hydrophobic residues tucked inside and hydrophilic ones outside, which is what makes them water soluble; (3) all enzymes are globular, since catalysis needs a precisely shaped active site; (4) denaturation destroys the secondary and tertiary structure while leaving the primary sequence intact, which is why a boiled egg cannot be unboiled.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_06",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "The standard Gibbs energy change of a reaction is related to its equilibrium constant by ΔG° = -RT ln K. It follows that when ΔG° is negative:",
+      "options": [
+        "K is less than 1, so reactants predominate at equilibrium",
+        "K is greater than 1, so products predominate at equilibrium",
+        "K is exactly zero",
+        "K is negative"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A negative ΔG° makes ln K positive, so K exceeds 1 and the equilibrium lies towards the products. Also worth knowing: (1) when ΔG° is zero, K equals 1 and neither side predominates; (2) K can never be negative, since it is a ratio of concentrations, so an answer giving a negative K must be wrong on inspection; (3) ΔG° is the value under standard conditions while ΔG is the value at any instant, and it is ΔG, not ΔG°, that must be negative for a spontaneous change and zero at equilibrium; (4) a reaction can have a positive ΔG° and still proceed appreciably if concentrations are kept far from standard, which is how many coupled reactions work in living cells.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_07",
+      "subject": "Botany",
+      "topic": "Morphology of Flowering Plants",
+      "question": "Reticulate venation, in which the veinlets form a network, is characteristic of:",
+      "options": [
+        "Most dicotyledonous leaves",
+        "Most monocotyledonous leaves",
+        "All gymnosperms",
+        "Only aquatic plants"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In dicots the veinlets branch and rejoin to form a net, while in monocots the veins run parallel to one another. Also worth knowing: (1) Calophyllum and banana are the classic exceptions, a dicot with parallel venation and a monocot with reticulate venation, so venation alone is not conclusive; (2) the same dicot and monocot contrast appears in the root system, tap in dicots and fibrous in monocots, and in the flower, usually pentamerous against trimerous; (3) veins are vascular bundles, so they conduct water and food and also give the lamina mechanical support; (4) a monocot leaf is usually isobilateral with stomata on both surfaces, while a dicot leaf is dorsiventral with more stomata on the lower surface.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 5: Morphology of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_08",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "One important finding of the Human Genome Project was that the human genome contains:",
+      "options": [
+        "About 3 million base pairs and about 100000 genes",
+        "About 3164.7 million base pairs but only around 30000 genes",
+        "About 3 billion genes",
+        "Fewer base pairs than a bacterium"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The gene count came out far lower than the 80000 to 140000 that had been expected, which was one of the project's biggest surprises. Also worth knowing: (1) less than 2 percent of the genome codes for proteins, while a large part is repetitive sequence of no known coding function; (2) the average gene is about 3000 bases, but dystrophin is the largest known human gene at 2.4 million bases; (3) chromosome 1 has the most genes at 2968 and the Y chromosome the fewest at 231; (4) about 1.4 million sites of single base pair difference, called SNPs, have been identified, and these are what make individual genetic variation and personalised medicine possible.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_09",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "Angina pectoris is best described as:",
+      "options": [
+        "A permanent stoppage of the heart",
+        "Chest pain arising when the heart muscle does not receive enough oxygen",
+        "An inflammation of the heart valves",
+        "A sudden fall in blood pressure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Narrowed coronary arteries cannot deliver enough oxygen to the myocardium, especially during exertion, and the resulting pain is called angina. Also worth knowing: (1) the narrowing itself is coronary artery disease or atherosclerosis, in which deposits of calcium, fat and cholesterol thicken the artery wall; (2) angina can occur at any age but is commoner in middle aged and older people, and it is a warning sign rather than the disease itself; (3) a heart attack occurs when the muscle is actually damaged by a blocked supply, while heart failure means the heart cannot pump enough to meet the body's needs; (4) the coronary arteries supply the heart muscle itself, so blood passing through the chambers does not nourish the heart wall, a point often misunderstood.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261210_en_10",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "True metameric segmentation, in which the body is externally and internally divided into repeating segments, is first seen in phylum:",
+      "options": [
+        "Platyhelminthes",
+        "Annelida",
+        "Arthropoda",
+        "Mollusca"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In annelids such as the earthworm the body wall, coelom, muscles, nephridia and nerve ganglia all repeat segment by segment, which is what makes the segmentation true. Also worth knowing: (1) the segments are called metameres and the phenomenon metamerism, and in a tapeworm the apparent segments or proglottids are only external, so that is pseudometamerism; (2) arthropods are also segmented but their segments are fused into distinct regions such as head, thorax and abdomen, so the repetition is less obvious; (3) annelids were also the first truly coelomate animals, the coelom being lined entirely by mesoderm; (4) segmentation allows different segments to specialise, which is a major step in the evolution of complex body plans.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 4: Animal Kingdom",
+      "language": "en"
+    }
+  ]
+}
