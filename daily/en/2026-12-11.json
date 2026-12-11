@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "language": "en",
+  "title": "Daily Dose — 11 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261211_en_01",
+      "subject": "Physics",
+      "topic": "Waves",
+      "question": "A person claps near a tall wall and hears a distinct echo. Taking the speed of sound as 340 m s⁻¹ and the least time interval for two sounds to be heard separately as 0.1 s, the minimum distance of the wall must be about:",
+      "options": [
+        "34 m",
+        "17 m",
+        "68 m",
+        "3.4 m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sound must travel to the wall and back in at least 0.1 s, so 2d = 340 × 0.1 = 34 m, giving d = 17 m. Also worth knowing: (1) the 0.1 s figure is the persistence of hearing, the time for which a sound sensation lingers in the brain, so a shorter gap merges the two sounds; (2) since the speed of sound rises with temperature, this minimum distance is slightly greater on a hot day; (3) reverberation is the repeated reflection that makes a sound persist in a hall, and it is reduced by covering walls with absorbing material such as curtains and perforated boards; (4) echo is used practically in SONAR and in ultrasound scanning, where the time delay of the reflected pulse gives the distance to the reflecting surface.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 14: Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_02",
+      "subject": "Physics",
+      "topic": "Alternating Current",
+      "question": "A moving coil galvanometer connected directly across an alternating supply shows no steady deflection. The reason is that:",
+      "options": [
+        "No current flows at all in the circuit",
+        "The average value of alternating current over a full cycle is zero, and the coil cannot follow the rapid reversals",
+        "The galvanometer has infinite resistance",
+        "Alternating current does no work"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A moving coil instrument responds to the mean current, and for a sinusoidal supply the positive and negative halves cancel exactly, so the needle only quivers about zero. Also worth knowing: (1) current certainly flows and certainly does work, since heating depends on I² and is positive in both half cycles, which is why the rms value and not the mean is used for AC; (2) the mean over just a half cycle is not zero but 2I₀/π, about 0.637 I₀, so the quantity must always be defined over a stated interval; (3) a hot wire ammeter works on AC because it depends on the heating effect, and it reads the rms value; (4) a rectifier placed before the galvanometer lets it read AC, which is the principle of a multimeter's AC range.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 7: Alternating Current",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_03",
+      "subject": "Physics",
+      "topic": "Kinetic Theory",
+      "question": "According to the law of equipartition of energy, in thermal equilibrium the energy associated with each degree of freedom of a molecule is:",
+      "options": [
+        "kT",
+        "½kT",
+        "3/2 kT",
+        "2kT"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each translational or rotational degree of freedom carries ½kT per molecule, so a monatomic gas with three such degrees has 3/2 kT in all. Also worth knowing: (1) a vibrational mode is an exception and carries kT, not ½kT, because it has both kinetic and potential energy terms; (2) this law is what lets one predict Cv as (f/2)R and hence γ = 1 + 2/f, so measuring γ reveals how many degrees of freedom a molecule actually uses; (3) vibrational modes are frozen out at ordinary temperature and switch on only when the gas is hot enough, which is why Cv of a diatomic gas rises at high temperature; (4) the law explains why the molar specific heat of most solids is close to 3R, the Dulong and Petit value, since each atom has three vibrational modes each carrying kT.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 12: Kinetic Theory",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_04",
+      "subject": "Chemistry",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "question": "Fluorine is the strongest oxidising agent among the halogens even though chlorine has a more negative electron gain enthalpy. This is mainly because fluorine has:",
+      "options": [
+        "A very high electron gain enthalpy alone",
+        "A low bond dissociation enthalpy and a very high hydration enthalpy of its ion",
+        "The largest atomic size in the group",
+        "No tendency to gain electrons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Oxidising power in solution depends on three steps together, namely breaking the X-X bond, gaining an electron and hydrating the ion, and fluorine wins overwhelmingly on the first and third. Also worth knowing: (1) the F-F bond is weak because the two small atoms bring their lone pairs very close, so repulsion weakens the bond; (2) the small F⁻ ion has a very high charge density and so releases a great deal of hydration energy; (3) fluorine's electron gain enthalpy is actually less negative than chlorine's because the incoming electron enters the compact 2p subshell where repulsion is severe; (4) the overall order of oxidising power is F₂ greater than Cl₂ greater than Br₂ greater than I₂, which is why fluorine displaces every other halogen from its salt solution.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 3: Classification of Elements and Periodicity in Properties",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_05",
+      "subject": "Chemistry",
+      "topic": "Alcohols, Phenols and Ethers",
+      "question": "Methanol is commonly called wood spirit. Even a small quantity taken internally is dangerous because in the body methanol is oxidised to:",
+      "options": [
+        "Ethanol, which is harmless",
+        "Methanal and then methanoic acid, which cause blindness and can be fatal",
+        "Carbon dioxide and water only",
+        "Glucose"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Methanol is oxidised in the liver to methanal and then to methanoic acid, and these products attack the retina and cause severe acidosis. Also worth knowing: (1) the name wood spirit comes from its original preparation by the destructive distillation of wood; (2) ethanol is given as an antidote because it competes for the same enzyme, alcohol dehydrogenase, and so slows the formation of the toxic products; (3) ethanol in moderate amounts is a central nervous system depressant, which is why it first causes loss of coordination and judgement rather than stimulation; (4) industrial spirit is ethanol deliberately mixed with methanol and a dye, called denaturing, to make it unfit to drink and so avoid beverage duty.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 7: Alcohols, Phenols and Ethers",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_06",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "In valence bond theory, an octahedral complex is called an inner orbital complex when the hybridisation involved is:",
+      "options": [
+        "sp³d², using the outer d orbitals",
+        "d²sp³, using the inner d orbitals of the penultimate shell",
+        "dsp²",
+        "sp³"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A strong field ligand forces the 3d electrons to pair up, freeing two 3d orbitals for d²sp³ hybridisation, and the result is a low spin inner orbital complex. Also worth knowing: (1) sp³d² hybridisation uses the outer 4d orbitals instead and gives a high spin outer orbital complex, as in [Ni(NH₃)₆]²⁺ and [FeF₆]³⁻; (2) [Co(NH₃)₆]³⁺ is the standard inner orbital example, being diamagnetic with all six d electrons paired; (3) valence bond theory can explain geometry and magnetic behaviour but it cannot explain why complexes are coloured or why ligands differ in field strength, which is where crystal field theory takes over; (4) the theory also gives no quantitative account of the stability order of complexes, another of its recognised limitations.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_07",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "The cell theory as finally stated holds that all living organisms are composed of cells and that all cells arise from pre-existing cells. An apparent exception to this theory is:",
+      "options": [
+        "Bacteria, which have no nucleus",
+        "Viruses, which are not made of cells at all",
+        "Fungi, which are multinucleate",
+        "Red blood cells, which lack a nucleus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A virus is only a nucleoprotein particle with no cell membrane, cytoplasm or organelles, so it falls outside the cell theory altogether. Also worth knowing: (1) Schleiden and Schwann proposed the first form of the theory, and Rudolf Virchow added the crucial idea that cells arise only from pre-existing cells; (2) bacteria and red blood cells are not exceptions at all, since both are genuine cells, one prokaryotic and the other simply lacking a nucleus at maturity; (3) Robert Hooke first saw and named cells in a slice of cork, but he was looking at dead cell walls, while Leeuwenhoek first saw living cells; (4) the smallest living cell is the mycoplasma at about 0.3 micrometre, and the largest is the ostrich egg, which shows how wide the range of a single cell can be.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_08",
+      "subject": "Botany",
+      "topic": "Ecosystem",
+      "question": "The pyramid of numbers in a single large tree supporting many insects and birds is:",
+      "options": [
+        "Upright, as in a grassland",
+        "Inverted, because one producer supports many consumers",
+        "Always a perfect rectangle",
+        "Impossible to draw"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Here a single producer at the base supports hundreds of herbivorous insects and those in turn support a smaller number of birds, so the base is narrower than the level above it. Also worth knowing: (1) the pyramid of biomass can also be inverted, as in a pond where a small standing crop of phytoplankton supports a much larger biomass of fish; (2) the pyramid of energy, however, can never be inverted, because energy is always lost as heat at each transfer; (3) all ecological pyramids ignore the fact that one species may occupy more than one trophic level, and they leave out saprophytes altogether, which is a recognised limitation; (4) the shape of a pyramid therefore depends on which parameter is plotted, so a single ecosystem can give an upright energy pyramid and an inverted number pyramid at the same time.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 12: Ecosystem",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_09",
+      "subject": "Zoology",
+      "topic": "Reproductive Health",
+      "question": "Saheli, developed at the Central Drug Research Institute in Lucknow, is notable because it is:",
+      "options": [
+        "A copper releasing intrauterine device",
+        "A non-steroidal oral contraceptive pill for women, taken once a week",
+        "A barrier method used by males",
+        "A surgical sterilisation technique"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Being non-steroidal, Saheli has very few side effects and needs to be taken only once a week, which is a notable Indian contribution to contraception. Also worth knowing: (1) ordinary oral pills are steroidal combinations of progestogen or progestogen with oestrogen and must be taken daily for 21 days each cycle; (2) they work mainly by inhibiting ovulation and implantation and by altering the quality of cervical mucus to repel sperms; (3) emergency contraception means progestogens or progestogen-oestrogen combinations taken within 72 hours of coitus, and it is not a routine method; (4) no contraceptive protects against sexually transmitted infections except the condom, which is why condoms are advised even alongside another method.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 3: Reproductive Health",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261211_en_10",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "Juxtamedullary nephrons differ from cortical nephrons in that in juxtamedullary nephrons:",
+      "options": [
+        "The loop of Henle is very short and the vasa recta is well developed",
+        "The loop of Henle runs deep into the medulla and the vasa recta is well developed",
+        "There is no glomerulus",
+        "Filtration does not occur at all"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A long loop dipping deep into the medulla, together with a well developed vasa recta, is exactly what allows the counter current mechanism to concentrate urine. Also worth knowing: (1) in a cortical nephron the loop is short, barely entering the medulla, and the vasa recta is absent or highly reduced; (2) the majority of nephrons in a human kidney are cortical, and only about 15 percent are juxtamedullary; (3) desert mammals such as the kangaroo rat have an unusually high proportion of long looped nephrons, which lets them pass almost solid urine; (4) the human kidney can concentrate urine to about four times the osmolarity of plasma, roughly 1200 milliosmoles per litre against 300, and this is entirely owing to that long loop and its parallel blood vessels.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    }
+  ]
+}
