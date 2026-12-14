@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-13",
+  "language": "en",
+  "title": "Daily Dose — 13 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261213_en_01",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "A parallel plate capacitor with air between the plates has a capacitance of 8 pF. If the distance between the plates is halved and the space between them is filled with a dielectric of dielectric constant K = 6, the new capacitance will be:",
+      "options": [
+        "24 pF",
+        "48 pF",
+        "96 pF",
+        "12 pF"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Capacitance is C = Kε₀A/d; halving d doubles C, and introducing K = 6 multiplies it by 6, giving C' = 6 × 2 × 8 = 96 pF. Also worth knowing: (1) if the battery stays connected while inserting a dielectric, potential V remains constant while charge Q, capacitance C, and stored energy U = ½CV² all increase by a factor K; (2) if the battery is disconnected first, charge Q remains constant while V, electric field E, and stored energy U = Q²/(2C) decrease by a factor K; (3) inserting a conducting slab (K = ∞) of thickness t reduces effective separation to (d − t), giving C = ε₀A/(d − t); (4) electric field between capacitor plates is uniform and equals σ/ε₀, independent of plate separation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 2: Electrostatic Potential and Capacitance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_02",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "In a radioactive sample, the activity drops to 1/16th of its initial value in 40 days. What is the half-life of the radioactive substance?",
+      "options": [
+        "5 days",
+        "10 days",
+        "20 days",
+        "2.5 days"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since A/A₀ = (1/2)ⁿ = 1/16 = (1/2)⁴, the number of half-lives elapsed is n = 4, giving T₁/₂ = 40 / 4 = 10 days. Also worth knowing: (1) mean life τ = 1/λ is related to half-life by T₁/₂ = 0.693 τ, so mean life is always longer than half-life (τ ≈ 1.44 T₁/₂); (2) the SI unit of activity is becquerel (1 Bq = 1 decay/s), while 1 curie (Ci) = 3.7 × 10¹⁰ Bq; (3) radioactive decay is a nuclear phenomenon completely unaffected by temperature, pressure, or chemical combination; (4) nuclear density is nearly constant (~2.3 × 10¹⁷ kg/m³) for all nuclei because nuclear radius scales as R = R₀A^(1/3).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_03",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "Two soap bubbles of radii r₁ and r₂ (r₁ < r₂) coalesce under isothermal conditions in vacuum to form a single bubble of radius R. Neglecting external pressure, R is equal to:",
+      "options": [
+        "r₁ + r₂",
+        "(r₁ + r₂)/2",
+        "√(r₁² + r₂²)",
+        "r₁r₂/(r₁ + r₂)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In vacuum (zero external pressure), surface energy is conserved during isothermal coalescence: 2 × 4πr₁²T + 2 × 4πr₂²T = 2 × 4πR²T, which simplifies directly to R = √(r₁² + r₂²). Also worth knowing: (1) a soap bubble has two free liquid surfaces, so excess pressure inside it is 4T/R, whereas a liquid drop in air or an air bubble inside water has only one free surface with excess pressure 2T/R; (2) when two bubbles are connected by a tube, air flows from the smaller bubble (higher excess pressure 4T/r₁) to the larger bubble until the smaller one shrinks further; (3) excess pressure inside a smaller drop is greater, which is why tiny droplets are nearly spherical against gravity; (4) detergent lowers surface tension T of water, allowing it to wet clothes and penetrate fine pores.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 9: Mechanical Properties of Fluids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_04",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "For a reaction to be spontaneous at all temperatures, the signs of enthalpy change (ΔH) and entropy change (ΔS) must be respectively:",
+      "options": [
+        "ΔH > 0 and ΔS < 0",
+        "ΔH < 0 and ΔS > 0",
+        "ΔH < 0 and ΔS < 0",
+        "ΔH > 0 and ΔS > 0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By the Gibbs-Helmholtz equation ΔG = ΔH − TΔS, when ΔH is negative (exothermic) and ΔS is positive (increase in randomness), ΔG is negative at every absolute temperature T > 0. Also worth knowing: (1) if ΔH > 0 and ΔS < 0, ΔG is positive at all temperatures, so the reaction is non-spontaneous at all temperatures; (2) if both ΔH < 0 and ΔS < 0, the reaction is spontaneous only at low temperatures (T < ΔH/ΔS); (3) if both ΔH > 0 and ΔS > 0, the reaction becomes spontaneous only at high temperatures (T > ΔH/ΔS); (4) at equilibrium, ΔG = 0 (not ΔG° = 0), and ΔG° = −RT ln K.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_05",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "Which of the following transition metal ions is colourless in aqueous solution?",
+      "options": [
+        "Ti³⁺ (Z = 22)",
+        "V³⁺ (Z = 23)",
+        "Cu⁺ (Z = 29)",
+        "Fe²⁺ (Z = 26)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Cu⁺ has a completely filled 3d¹⁰ configuration with zero unpaired electrons, so no d-d electronic transition can occur and its aqueous salts are colourless. Also worth knowing: (1) ions with either d⁰ (Sc³⁺, Ti⁴⁺) or d¹⁰ (Cu⁺, Zn²⁺) configurations are colourless and diamagnetic; (2) Ti³⁺ (3d¹, purple), V³⁺ (3d², green), and Fe²⁺ (3d⁶, pale green) all possess unpaired d-electrons that absorb visible light via d-d transitions; (3) MnO₄⁻ (permanganate, intense purple) and Cr₂O₇²⁻ (dichromate, orange) have d⁰ metal ions (Mn⁷⁺ and Cr⁶⁺), yet are intensely coloured due to ligand-to-metal charge transfer (LMCT); (4) spin-only magnetic moment is μ = √[n(n + 2)] BM, where n is the number of unpaired electrons.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_06",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "Which of the following compounds does NOT give a positive iodoform test (yellow precipitate of CHI₃ with I₂ and NaOH)?",
+      "options": [
+        "Ethanol",
+        "Propan-2-ol",
+        "Pentan-3-one",
+        "Acetophenone"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The iodoform test requires either a methyl ketone group (CH₃−C=O) or a secondary/primary alcohol that oxidises to it (CH₃−CH(OH)−); pentan-3-one (CH₃CH₂−CO−CH₂CH₃) is a diethyl ketone with no CH₃CO− group and fails the test. Also worth knowing: (1) ethanol is the only primary alcohol that gives a positive iodoform test because I₂/NaOH first oxidises it to acetaldehyde (CH₃CHO); (2) ethanal (CH₃CHO) is the only aldehyde that gives a positive iodoform test; (3) pentan-2-one gives a positive iodoform test while pentan-3-one does not, making this the classic JEE/NEET isomer distinction test; (4) esters and carboxylic acids containing CH₃CO− (like ethyl acetate or acetic acid) do NOT give the iodoform test because resonance lowers carbonyl electrophilicity.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_07",
+      "subject": "Botany",
+      "topic": "Cell Cycle and Cell Division",
+      "question": "During meiosis I, crossing over (exchange of genetic material between non-sister chromatids of homologous chromosomes) takes place in which substage of prophase I?",
+      "options": [
+        "Leptotene",
+        "Zygotene",
+        "Pachytene",
+        "Diakinesis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Crossing over occurs during pachytene at recombination nodules, mediated by the enzyme recombinase, producing genetic variation among gametes. Also worth knowing: (1) zygotene is characterized by pairing of homologous chromosomes (synapsis) and formation of the synaptonemal complex, making bivalents/tetrads clearly visible; (2) diplotene is marked by dissolution of the synaptonemal complex and appearance of X-shaped chiasmata, and in oocytes of some vertebrates diplotene can last for months or years; (3) diakinesis represents terminalisation of chiasmata, disappearance of the nucleolus, and breakdown of the nuclear envelope; (4) DNA replication takes place only once during S-phase before meiosis I, never between meiosis I and meiosis II (interkinesis).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 10: Cell Cycle and Cell Division",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_08",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "In a typical angiosperm embryo sac at maturity, the total number of cells and nuclei are respectively:",
+      "options": [
+        "8 cells and 7 nuclei",
+        "7 cells and 8 nuclei",
+        "8 cells and 8 nuclei",
+        "7 cells and 7 nuclei"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A mature Polygonum-type embryo sac is 7-celled and 8-nucleate: three antipodals at the chalazal end, two synergids plus one egg cell (egg apparatus) at the micropylar end, and one large central cell containing two polar nuclei. Also worth knowing: (1) the filiform apparatus at the micropylar tip of synergids guides the pollen tube into one of the synergids; (2) double fertilization is unique to angiosperms: syngamy (male gamete + egg → diploid zygote, 2n) plus triple fusion (second male gamete + two polar nuclei → triploid primary endosperm nucleus, 3n); (3) perisperm is persistent residual nucellus found in seeds like black pepper and beet; (4) apomixis is seed formation without fertilization (mimicking sexual reproduction), widely seen in Asteraceae and grasses.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_09",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "During the transmission of a nerve impulse across a chemical synapse, the influx of which ion into the axon terminal triggers the fusion of synaptic vesicles with the pre-synaptic membrane?",
+      "options": [
+        "Na⁺",
+        "K⁺",
+        "Ca²⁺",
+        "Cl⁻"
+      ],
+      "correctAnswer": 2,
+      "explanation": "When an action potential reaches the axon terminal (synaptic knob), voltage-gated Ca²⁺ channels open and Ca²⁺ ions flow inward, causing synaptic vesicles to fuse with the pre-synaptic membrane and release neurotransmitters into the synaptic cleft. Also worth knowing: (1) at resting membrane potential (−70 mV), the axonal membrane is much more permeable to K⁺ than to Na⁺, and the Na⁺-K⁺ pump actively transports 3 Na⁺ outwards for every 2 K⁺ inwards; (2) depolarisation (action potential spike) is caused by rapid influx of Na⁺ ions through voltage-gated Na⁺ channels; (3) repolarisation is restored by rapid efflux of K⁺ ions; (4) electrical synapses are rare in the human body, allow bidirectional current flow directly through gap junctions, and conduct impulses faster than chemical synapses.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Neural Control and Coordination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261213_en_10",
+      "subject": "Zoology",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "If a foreign DNA fragment is ligated into the BamHI restriction site of the cloning vector pBR322, the recombinant bacteria will:",
+      "options": [
+        "Grow on both ampicillin and tetracycline media",
+        "Grow on ampicillin medium but fail to grow on tetracycline medium",
+        "Grow on tetracycline medium but fail to grow on ampicillin medium",
+        "Fail to grow on both ampicillin and tetracycline media"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In pBR322, the BamHI and SalI restriction sites lie inside the tetracycline resistance gene (tetᴿ); inserting foreign DNA here causes insertional inactivation of tetᴿ while leaving the ampicillin resistance gene (ampᴿ) intact. Also worth knowing: (1) PstI and PvuI sites lie inside the ampᴿ gene, so insertion there makes recombinants ampicillin-sensitive and tetracycline-resistant; (2) rop codes for proteins involved in the replication of the plasmid, and ori is the origin of replication that also controls copy number; (3) blue-white screening uses insertional inactivation of the β-galactosidase (lacZ) gene: non-recombinants produce blue colonies with chromogenic substrate, while recombinants produce white colonies; (4) PCR steps in strict order are Denaturation (94 °C), Annealing (50–60 °C), and Extension (72 °C using thermostable Taq polymerase from Thermus aquaticus).",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 9: Biotechnology: Principles and Processes",
+      "language": "en"
+    }
+  ]
+}

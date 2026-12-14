@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-12",
+  "language": "en",
+  "title": "Daily Dose — 12 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261212_en_01",
+      "subject": "Physics",
+      "topic": "Ray Optics and Optical Instruments",
+      "question": "A ray of light enters a glass prism of refracting angle A and refractive index μ = cot(A/2). If the ray suffers minimum deviation, the angle of minimum deviation is:",
+      "options": [
+        "90° − A",
+        "180° − 2A",
+        "90° − A/2",
+        "180° − A"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At minimum deviation, μ = sin[(A + δm)/2] / sin(A/2). Setting cot(A/2) = cos(A/2)/sin(A/2) = sin(90° − A/2)/sin(A/2) gives (A + δm)/2 = 90° − A/2, so δm = 180° − 2A. Also worth knowing: (1) at minimum deviation the ray passes symmetrically through the prism, so angle of incidence equals angle of emergence (i = e) and r₁ = r₂ = A/2; (2) for a thin prism with small angle A, the deviation is independent of the angle of incidence and equals (μ − 1)A; (3) total internal reflection occurs inside a prism if A exceeds twice the critical angle (A > 2ic), which is why a 45°–90°–45° crown glass prism bends light by 90° or 180° without loss; (4) chromatic dispersion happens because μ varies slightly with wavelength, violet bending most and red least.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 9: Ray Optics and Optical Instruments",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_02",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "If the radius of the Earth were to shrink by 1% while its mass remained unchanged, the acceleration due to gravity on the Earth's surface would:",
+      "options": [
+        "Decrease by 1%",
+        "Increase by 1%",
+        "Increase by 2%",
+        "Decrease by 2%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Surface gravity is g = GM/R², so for constant mass M, a small fractional change gives Δg/g = −2(ΔR/R) = −2(−1%) = +2%, meaning g increases by 2%. Also worth knowing: (1) if instead the density ρ remained constant while R shrank by 1%, then g = (4/3)πGρR would decrease by 1%; (2) g decreases both above the surface as g(1 − 2h/R) for small height h and below the surface as g(1 − d/R) at depth d, vanishing completely at the centre; (3) Earth's rotation reduces effective g most at the equator (g − ω²R) and has zero effect at the poles; (4) escape speed vₑ = √(2gR) would increase by 1% if R shrank by 1% at constant mass.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 7: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_03",
+      "subject": "Physics",
+      "topic": "Semiconductor Electronics",
+      "question": "In a common-emitter n-p-n transistor amplifier, the phase difference between the input signal voltage and the output signal voltage is:",
+      "options": [
+        "0°",
+        "90°",
+        "180°",
+        "270°"
+      ],
+      "correctAnswer": 2,
+      "explanation": "When the positive half-cycle of input voltage increases base current, collector current Ic rises, increasing the drop IcRc across the load resistor and reducing Vce = Vcc − IcRc, producing a 180° phase inversion. Also worth knowing: (1) common-base and common-collector (emitter follower) configurations produce 0° phase shift between input and output; (2) current gain β = ΔIc/ΔIb is typically 20 to 200 and relates to α = ΔIc/ΔIe by β = α/(1 − α); (3) voltage gain of a CE amplifier is Av = −β(Rout/Rin), where the minus sign explicitly represents the 180° phase reversal; (4) a transistor works as an amplifier in the active region (emitter-base forward biased, collector-base reverse biased) and as a switch between cut-off and saturation regions.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 14: Semiconductor Electronics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "According to Molecular Orbital Theory, which of the following species is paramagnetic and has a bond order of 2.5?",
+      "options": [
+        "N₂",
+        "NO",
+        "CO",
+        "O₂²⁻"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NO has 15 valence/total electrons (7 + 8), placing one unpaired electron in the π*2p antibonding orbital, which makes it paramagnetic with bond order (10 − 5)/2 = 2.5. Also worth knowing: (1) N₂ and CO are isoelectronic (14 electrons each), both diamagnetic with a triple bond (bond order 3); (2) O₂²⁻ (peroxide ion, 18 electrons) has all electrons paired in π*2p orbitals, making it diamagnetic with bond order 1; (3) O₂ (16 electrons) is famously paramagnetic with two unpaired electrons in π*2p and bond order 2, whereas O₂⁺ (15 electrons, bond order 2.5) has a shorter and stronger bond than O₂; (4) for molecules up to 14 electrons (like B₂, C₂, N₂), σ2pz lies higher in energy than π2px and π2py due to s-p mixing.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_05",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "For the gas-phase equilibrium PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) at constant temperature, adding an inert gas at constant pressure will:",
+      "options": [
+        "Shift the equilibrium towards the backward direction",
+        "Shift the equilibrium towards the forward direction (more dissociation)",
+        "Have no effect on the degree of dissociation",
+        "Increase the equilibrium constant Kp"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Adding an inert gas at constant pressure increases the total volume of the container, which lowers the partial pressures of all reacting gases; by Le Chatelier's principle, the system shifts towards more moles of gas (forward, Δng = +1). Also worth knowing: (1) adding an inert gas at constant volume leaves all partial pressures unchanged and therefore has zero effect on any equilibrium; (2) when Δng = 0 (as in H₂ + I₂ ⇌ 2HI), inert gas addition has no effect even at constant pressure; (3) Kp depends exclusively on temperature and never changes with pressure, volume, catalyst, or inert gas; (4) for this endothermic dissociation (ΔH > 0), raising temperature increases both Kp and the degree of dissociation.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_06",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "Which of the following amines gives a foul-smelling isocyanide (carbylamine) when warmed with chloroform and alcoholic KOH?",
+      "options": [
+        "N-Methylaniline",
+        "Aniline",
+        "Trimethylamine",
+        "N,N-Dimethylaniline"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The carbylamine reaction is given exclusively by primary amines (both aliphatic and aromatic like aniline, C₆H₅NH₂), forming offensive-smelling phenyl isocyanide (C₆H₅NC). Also worth knowing: (1) secondary amines (like N-methylaniline) and tertiary amines (like trimethylamine and N,N-dimethylaniline) do not give the carbylamine test at all; (2) Hinsberg's reagent (benzenesulphonyl chloride, C₆H₅SO₂Cl) distinguishes 1°, 2° and 3° amines because 1° forms an alkali-soluble sulphonamide, 2° forms an alkali-insoluble sulphonamide, and 3° does not react; (3) aniline does not undergo Friedel-Crafts alkylation or acylation because the Lewis acid AlCl₃ forms a salt with the basic −NH₂ group, turning it strongly deactivating; (4) direct nitration of aniline gives a surprisingly high 47% meta-nitroaniline because aniline gets protonated to the meta-directing anilinium ion in strong acid.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_07",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "In C₄ plants such as maize and sorghum, the primary CO₂ acceptor and the first stable product formed in mesophyll cells are respectively:",
+      "options": [
+        "RuBP and 3-PGA",
+        "PEP and oxaloacetic acid (OAA)",
+        "PEP and malic acid",
+        "RuBP and OAA"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In mesophyll cells of C₄ plants, the 3-carbon molecule phosphoenolpyruvate (PEP) accepts CO₂ via PEP carboxylase (PEPcase) to form the 4-carbon compound oxaloacetic acid (OAA). Also worth knowing: (1) mesophyll cells lack RuBisCO, while bundle sheath cells are rich in RuBisCO and lack PEPcase, creating Kranz anatomy that concentrates CO₂ around RuBisCO and eliminates photorespiration; (2) C₄ plants require 30 ATP and 12 NADPH to synthesize one glucose molecule (12 extra ATP compared to 18 ATP in C₃ plants); (3) PEPcase has a much higher affinity for CO₂ than RuBisCO and no affinity for O₂, enabling C₄ plants to thrive at high temperatures and high light intensities; (4) OAA is rapidly converted to malic acid or aspartic acid and transported via plasmodesmata into bundle sheath cells for decarboxylation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_08",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "In the lac operon of E. coli, when lactose is absent in the growth medium, transcription of the structural genes is prevented because:",
+      "options": [
+        "Lactose binds directly to RNA polymerase and inactivates it",
+        "The repressor protein synthesized by the i-gene binds to the operator region and blocks RNA polymerase",
+        "The promoter gene is deleted from the DNA",
+        "β-galactosidase degrades the mRNA immediately"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The regulatory i-gene constitutively synthesizes a repressor protein; in the absence of an inducer (lactose/allolactose), this repressor binds tightly to the operator (o) and physically blocks RNA polymerase from transcribing z, y, and a genes. Also worth knowing: (1) the three structural genes encode β-galactosidase (lacZ, hydrolyses lactose to glucose + galactose), permease (lacY, increases cell permeability to β-galactosides), and transacetylase (lacA); (2) a very low basal level of lac operon expression is always present in the cell, otherwise lactose could never enter the cell to act as an inducer; (3) glucose is preferred over lactose because glucose breakdown lowers cAMP, preventing CAP-cAMP activation of the promoter; (4) the i in i-gene stands for 'inhibitor', not inducer.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_09",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "During human oogenesis, the second meiotic division of the secondary oocyte is completed:",
+      "options": [
+        "Inside the tertiary follicle just before ovulation",
+        "Inside the Graafian follicle during the luteal phase",
+        "In the ampulla of the fallopian tube only after entry of a sperm",
+        "In the fetal ovary before birth"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At ovulation, the secondary oocyte is arrested in metaphase II; only when a sperm penetrates its cytoplasm does meiosis II complete, forming a haploid ovum (ootid) and a second polar body. Also worth knowing: (1) primary oocytes are formed before birth and remain arrested in prophase I (diplotene) until puberty; (2) meiosis I completes just prior to ovulation inside the mature Graafian follicle, producing a large secondary oocyte and a tiny first polar body; (3) the LH surge around day 14 triggers rupture of the Graafian follicle and release of the secondary oocyte; (4) after ovulation, the remaining Graafian follicle transforms into the corpus luteum, which secretes large amounts of progesterone essential for maintaining the endometrium.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 2: Human Reproduction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261212_en_10",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "In a standard electrocardiogram (ECG), the end of the T-wave marks:",
+      "options": [
+        "The beginning of atrial systole",
+        "The beginning of ventricular systole",
+        "The end of ventricular systole",
+        "Depolarisation of the SA node"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The T-wave represents ventricular repolarisation (return of ventricles from excited to normal state), and the end of the T-wave marks the end of ventricular systole. Also worth knowing: (1) the P-wave represents electrical excitation (depolarisation) of the atria, leading to contraction of both atria; (2) the QRS complex represents depolarisation of the ventricles, initiating ventricular contraction shortly after Q; (3) counting the number of QRS complexes in a given time period gives the exact heart beat rate of an individual; (4) any deviation in the shape or ST-segment elevation/depression of the ECG indicates myocardial ischemia or heart abnormality.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    }
+  ]
+}

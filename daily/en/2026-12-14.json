@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "language": "en",
+  "title": "Daily Dose — 14 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261214_en_01",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "A galvanometer of resistance 50 Ω gives a full-scale deflection for a current of 2 mA. To convert it into an ammeter of range 0 to 5 A, the shunt resistance required is approximately:",
+      "options": [
+        "0.02 Ω in series",
+        "0.02 Ω in parallel",
+        "2450 Ω in series",
+        "2450 Ω in parallel"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A shunt S is connected in parallel with the galvanometer: S = Ig·G / (I − Ig) = (2 × 10⁻³ × 50) / (5 − 0.002) = 0.1 / 4.998 ≈ 0.02 Ω in parallel. Also worth knowing: (1) an ideal ammeter has zero resistance so it does not alter the circuit current when connected in series; (2) to convert the same galvanometer into a voltmeter of range V (say 5 V), a high resistance R = (V/Ig) − G = (5/0.002) − 50 = 2450 Ω must be connected in series; (3) an ideal voltmeter has infinite resistance so it draws zero current when connected in parallel; (4) current sensitivity (θ/I = NBA/k) can be increased by increasing turns N, but voltage sensitivity (θ/V = NBA/kR) may not increase if coil resistance R rises proportionally.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 4: Moving Charges and Magnetism",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_02",
+      "subject": "Physics",
+      "topic": "Electromagnetic Induction",
+      "question": "Two coaxial solenoids are made by winding thin insulated wire over a pipe of cross-sectional area A = 10 cm² and length 20 cm. If one coil has 300 turns and the other has 400 turns, their mutual inductance is approximately: (μ₀ = 4π × 10⁻⁷ T·m·A⁻¹)",
+      "options": [
+        "2.4π × 10⁻⁴ H",
+        "1.2π × 10⁻⁴ H",
+        "4.8π × 10⁻⁴ H",
+        "0.6π × 10⁻⁴ H"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mutual inductance of two long coaxial solenoids is M = μ₀N₁N₂A / l = (4π × 10⁻⁷ × 300 × 400 × 10 × 10⁻⁴) / 0.20 = (4π × 10⁻⁷ × 120) / 0.20 = 2.4π × 10⁻⁴ H. Also worth knowing: (1) reciprocity theorem guarantees M₁₂ = M₂₁ = M regardless of which coil carries the primary current; (2) self-inductance of a solenoid is L = μ₀N²A/l, so M = k√(L₁L₂) where coupling coefficient k = 1 for tightly wound coaxial solenoids; (3) inserting a soft iron core of relative permeability μr multiplies both L and M by μr; (4) magnetic energy stored in an inductor is U = ½LI², analogous to ½mv² in mechanics.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 6: Electromagnetic Induction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_03",
+      "subject": "Physics",
+      "topic": "Dual Nature of Radiation and Matter",
+      "question": "An α-particle and a proton are accelerated from rest through the same potential difference V. The ratio of the de Broglie wavelength of the proton to that of the α-particle (λp / λα) is:",
+      "options": [
+        "2 : 1",
+        "2√2 : 1",
+        "4 : 1",
+        "1 : 2√2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "de Broglie wavelength for a charge q accelerated through potential V is λ = h / √(2mqV), so λp/λα = √[(mα·qα) / (mp·qp)] = √[(4mp × 2e) / (mp × e)] = √8 = 2√2 : 1. Also worth knowing: (1) if instead both particles have the same kinetic energy, λ ∝ 1/√m, giving λp/λα = √(mα/mp) = 2 : 1; (2) if both move with the same speed, λ ∝ 1/m, giving λp/λα = 4 : 1; (3) for an electron accelerated through V volts, the quick formula is λ ≈ 1.227 / √V nm (or 12.27 / √V Å); (4) Davisson and Germer experimentally confirmed the wave nature of electrons using diffraction from a nickel crystal.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 11: Dual Nature of Radiation and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_04",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "question": "Which of the following 0.1 M aqueous solutions will exhibit the highest boiling point (assuming complete dissociation of electrolytes)?",
+      "options": [
+        "Glucose",
+        "NaCl",
+        "CaCl₂",
+        "Al₂(SO₄)₃"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Elevation in boiling point ΔTb = i·Kb·m is directly proportional to the van 't Hoff factor i at equal molality; Al₂(SO₄)₃ dissociates into 2 Al³⁺ + 3 SO₄²⁻ (i = 5), giving the highest boiling point. Also worth knowing: (1) the van 't Hoff factors for complete dissociation are: glucose (i = 1), NaCl (i = 2), CaCl₂ (i = 3), and Al₂(SO₄)₃ (i = 5); (2) freezing point depression ΔTf = i·Kf·m works in the opposite direction for freezing point, so 0.1 M Al₂(SO₄)₃ has the lowest freezing point; (3) for association in solution (such as acetic acid dimerising in benzene), i < 1 (approaching 0.5), reducing colligative properties; (4) reverse osmosis occurs when external pressure greater than osmotic pressure (π = iCRT) is applied on the solution side.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 1: Solutions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_05",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "Ozonolysis of an alkene followed by reductive workup with Zn/H₂O gives a mixture of propanal and pentan-3-one. The IUPAC name of the alkene is:",
+      "options": [
+        "3-Ethylhex-3-ene",
+        "3-Methylhex-3-ene",
+        "Oct-3-ene",
+        "2-Ethylhex-2-ene"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Joining the carbonyl carbons of propanal (CH₃CH₂CH=O) and pentan-3-one (O=C(CH₂CH₃)₂) back with a C=C double bond gives CH₃CH₂CH=C(CH₂CH₃)₂; the longest carbon chain containing the double bond has 6 carbons with an ethyl substituent at C-3, which is 3-ethylhex-3-ene. Also worth knowing: (1) reductive ozonolysis (O₃ followed by Zn/H₂O or (CH₃)₂S) cleaves C=C into aldehydes and ketones without further oxidation; (2) oxidative ozonolysis (O₃ followed by H₂O₂) oxidises any aldehyde product further into a carboxylic acid; (3) symmetrical alkenes give a single carbonyl product upon ozonolysis, whereas unsymmetrical alkenes yield two different products; (4) terminal =CH₂ carbons always produce formaldehyde (HCHO) on reductive ozonolysis.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_06",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "How many Faradays of electricity are required to produce 20 g of calcium from molten CaCl₂? (Atomic mass of Ca = 40 g mol⁻¹)",
+      "options": [
+        "0.5 F",
+        "1.0 F",
+        "2.0 F",
+        "4.0 F"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In molten CaCl₂, Ca²⁺ + 2e⁻ → Ca(s), so 1 mole (40 g) of Ca requires 2 Faradays; therefore, 20 g (0.5 mole) of Ca requires 0.5 × 2 = 1.0 F. Also worth knowing: (1) 1 Faraday is the charge of 1 mole of electrons, equal to 96487 C mol⁻¹ (commonly taken as 96500 C mol⁻¹); (2) reducing 1 mole of Al³⁺ to Al requires 3 F, while reducing 1 mole of MnO₄⁻ to Mn²⁺ in acidic medium requires 5 F; (3) by Faraday's second law, when the same quantity of electricity passes through different electrolytes in series, masses deposited are proportional to their equivalent weights (W₁/E₁ = W₂/E₂); (4) during electrolysis of aqueous NaCl, H₂ is liberated at the cathode instead of Na because H₂O has a higher reduction potential than Na⁺.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_07",
+      "subject": "Botany",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "A colour-blind man marries a woman who is a carrier for colour blindness (her father was colour-blind). What percentage of their daughters are expected to be colour-blind?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The father's genotype is XᶜY and the carrier mother's genotype is XᶜX; among their daughters (who always receive Xᶜ from the father), half receive Xᶜ from the mother (XᶜXᶜ, colour-blind) and half receive X (XᶜX, carrier), giving 50% of daughters. Also worth knowing: (1) colour blindness and haemophilia are X-linked recessive disorders showing criss-cross inheritance (affected father passes the trait through carrier daughters to grandsons); (2) a father never passes an X-linked trait to his sons because sons receive only the Y chromosome from the father; (3) females express an X-linked recessive disorder only when homozygous (XᶜXᶜ), which is why it is far more common in males (~8%) than females (~0.4%); (4) sickle-cell anaemia, phenylketonuria, and thalassemia are autosomal recessive disorders affecting males and females equally.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_08",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "Which plant growth regulator is widely used to induce bolting (internode elongation just prior to flowering) in rosette plants like beet and cabbage, and also speeds up malting in the brewing industry?",
+      "options": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gibberellins (such as GA₃) promote dramatic internode elongation (bolting) in genetically dwarf or rosette plants and stimulate α-amylase synthesis in barley seeds to speed up malting. Also worth knowing: (1) auxins (IAA, NAA, 2,4-D) promote apical dominance, rooting in stem cuttings, and parthenocarpy in tomatoes, while 2,4-D selectively kills dicot weeds without harming monocot crops; (2) cytokinins promote cell division, overcome apical dominance, and delay leaf senescence (Richmond-Lang effect); (3) ethylene is a gaseous hormone that hastens fruit ripening, breaks seed/bud dormancy, and promotes female flowering in cucumbers; (4) abscisic acid (ABA) is the stress hormone that closes stomata during water stress and antagonises gibberellins by inducing seed dormancy.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 13: Plant Growth and Development",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_09",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Which of the following pairs of hormones are antagonistic to each other in regulating blood calcium levels in humans?",
+      "options": [
+        "Insulin and Glucagon",
+        "Thyrocalcitonin (TCT) and Parathyroid hormone (PTH)",
+        "Aldosterone and Cortisol",
+        "Oxytocin and Vasopressin"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Parathyroid hormone (PTH) is hypercalcemic (increases blood Ca²⁺ via bone resorption, renal reabsorption, and intestinal absorption), whereas thyrocalcitonin (TCT) from parafollicular C-cells of the thyroid is hypocalcemic (lowers blood Ca²⁺). Also worth knowing: (1) insulin (from β-cells of islets of Langerhans) is hypoglycemic and promotes glycogenesis, whereas glucagon (from α-cells) is hyperglycemic and stimulates glycogenolysis and gluconeogenesis; (2) oxytocin and vasopressin (ADH) are synthesized in the hypothalamus and stored/released by the neurohypophysis (posterior pituitary); (3) Addison's disease is caused by underproduction of adrenal cortex hormones (glucocorticoids and mineralocorticoids), leading to acute weakness and fatigue; (4) melatonin from the pineal gland regulates the 24-hour diurnal (sleep-wake) rhythm.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261214_en_10",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "During the life cycle of Plasmodium in humans, the infectious stage injected by the female Anopheles mosquito and the sexual stage taken up by the mosquito during a blood meal are respectively:",
+      "options": [
+        "Merozoites and Sporozoites",
+        "Sporozoites and Gametocytes",
+        "Trophozoites and Ookinetes",
+        "Gametocytes and Sporozoites"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The female Anopheles mosquito injects infectious sporozoites into human blood; after asexual multiplication in liver cells and RBCs, sexual gametocytes develop in human RBCs and are ingested by the mosquito when it bites an infected person. Also worth knowing: (1) the periodic chills and high fever recurring every 3 to 4 days are caused by rupture of RBCs and release of the toxic substance haemozoin; (2) fertilization and development of Plasmodium take place inside the mosquito's gut (stomach), and mature sporozoites migrate to its salivary glands; (3) Plasmodium falciparum causes malignant malaria, the most serious and potentially fatal form; (4) Widal test confirms typhoid (Salmonella typhi), whereas ELISA is the primary screening test for AIDS (HIV).",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    }
+  ]
+}
