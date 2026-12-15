@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-15",
+  "language": "en",
+  "title": "Daily Dose — 15 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261215_en_01",
+      "subject": "Physics",
+      "topic": "Work, Energy and Power",
+      "question": "A body of mass 2 kg initially at rest is moved by a horizontal force such that its kinetic energy increases uniformly with time as K = 4t² joules. The instantaneous power delivered by the force at t = 3 s is:",
+      "options": [
+        "12 W",
+        "24 W",
+        "36 W",
+        "18 W"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Instantaneous power is the rate of change of kinetic energy (by the work-energy theorem, dW/dt = dK/dt); differentiating K = 4t² gives P = dK/dt = 8t, so at t = 3 s, P = 8 × 3 = 24 W. Also worth knowing: (1) since K = ½mv² = 4t², speed v = 2t increases linearly with time, meaning acceleration a = 2 m/s² and net force F = ma = 4 N are constant; (2) instantaneous power can also be written as P = F·v = Fv cosθ, which vanishes when force is perpendicular to velocity (such as centripetal force or magnetic Lorentz force); (3) if a constant power P is delivered to a body starting from rest, velocity scales as v ∝ t^(1/2) and displacement scales as s ∝ t^(3/2); (4) 1 kilowatt-hour (kWh) is a unit of energy equal to 3.6 × 10⁶ J, whereas 1 horsepower (hp) is a unit of power equal to 746 W.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 5: Work, Energy and Power",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_02",
+      "subject": "Physics",
+      "topic": "Wave Optics",
+      "question": "In Young's double-slit experiment using monochromatic light of wavelength λ, the intensity at a point on the screen where the path difference is λ/3 is what fraction of the maximum intensity I₀?",
+      "options": [
+        "3/4",
+        "1/4",
+        "1/2",
+        "1/3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A path difference Δx = λ/3 corresponds to a phase difference φ = (2π/λ)(λ/3) = 2π/3 (120°); resultant intensity for two equal slits is I = I₀ cos²(φ/2) = I₀ cos²(π/3) = I₀ (1/2)² = I₀/4. Also worth knowing: (1) for two interfering waves of intensities I₁ and I₂, I_max = (√I₁ + √I₂)² and I_min = (√I₁ − √I₂)², while the average intensity on the screen is always I₁ + I₂ (conservation of energy); (2) fringe width β = λD/d increases when using longer wavelength (red > violet), moving the screen farther (larger D), or bringing slits closer (smaller d); (3) immersing the entire YDSE apparatus in a medium of refractive index μ shrinks wavelength to λ/μ and fringe width to β/μ; (4) introducing a thin transparent plate of thickness t and refractive index μ shifts the central bright fringe by (μ − 1)tD/d towards that slit.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 10: Wave Optics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_03",
+      "subject": "Physics",
+      "topic": "Magnetism and Matter",
+      "question": "A paramagnetic sample shows a net magnetisation of 8 A m⁻¹ when placed in an external magnetic field of 0.6 T at a temperature of 4 K. When the same sample is placed in an external field of 0.2 T at a temperature of 16 K, its magnetisation will be:",
+      "options": [
+        "2/3 A m⁻¹",
+        "8/3 A m⁻¹",
+        "6 A m⁻¹",
+        "16/3 A m⁻¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By Curie's law, magnetisation M is directly proportional to B/T (M = C·B/T); therefore M₂/M₁ = (B₂/B₁)(T₁/T₂) = (0.2/0.6)(4/16) = (1/3)(1/4) = 1/12, giving M₂ = 8/12 = 2/3 A m⁻¹. Also worth knowing: (1) diamagnetic susceptibility χ is small and negative (−10⁻⁵ to −10⁻⁹) and completely independent of temperature; (2) paramagnetic susceptibility χ is small and positive and varies inversely with absolute temperature (χ = C/T); (3) ferromagnetic materials obey the Curie-Weiss law χ = C/(T − Tc) above the Curie temperature Tc, where they transition into paramagnetic materials; (4) relative permeability μr = 1 + χ is slightly less than 1 for diamagnets, slightly greater than 1 for paramagnets, and very large (10³–10⁵) for ferromagnets.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 5: Magnetism and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_04",
+      "subject": "Chemistry",
+      "topic": "Some Basic Concepts of Chemistry",
+      "question": "How many moles of methane (CH₄) are required to produce 22 g of CO₂(g) after complete combustion? (Molar mass of CO₂ = 44 g mol⁻¹)",
+      "options": [
+        "0.5 mol",
+        "1.0 mol",
+        "0.25 mol",
+        "2.0 mol"
+      ],
+      "correctAnswer": 0,
+      "explanation": "According to the balanced combustion equation CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), 1 mole (44 g) of CO₂ is produced from 1 mole of CH₄; hence 22 g (0.5 mol) of CO₂ requires 0.5 mol of CH₄. Also worth knowing: (1) 0.5 mol of CH₄ corresponds to 8 g of CH₄ (molar mass 16 g mol⁻¹) and occupies 11.2 L at STP (22.4 L/mol at 273.15 K, 1 atm, or 22.7 L/mol at 1 bar); (2) the limiting reagent is the reactant present in the smallest stoichiometric proportion and completely determines the maximum yield of product; (3) molality (m, moles of solute per kg of solvent) and mole fraction are temperature-independent, whereas molarity (M, moles per litre of solution) varies with temperature due to volume expansion; (4) empirical formula shows the simplest whole-number ratio of atoms, while molecular formula = n × empirical formula.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 1: Some Basic Concepts of Chemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_05",
+      "subject": "Chemistry",
+      "topic": "Redox Reactions",
+      "question": "In the balanced redox reaction in acidic medium: MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O, the equivalent weight of KMnO₄ (molar mass = M) is:",
+      "options": [
+        "M",
+        "M/3",
+        "M/5",
+        "M/7"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In acidic medium, manganese in MnO₄⁻ is reduced from oxidation state +7 to +2 in Mn²⁺, a net gain of 5 electrons per formula unit (n-factor = 5), so equivalent weight = M/5. Also worth knowing: (1) in neutral or faintly alkaline medium, MnO₄⁻ reduces to MnO₂ (+7 to +4, n-factor = 3, equivalent weight = M/3); (2) in strongly alkaline medium, MnO₄⁻ reduces to green manganate MnO₄²⁻ (+7 to +6, n-factor = 1, equivalent weight = M/1); (3) potassium dichromate (K₂Cr₂O₇) acts as an oxidising agent only in acidic medium, reducing Cr₂O₇²⁻ (+6) to 2 Cr³⁺ (+3) with a total gain of 6 electrons (n-factor = 6, equivalent weight = M/6); (4) disproportionation is a redox reaction in which the same element in an intermediate oxidation state is simultaneously oxidised and reduced (e.g., 2H₂O₂ → 2H₂O + O₂).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Redox Reactions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_06",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "Which of the following is a non-reducing disaccharide because the reducing groups of both monosaccharide units are involved in glycosidic bond formation?",
+      "options": [
+        "Maltose",
+        "Lactose",
+        "Sucrose",
+        "Cellobiose"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In sucrose, the glycosidic linkage connects C1 of α-D-glucose and C2 of β-D-fructose, locking both anomeric (reducing) carbons so sucrose cannot open to a free aldehyde/ketone group and does not reduce Fehling's or Tollens' reagent. Also worth knowing: (1) maltose (α-D-glucose + α-D-glucose via C1–C4) and lactose (β-D-galactose + β-D-glucose via C1–C4) both retain a free hemiacetal carbon and are reducing sugars; (2) sucrose is dextrorotatory (+66.5°), but upon hydrolysis yields an equimolar mixture of dextrorotatory glucose (+52.5°) and strongly laevorotatory fructose (−92.4°), making the product laevorotatory ('invert sugar'); (3) starch consists of water-soluble unbranched amylose (15–20%, α-1,4 linkages) and water-insoluble branched amylopectin (80–85%, α-1,4 and α-1,6 linkages); (4) cellulose is a straight-chain polymer of β-D-glucose units joined by β-1,4 glycosidic bonds that humans cannot digest.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_07",
+      "subject": "Botany",
+      "topic": "Respiration in Plants",
+      "question": "During aerobic cellular respiration, the enzyme succinate dehydrogenase—the only enzyme of the tricarboxylic acid (TCA) cycle located in the inner mitochondrial membrane rather than the matrix—catalyses the conversion of succinic acid to:",
+      "options": [
+        "Malic acid",
+        "Fumaric acid",
+        "Oxaloacetic acid",
+        "α-Ketoglutaric acid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Succinate dehydrogenase is embedded in the inner mitochondrial membrane (forming Complex II of the electron transport system) and oxidises succinic acid to fumaric acid while reducing FAD to FADH₂. Also worth knowing: (1) all other Krebs cycle enzymes are soluble in the mitochondrial matrix; (2) pyruvate dehydrogenase complex converts 2 pyruvate into 2 acetyl-CoA in the matrix, releasing 2 CO₂ and generating 2 NADH using Mg²⁺ and coenzyme A; (3) in the ETS, oxidation of 1 NADH yields 3 ATP while oxidation of 1 FADH₂ yields 2 ATP, and oxygen acts as the final hydrogen/electron acceptor forming metabolic water; (4) respiratory quotient (RQ = volume of CO₂ evolved / volume of O₂ consumed) is 1.0 for carbohydrates, ~0.7 for fats, ~0.9 for proteins, and >1 for organic acids like malic acid.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 12: Respiration in Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_08",
+      "subject": "Botany",
+      "topic": "Microbes in Human Welfare",
+      "question": "Cyclosporin A, a bioactive molecule widely used as an immunosuppressive agent in organ-transplant patients, is produced by the fungus:",
+      "options": [
+        "Monascus purpureus",
+        "Trichoderma polysporum",
+        "Aspergillus niger",
+        "Saccharomyces cerevisiae"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cyclosporin A is produced by the fungus Trichoderma polysporum and prevents graft rejection by suppressing T-lymphocyte mediated immune responses in organ-transplant recipients. Also worth knowing: (1) statins, produced by the yeast Monascus purpureus, act as blood-cholesterol lowering agents by competitively inhibiting HMG-CoA reductase (the rate-limiting enzyme of cholesterol synthesis); (2) streptokinase, obtained from the bacterium Streptococcus and genetically modified, works as a 'clot buster' for removing blood clots in myocardial infarction patients; (3) Aspergillus niger produces citric acid, Acetobacter aceti produces acetic acid, Clostridium butylicum produces butyric acid, and Lactobacillus produces lactic acid; (4) large holes in Swiss cheese are produced by CO₂ released by Propionibacterium sharmanii.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 8: Microbes in Human Welfare",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "Which combination of factors in actively metabolising body tissues promotes the dissociation of oxyhaemoglobin (shifting the oxygen dissociation curve to the right)?",
+      "options": [
+        "High pO₂, low pCO₂, low H⁺ concentration, and low temperature",
+        "Low pO₂, high pCO₂, high H⁺ concentration (low pH), and high temperature",
+        "High pO₂, high pCO₂, high pH, and low temperature",
+        "Low pO₂, low pCO₂, low H⁺ concentration, and high temperature"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In active tissues, low pO₂, elevated pCO₂, higher H⁺ concentration (lower pH), and raised temperature all reduce haemoglobin's affinity for O₂, shifting the sigmoid curve to the right (Bohr effect) and unloading O₂ to tissues. Also worth knowing: (1) opposite conditions in the lung alveoli (high pO₂, low pCO₂, lower H⁺, lower temperature) favour association of O₂ with haemoglobin; (2) every 100 mL of oxygenated blood delivers around 5 mL of O₂ to tissues under normal physiological conditions; (3) about 70% of CO₂ is transported as bicarbonate ions (HCO₃⁻) via carbonic anhydrase (highest in RBCs), 20–25% as carbaminohaemoglobin, and ~7% dissolved in plasma; (4) vital capacity (VC = TV + IRV + ERV) is the maximum volume of air a person can breathe in after a forced expiration.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261215_en_10",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "In a population in Hardy-Weinberg equilibrium, the frequency of individuals expressing an autosomal recessive trait is 0.09 (9%). What is the expected frequency of heterozygous carriers in this population?",
+      "options": [
+        "0.30",
+        "0.42",
+        "0.49",
+        "0.21"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The frequency of homozygous recessive individuals is q² = 0.09, giving recessive allele frequency q = √0.09 = 0.3 and dominant allele frequency p = 1 − 0.3 = 0.7; therefore, heterozygous carrier frequency is 2pq = 2 × 0.7 × 0.3 = 0.42 (42%). Also worth knowing: (1) the Hardy-Weinberg principle p² + 2pq + q² = 1 states that allele and genotype frequencies remain constant across generations in a large, randomly mating population without evolutionary disturbances; (2) the five factors known to disturb Hardy-Weinberg equilibrium are gene migration (gene flow), genetic drift (founder effect and bottleneck effect), mutation, genetic recombination, and natural selection; (3) natural selection can be stabilising (more individuals acquire mean character value), directional (peak shifts in one direction), or disruptive (two peaks form at extremes); (4) homologous organs (e.g., forelimbs of whale, bat, cheetah, and human) reflect divergent evolution, whereas analogous organs (e.g., wings of butterfly and bird) reflect convergent evolution.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    }
+  ]
+}
