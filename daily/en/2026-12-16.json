@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-16",
+  "language": "en",
+  "questions": [
+    {
+      "id": "dd-2026-12-16-neet-01",
+      "subject": "physics",
+      "chapter": "Electrostatics",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "Two identical conducting spheres carrying charges $+6\\,\\mu\\text{C}$ and $-2\\,\\mu\\text{C}$ are separated by distance $r$ in air, experiencing force magnitude $F_1$. After touching and returning to separation $r$, the new force magnitude is $F_2$. What is $\\frac{F_1}{F_2}$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$"
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "C",
+          "text": "$12$"
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{12}$"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Initially $|q_1 q_2| = 12\\,\\mu\\text{C}^2$ ($F_1 \\propto 12$). On contact, each identical sphere acquires charge $\\frac{6 - 2}{2} = +2\\,\\mu\\text{C}$, so $|q_1' q_2'| = 4\\,\\mu\\text{C}^2$ ($F_2 \\propto 4$). Hence $\\frac{F_1}{F_2} = 3$. Revision points: (1) Coulomb force follows inverse-square law and is attractive for unlike charges; (2) Electric field inside a conductor in electrostatic equilibrium is zero; (3) $1\\text{ C} \\approx 6.25 \\times 10^{18}$ elementary charges; (4) Permittivity of free space $\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$."
+    },
+    {
+      "id": "dd-2026-12-16-neet-02",
+      "subject": "physics",
+      "chapter": "Oscillations",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "A simple pendulum has time period $T$ on Earth's surface. If its length is quadrupled ($4L$), what is its new time period at the same location?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2T$"
+        },
+        {
+          "id": "B",
+          "text": "$4T$"
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{T}{2}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\sqrt{2}T$"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so $T \\propto \\sqrt{L}$. Increasing length to $4L$ gives $T' = 2\\pi\\sqrt{\\frac{4L}{g}} = 2T$. Revision points: (1) Time period of a simple pendulum is independent of bob mass; (2) In a lift accelerating upward with $a$, effective gravity is $g_{\\text{eff}} = g + a$ and $T' = 2\\pi\\sqrt{\\frac{L}{g+a}}$; (3) In free fall ($g_{\\text{eff}} = 0$), time period becomes infinite; (4) Frequency $f = \\frac{1}{T}$ is measured in hertz ($\\text{Hz}$)."
+    },
+    {
+      "id": "dd-2026-12-16-neet-03",
+      "subject": "physics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "A ray of light is incident normally on one face of a glass prism of refracting angle $A = 45^\\circ$ and refractive index $\\mu = \\sqrt{2}$. The angle of deviation of the emergent ray is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "$30^\\circ$"
+        },
+        {
+          "id": "B",
+          "text": "$45^\\circ$"
+        },
+        {
+          "id": "C",
+          "text": "$60^\\circ$"
+        },
+        {
+          "id": "D",
+          "text": "$90^\\circ$"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "At normal incidence on the first face, $i_1 = 0^\\circ$ and $r_1 = 0^\\circ$. Since $r_1 + r_2 = A$, $r_2 = 45^\\circ$. By Snell's law at the second face, $\\sin e = \\mu \\sin r_2 = \\sqrt{2}\\sin 45^\\circ = 1 \\Rightarrow e = 90^\\circ$. Hence deviation $\\delta = i_1 + e - A = 0^\\circ + 90^\\circ - 45^\\circ = 45^\\circ$. Revision points: (1) $\\delta = i + e - A$; (2) Critical angle $\\sin i_c = \\frac{1}{\\mu}$; (3) Total internal reflection requires incidence from denser to rarer medium at angle $> i_c$; (4) Focal length of a thin lens follows $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$."
+    },
+    {
+      "id": "dd-2026-12-16-neet-04",
+      "subject": "chemistry",
+      "chapter": "Electrochemistry",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "According to Faraday's first law of electrolysis, the mass of a substance deposited at an electrode is directly proportional to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quantity of electricity ($Q$) passed through the electrolyte"
+        },
+        {
+          "id": "B",
+          "text": "Resistance of the electrolyte only"
+        },
+        {
+          "id": "C",
+          "text": "Temperature of the surrounding air only"
+        },
+        {
+          "id": "D",
+          "text": "Volume of the container"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Faraday's first law states that $m \\propto Q = It$, so $m = ZIt = \\frac{M}{nF}It$, where $Z$ is the electrochemical equivalent. Revision points: (1) $1\\text{ Faraday} (F) \\approx 96500\\text{ C mol}^{-1}$ is the charge of $1\\text{ mole}$ of electrons; (2) Faraday's second law relates masses liberated by the same charge to equivalent weights ($\\frac{m_1}{E_1} = \\frac{m_2}{E_2}$); (3) Primary cells (like dry cell/Leclanché cell) are not rechargeable, whereas secondary cells (like lead storage battery) are rechargeable; (4) Fuel cells convert chemical energy of fuels ($\\text{H}_2, \\text{CH}_4$) directly into electrical energy."
+    },
+    {
+      "id": "dd-2026-12-16-neet-05",
+      "subject": "chemistry",
+      "chapter": "Coordination Compounds",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "Which of the following complexes is **diamagnetic** and **square planar**?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$[\\text{Ni(CN)}_4]^{2-}$"
+        },
+        {
+          "id": "B",
+          "text": "$[\\text{NiCl}_4]^{2-}$"
+        },
+        {
+          "id": "C",
+          "text": "$[\\text{Ni(CO)}_4]$"
+        },
+        {
+          "id": "D",
+          "text": "$[\\text{Fe(CN)}_6]^{3-}$"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "$[\\text{Ni(CN)}_4]^{2-}$ has $\\text{Ni}^{2+}$ ($3d^8$) with strong-field $\\text{CN}^-$ ligands, resulting in $dsp^2$ hybridisation, square planar geometry, and all electrons paired (diamagnetic). Revision points: (1) $[\\text{NiCl}_4]^{2-}$ is tetrahedral and paramagnetic; (2) $[\\text{Ni(CO)}_4]$ is tetrahedral and diamagnetic; (3) Chelate complexes (formed by polydentate ligands like $\\text{en}$) are more stable than non-chelate complexes; (4) Haemoglobin contains $\\text{Fe}^{2+}$ coordinated to porphyrin."
+    },
+    {
+      "id": "dd-2026-12-16-neet-06",
+      "subject": "chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "Which of the following compounds gives a positive **iodoform test** ($\\text{CHI}_3$ yellow precipitate) with $\\text{I}_2$ and $\\text{NaOH}$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethanal ($\\text{CH}_3\\text{CHO}$)"
+        },
+        {
+          "id": "B",
+          "text": "Methanal ($\\text{HCHO}$)"
+        },
+        {
+          "id": "C",
+          "text": "Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$)"
+        },
+        {
+          "id": "D",
+          "text": "Pentan-$3$-one"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Aldehydes and ketones containing a $\\text{CH}_3\\text{CO–}$ group (and alcohols oxidized to this group, such as ethanol or propan-$2$-ol) give the haloform/iodoform reaction. Ethanal has the $\\text{CH}_3\\text{CO–}$ group and forms yellow iodoform ($\\text{CHI}_3$). Revision points: (1) Methanal and benzaldehyde lack the $\\text{CH}_3\\text{CO–}$ group; (2) Pentan-$2$-one gives a positive iodoform test, whereas pentan-$3$-one does not; (3) Tollens' reagent ($[\\text{Ag(NH}_3)_2]^+$) distinguishes aldehydes from ketones; (4) Aldol condensation requires at least one $\\alpha$-hydrogen."
+    },
+    {
+      "id": "dd-2026-12-16-neet-07",
+      "subject": "botany",
+      "chapter": "Photosynthesis in Higher Plants",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "In $\\text{C}_4$ plants such as maize and sugarcane, the primary $\\text{CO}_2$ acceptor in mesophyll cells is a $3$-carbon molecule called:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phosphoenolpyruvate (PEP)"
+        },
+        {
+          "id": "B",
+          "text": "Ribulose-$1,5$-bisphosphate (RuBisCO)"
+        },
+        {
+          "id": "C",
+          "text": "Oxaloacetic acid (OAA)"
+        },
+        {
+          "id": "D",
+          "text": "$3$-Phosphoglyceric acid (PGA)"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "In $\\text{C}_4$ plants, phosphoenolpyruvate (PEP, a $3$-carbon compound) in mesophyll cells fixes $\\text{CO}_2$ via PEP carboxylase (PEPcase) to form oxaloacetic acid (OAA, $4$-carbon), while the Calvin cycle occurs in bundle sheath cells. Revision points: (1) PEPcase lacks oxygenase activity and is not inhibited by $\\text{O}_2$; (2) RuBisCO is the most abundant enzyme in the biosphere and is present in bundle sheath cells of $\\text{C}_4$ plants; (3) $\\text{C}_4$ plants show Kranz anatomy and negligible photorespiration; (4) Non-cyclic photophosphorylation involves both PS II and PS I and produces ATP, NADPH, and $\\text{O}_2$."
+    },
+    {
+      "id": "dd-2026-12-16-neet-08",
+      "subject": "botany",
+      "chapter": "Molecular Basis of Inheritance",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "In the *lac* operon of *E. coli*, which molecule acts as the **inducer** that binds to the repressor protein and inactivates it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allolactose"
+        },
+        {
+          "id": "B",
+          "text": "Glucose"
+        },
+        {
+          "id": "C",
+          "text": "tRNA"
+        },
+        {
+          "id": "D",
+          "text": "DNA polymerase"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Lactose (specifically allolactose) acts as the inducer in the *lac* operon: it binds to the repressor encoded by the $i$ gene, changing its conformation so it cannot bind to the operator, allowing RNA polymerase to transcribe *lac* mRNA. Revision points: (1) Structural genes of *lac* operon are $z$ ($\\beta$-galactosidase), $y$ (permease), and $a$ (transacetylase); (2) *lac* operon is under both negative and positive regulation; (3) In eukaryotes, transcription is regulated by promoters, enhancers, and silencers, and primary transcripts undergo splicing, capping, and tailing; (4) Genetic code is triplet, degenerate, and nearly universal, with AUG as start codon and UAA, UAG, UGA as stop codons."
+    },
+    {
+      "id": "dd-2026-12-16-neet-09",
+      "subject": "zoology",
+      "chapter": "Chemical Coordination and Integration",
+      "difficulty": "medium",
+      "type": "mcq",
+      "question": "Which hormone secreted by the **pars distalis** (anterior pituitary) stimulates the synthesis and secretion of thyroid hormones from the thyroid gland?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TSH (Thyroid-stimulating hormone)"
+        },
+        {
+          "id": "B",
+          "text": "Oxytocin"
+        },
+        {
+          "id": "C",
+          "text": "ADH (Vasopressin)"
+        },
+        {
+          "id": "D",
+          "text": "Melatonin"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Thyroid-stimulating hormone (TSH), secreted by the anterior pituitary (pars distalis), stimulates synthesis and secretion of thyroid hormones ($\\text{T}_3$ and $\\text{T}_4$). Revision points: (1) Oxytocin and ADH are synthesized by the hypothalamus and stored/released by the neurohypophysis (posterior pituitary); (2) Melatonin is secreted by the pineal gland and regulates diurnal rhythm; (3) Parathyroid hormone (PTH) increases blood $\\text{Ca}^{2+}$ levels, whereas calcitonin lowers blood $\\text{Ca}^{2+}$; (4) Insulin lowers blood glucose while glucagon raises it."
+    },
+    {
+      "id": "dd-2026-12-16-neet-10",
+      "subject": "zoology",
+      "chapter": "Human Reproduction",
+      "difficulty": "hard",
+      "type": "mcq",
+      "question": "In human spermatogenesis, which cell stage is **diploid** ($2n$) and undergoes **meiosis I** to produce secondary spermatocytes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Primary spermatocyte"
+        },
+        {
+          "id": "B",
+          "text": "Secondary spermatocyte"
+        },
+        {
+          "id": "C",
+          "text": "Spermatid"
+        },
+        {
+          "id": "D",
+          "text": "Spermatozoan"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Spermatogonia ($2n$) grow into **primary spermatocytes** ($2n$). Each primary spermatocyte completes meiosis I to yield two haploid ($n$) **secondary spermatocytes**, which undergo meiosis II to form spermatids ($n$). Revision points: (1) Spermatids transform into spermatozoa by **spermiogenesis**, and mature sperm heads embed in Sertoli cells before release by **spermiation**; (2) Leydig (interstitial) cells in seminiferous tubules secrete androgens (testosterone) under LH stimulation; (3) Sertoli cells provide nutrition to developing germ cells; (4) In oogenesis, the primary oocyte arrests at prophase I until puberty and completes meiosis I before ovulation."
+    }
+  ]
+}
