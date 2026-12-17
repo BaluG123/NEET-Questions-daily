@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "language": "en",
+  "title": "Daily Dose — 17 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261217_en_01",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "The electric potential at any point on the equatorial line (perpendicular bisector) of a short electric dipole is:",
+      "options": [
+        "Zero",
+        "p/(4πε₀r²)",
+        "2p/(4πε₀r²)",
+        "p/(4πε₀r³)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Every point on the equatorial line is at the same distance from +q and −q, so their potentials kq/r and −kq/r cancel exactly. The general result V = p cosθ/(4πε₀r²) also gives zero because θ = 90° there. Also worth knowing: (1) On the axial line (θ = 0°) the potential is p/(4πε₀r²), falling as 1/r², faster than the 1/r of a single charge. (2) The electric field on the equatorial line is NOT zero: E = p/(4πε₀r³), directed opposite to p. (3) A dipole in a uniform field has potential energy U = −pE cosθ, least (stable equilibrium) when p is along E. (4) The dipole moment p = q × 2a points from −q to +q; its SI unit is C m.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Physics, Ch 2: Electrostatic Potential and Capacitance — Potential due to an Electric Dipole",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_02",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "A large open tank is filled with water. A small hole is made in its side wall 5 m below the free surface of the water. Taking g = 10 m s⁻², the speed with which water flows out of the hole is:",
+      "options": [
+        "5 m s⁻¹",
+        "10 m s⁻¹",
+        "50 m s⁻¹",
+        "100 m s⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By Torricelli's law, v = √(2gh) = √(2 × 10 × 5) = √100 = 10 m s⁻¹. It follows from Bernoulli's equation between the free surface and the hole: both are at atmospheric pressure, and the surface of a large tank is almost at rest. Also worth knowing: (1) The efflux speed equals the speed of a body falling freely through the same height h. (2) It does not depend on the density of the liquid: water and mercury at the same depth flow out equally fast. (3) For a closed tank with pressure P above the liquid, v = √[2gh + 2(P − Pa)/ρ]. (4) A venturimeter also uses Bernoulli's principle: the pressure is lower where the tube narrows and the speed is higher.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Physics, Ch 9: Mechanical Properties of Fluids — Speed of Efflux: Torricelli's Law",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_03",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for a current of 1 mA. To convert it into a voltmeter of range 0–10 V, one must connect:",
+      "options": [
+        "a resistance of 9950 Ω in series",
+        "a resistance of 10,050 Ω in series",
+        "a resistance of 9950 Ω in parallel",
+        "a resistance of about 0.005 Ω in parallel"
+      ],
+      "correctAnswer": 0,
+      "explanation": "At full scale the current Ig flows through G and the series resistor R: Ig(G + R) = V, so R = V/Ig − G = 10/0.001 − 50 = 9950 Ω, joined in series. A small parallel shunt would make an ammeter instead. Also worth knowing: (1) The voltmeter's total resistance is G + R = 10 kΩ, i.e. 1000 Ω per volt; a high resistance draws little current from the circuit. (2) Current sensitivity = NAB/k, the deflection per unit current. (3) Voltage sensitivity = NAB/(kG); adding turns raises G too, so it may not increase. (4) Concave pole pieces with a soft iron core make the field radial, so the deflection is proportional to the current and the scale is linear.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Physics, Ch 4: Moving Charges and Magnetism — The Moving Coil Galvanometer",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_04",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "The reduction of benzoyl chloride with hydrogen in the presence of palladium supported on barium sulphate gives benzaldehyde. This reaction is known as:",
+      "options": [
+        "Stephen reaction",
+        "Rosenmund reduction",
+        "Etard reaction",
+        "Wolff-Kishner reduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the Rosenmund reduction an acyl chloride is hydrogenated over Pd on BaSO₄. BaSO₄ partly poisons the catalyst, so the reaction stops at the aldehyde instead of going on to the alcohol. Also worth knowing: (1) Stephen reaction: a nitrile is reduced by SnCl₂ and HCl to an imine, which on hydrolysis gives the aldehyde. (2) Etard reaction: toluene with chromyl chloride (CrO₂Cl₂) forms a chromium complex that hydrolyses to benzaldehyde. (3) Gatterman-Koch reaction: benzene with CO and HCl in the presence of anhydrous AlCl₃ or CuCl gives benzaldehyde. (4) Wolff-Kishner reduction converts C=O into CH₂ by forming the hydrazone and heating it with KOH in ethylene glycol.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Chemistry, Ch 8: Aldehydes, Ketones and Carboxylic Acids — Preparation of Aldehydes and Ketones",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_05",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "For the Daniell cell Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s), E°cell = 1.1 V. The standard Gibbs energy change of the cell reaction is (F = 96487 C mol⁻¹):",
+      "options": [
+        "−106.1 kJ mol⁻¹",
+        "−212.3 kJ mol⁻¹",
+        "+212.3 kJ mol⁻¹",
+        "−424.6 kJ mol⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ΔG° = −nFE°. In Zn + Cu²⁺ → Zn²⁺ + Cu two electrons are transferred, so ΔG° = −2 × 96487 × 1.1 = −212271 J ≈ −212.3 kJ mol⁻¹. Taking n = 1 gives the −106.1 trap; the negative sign shows the reaction is spontaneous. Also worth knowing: (1) E° is linked to K: E° = (0.059/n) log K at 298 K, so for this cell log K ≈ 37.3. (2) E° is intensive and does not change if the equation is doubled, but ΔG° is extensive and doubles. (3) If an external potential greater than 1.1 V is applied, the current reverses and the cell works as an electrolytic cell. (4) One faraday is the charge on one mole of electrons, about 96500 C.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Chemistry, Ch 2: Electrochemistry — Electrochemical Cell and Gibbs Energy of the Reaction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_06",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "o-Nitrophenol is steam volatile and has a lower boiling point than p-nitrophenol. This is because:",
+      "options": [
+        "o-nitrophenol has intramolecular hydrogen bonding, whereas p-nitrophenol has intermolecular hydrogen bonding",
+        "o-nitrophenol has intermolecular hydrogen bonding, whereas p-nitrophenol has intramolecular hydrogen bonding",
+        "o-nitrophenol has a higher molar mass than p-nitrophenol",
+        "p-nitrophenol cannot form hydrogen bonds at all"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In the ortho isomer the –OH and –NO₂ groups are close, so the H bonds within the same molecule. The molecules stay separate and evaporate easily. In the para isomer the groups are too far apart, so the H bonds link neighbouring molecules into associated chains with a higher boiling point. Also worth knowing: (1) The intramolecular H-bond closes a six-membered chelate ring; salicylaldehyde shows the same effect. (2) Intermolecular H-bonding in HF gives zig-zag chains and a higher boiling point than HCl. (3) H-bond strength order: F–H···F > O–H···O > N–H···N. (4) Intermolecular H-bonding with water makes p-nitrophenol more water-soluble than o-nitrophenol.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Chemistry, Ch 4: Chemical Bonding and Molecular Structure — Hydrogen Bonding (Types of H-Bonds)",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_07",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "In rosette plants such as cabbage, a sudden elongation of the internodes just before flowering, called bolting, can be induced by applying:",
+      "options": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gibberellins promote internode elongation. Spraying them on rosette plants such as cabbage and beet makes the stem shoot up just before flowering (bolting). Also worth knowing: (1) The first gibberellin found, GA₃, came from the fungus Gibberella fujikuroi, which causes the bakanae disease of rice; over 100 GAs are now known. (2) GAs lengthen grape stalks and make apples longer and better shaped; they also delay senescence, so fruit can stay on the tree longer. (3) Spraying sugarcane with GAs lengthens the stem and can raise the yield by as much as 20 tonnes per acre. (4) GAs speed up malting in the brewing industry and hasten maturity in juvenile conifers, giving early seed production.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Biology, Ch 13: Plant Growth and Development — Plant Growth Regulators: Gibberellins",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_08",
+      "subject": "Botany",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "A foreign DNA is inserted within the coding sequence of the enzyme β-galactosidase in a cloning vector, and the transformed bacteria are grown on a medium containing a chromogenic substrate. In this case:",
+      "options": [
+        "recombinant colonies appear blue and non-recombinant colonies appear colourless",
+        "recombinant colonies appear colourless and non-recombinant colonies appear blue",
+        "both recombinant and non-recombinant colonies appear blue",
+        "only non-transformed cells grow, and they appear blue"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The insert breaks the β-galactosidase gene (insertional inactivation), so recombinant cells cannot make the enzyme and their colonies stay colourless. Cells with the intact plasmid act on the chromogenic substrate and give blue colonies. Also worth knowing: (1) Blue-white selection is simpler than antibiotic selection, which needs replica plating on two antibiotic media. (2) In pBR322, a gene cloned at the BamHI site inactivates tetracycline resistance; recombinants grow on ampicillin but not on tetracycline. (3) Common selectable markers are genes for resistance to ampicillin, chloramphenicol, tetracycline or kanamycin. (4) Disarmed retroviruses are used as vectors to deliver desirable genes into animal cells.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Biology, Ch 9: Biotechnology: Principles and Processes — Cloning Vectors: Selectable Marker and Insertional Inactivation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_09",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "Comb plates, which are characteristic of members of phylum Ctenophora such as Pleurobrachia, help mainly in:",
+      "options": [
+        "digestion",
+        "locomotion",
+        "excretion",
+        "reproduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ctenophores have eight external rows of ciliated comb plates. The beating of these cilia moves the animal through the water, so the comb plates are locomotory organs. Also worth knowing: (1) Ctenophores, called sea walnuts or comb jellies, are exclusively marine; Pleurobrachia and Ctenoplana are examples. (2) They are diploblastic and radially symmetrical, with a tissue level of organisation; digestion is both extracellular and intracellular. (3) Bioluminescence, the ability of a living organism to emit light, is well marked in ctenophores. (4) Sexes are not separate; reproduction takes place only by sexual means, fertilisation is external, and development is indirect.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Biology, Ch 4: Animal Kingdom — Phylum Ctenophora",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261217_en_10",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "In the human female, the secondary oocyte released at ovulation completes its second meiotic division:",
+      "options": [
+        "before ovulation, inside the Graafian follicle",
+        "at the onset of puberty",
+        "only after a sperm enters it, forming the ovum and a second polar body",
+        "after the embryo is implanted in the uterus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The secondary oocyte is released while its second meiotic division is still incomplete. Entry of a sperm triggers that division, which is unequal: it gives a large ovum (ootid) and a tiny second polar body. The haploid sperm and ovum nuclei then fuse to form the diploid zygote. Also worth knowing: (1) Oogenesis begins in the foetus; primary oocytes stay arrested in prophase I, and no more oogonia form after birth. (2) In the tertiary follicle the primary oocyte completes meiosis I, giving the secondary oocyte and the first polar body. (3) Fertilisation normally occurs in the ampullary region of the fallopian tube. (4) Once a sperm contacts the zona pellucida, changes in it block the entry of more sperms.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Biology, Ch 2: Human Reproduction — Gametogenesis (Oogenesis) and Fertilisation",
+      "language": "en"
+    }
+  ]
+}
