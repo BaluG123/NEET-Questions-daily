@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-18",
+  "language": "en",
+  "title": "Daily Dose — 18 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261218_en_01",
+      "subject": "Physics",
+      "topic": "Electromagnetic Induction",
+      "question": "A coil of 100 turns, each of area 0.1 m², rotates at a constant angular speed of 100 rad s⁻¹ about an axis perpendicular to a uniform magnetic field of 0.01 T. The maximum emf induced in the coil is:",
+      "options": [
+        "1 V",
+        "10 V",
+        "100 V",
+        "0.1 V"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In an AC generator the flux through the coil is Φ = NBA cos ωt, so the induced emf is ε = NBAω sin ωt. Its peak value is ε₀ = NBAω = 100 × 0.01 × 0.1 × 100 = 10 V. Also worth knowing: (1) The emf is maximum when the plane of the coil is parallel to the field (flux zero) and zero when the plane is perpendicular to it (flux maximum). (2) Doubling the speed of rotation doubles both the peak emf and the frequency. (3) The frequency of the AC produced is ν = ω/2π. (4) A generator converts mechanical energy into electrical energy; in hydroelectric plants falling water turns the coil, in thermal plants steam does.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Physics, Ch 6: Electromagnetic Induction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_02",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "For a satellite moving in a circular orbit around the Earth, the ratio of its kinetic energy, gravitational potential energy and total mechanical energy (K : U : E) is:",
+      "options": [
+        "1 : −1 : 0",
+        "1 : 2 : 3",
+        "1 : −2 : −1",
+        "2 : −1 : 1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For a circular orbit of radius r, gravity supplies the centripetal force: GMm/r² = mv²/r, so K = ½mv² = GMm/2r. The potential energy is U = −GMm/r = −2K, and the total energy E = K + U = −GMm/2r = −K. Hence K : U : E = 1 : −2 : −1. Also worth knowing: (1) The negative total energy shows that the satellite is bound to the Earth. (2) The energy needed to free it completely (its binding energy) is +GMm/2r. (3) The orbital speed v₀ = √(GM/r) does not depend on the satellite's mass. (4) Moving a satellite to a larger orbit makes its total energy less negative (it increases) even though its kinetic energy decreases.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Physics, Ch 7: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_03",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "A tank kept on the ground is filled with water to a height H. A small hole is made in its side wall at a depth h below the free surface. For the water jet to strike the ground at the maximum horizontal distance from the tank, h should be:",
+      "options": [
+        "H/2",
+        "H/4",
+        "3H/4",
+        "H"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By Torricelli's law the speed of efflux is v = √(2gh). The hole is at height (H − h) above the ground, so the jet takes t = √(2(H − h)/g) to fall. Range R = vt = 2√(h(H − h)). This is maximum when h = H − h, i.e. h = H/2, giving R_max = H. Also worth knowing: (1) Torricelli's law follows from Bernoulli's principle, and the efflux speed equals the speed of a body falling freely through height h. (2) Holes at depths h and (H − h) give equal ranges. (3) The efflux speed does not depend on the density of the liquid. (4) If the tank is closed and the air above the liquid is at pressure P, then v = √(2gh + 2(P − P₀)/ρ).",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Physics, Ch 9: Mechanical Properties of Fluids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_04",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "The standard emf of the Daniell cell, Zn | Zn²⁺ || Cu²⁺ | Cu, is 1.10 V. The standard Gibbs energy change for the cell reaction is (F = 96500 C mol⁻¹):",
+      "options": [
+        "−212.3 kJ mol⁻¹",
+        "+212.3 kJ mol⁻¹",
+        "−106.15 kJ mol⁻¹",
+        "−424.6 kJ mol⁻¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ΔrG° = −nFE°cell. In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, two electrons are transferred, so ΔrG° = −2 × 96500 × 1.10 = −212300 J mol⁻¹ = −212.3 kJ mol⁻¹. The negative sign shows the reaction is spontaneous. Also worth knowing: (1) A positive E°cell always corresponds to a negative ΔG°, i.e. a spontaneous cell reaction. (2) E°cell is an intensive property and does not change when the equation is multiplied, but ΔG° is extensive and doubles. (3) The value −106.15 kJ comes from wrongly taking n = 1. (4) The maximum electrical work a cell can do equals −ΔG, so ΔG measures the useful (non-expansion) work available.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Chemistry, Ch 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_05",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "Which of the following ligands is ambidentate?",
+      "options": [
+        "NH₃",
+        "H₂O",
+        "C₂O₄²⁻ (oxalate)",
+        "NO₂⁻"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An ambidentate ligand has two different donor atoms but binds through only one of them at a time. Nitrite can coordinate through nitrogen (–NO₂, nitrito-N) or through oxygen (–ONO, nitrito-O). NH₃ and H₂O are monodentate with one donor atom; oxalate is didentate, binding through two oxygens at once. Also worth knowing: (1) Thiocyanate, SCN⁻, is another ambidentate ligand, binding through S (thiocyanato) or N (isothiocyanato). (2) Ambidentate ligands give linkage isomerism, e.g. [Co(NH₃)₅(NO₂)]Cl₂ is yellow when bound through N and red when bound through O. (3) Ethane-1,2-diamine (en) is a didentate chelating ligand. (4) Chelate complexes are more stable than similar complexes with monodentate ligands.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Chemistry, Ch 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_06",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "When an aqueous solution of potassium dichromate is made alkaline, its colour changes from orange to yellow. Which statement correctly explains this change?",
+      "options": [
+        "Chromium is reduced from +6 to +3",
+        "Chromium is oxidised from +3 to +6",
+        "Dichromate is converted into chromate; chromium stays in the +6 state",
+        "Chromate is converted into dichromate; chromium stays in the +6 state"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The equilibrium Cr₂O₇²⁻ (orange) + 2OH⁻ ⇌ 2CrO₄²⁻ (yellow) + H₂O shifts right in alkaline medium; adding acid reverses it. Chromium is +6 in both ions: in CrO₄²⁻, x − 8 = −2 gives x = +6, and in Cr₂O₇²⁻, 2x − 14 = −2 gives x = +6. So this is an acid–base interconversion, not a redox change. Also worth knowing: (1) The dichromate ion has two CrO₄ tetrahedra sharing one oxygen (a Cr–O–Cr bridge). (2) K₂Cr₂O₇ is made by fusing chromite ore (FeCr₂O₄) with Na₂CO₃ in air to get sodium chromate, which is then acidified. (3) Sodium dichromate is deliquescent, so the potassium salt is preferred as a primary standard. (4) Cr(VI) here is d⁰, so the colour comes from charge transfer, not d–d transitions.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Chemistry, Ch 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_07",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "The exine of a pollen grain can withstand high temperatures and strong acids and alkalis, and no known enzyme can degrade it. This is because the exine is made of:",
+      "options": [
+        "Sporopollenin",
+        "Cellulose",
+        "Pectin",
+        "Lignin"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The hard outer wall (exine) of a pollen grain is made of sporopollenin, one of the most resistant organic materials known, which is why pollen is well preserved as fossils. The exine is absent at the germ pores, through which the pollen tube emerges. Also worth knowing: (1) The inner wall, intine, is thin and made of cellulose and pectin. (2) In over 60% of angiosperms pollen is shed at the 2-celled stage (vegetative and generative cell); in the rest, at the 3-celled stage. (3) The generative cell divides mitotically to form two male gametes. (4) Rice and wheat pollen lose viability within about 30 minutes of release, while pollen of some Rosaceae, Leguminosae and Solanaceae stays viable for months.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Biology, Ch 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_08",
+      "subject": "Botany",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "Human skin colour is controlled by three genes A, B and C, in which each dominant allele adds equally to the colour. If an AABBCC individual is crossed with an aabbcc individual and the F₁ are crossed among themselves, how many phenotypic classes are expected in the F₂?",
+      "options": [
+        "3",
+        "4",
+        "7",
+        "8"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In polygenic inheritance each dominant allele adds equally to the trait, so the phenotype depends only on the number of dominant alleles present. With three genes, an F₂ individual can carry 0, 1, 2, 3, 4, 5 or 6 dominant alleles, giving 2n + 1 = 7 phenotypic classes in the ratio 1 : 6 : 15 : 20 : 15 : 6 : 1. Also worth knowing: (1) The F₁ (AaBbCc) has an intermediate skin colour. (2) Each extreme class, AABBCC and aabbcc, appears with a frequency of only 1/64. (3) Polygenic traits show continuous variation and a bell-shaped distribution. (4) The environment also influences such traits; for example, exposure to sunlight darkens skin.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 12 Biology, Ch 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_09",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Melatonin, secreted by the pineal gland, influences all of the following EXCEPT:",
+      "options": [
+        "The 24-hour sleep-wake rhythm",
+        "Pigmentation and metabolism",
+        "The menstrual cycle",
+        "Blood glucose level, by stimulating glycogenolysis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The pineal gland lies on the dorsal side of the forebrain and secretes melatonin. Melatonin regulates the diurnal (24-hour) rhythm, such as the sleep-wake cycle and body temperature, and also influences metabolism, pigmentation, the menstrual cycle and the body's defence capability. Raising blood glucose by stimulating glycogenolysis is the work of glucagon, not melatonin. Also worth knowing: (1) Melatonin secretion rises in darkness and falls in light. (2) The organised endocrine glands are the pituitary, pineal, thyroid, adrenal, pancreas, parathyroid, thymus and gonads. (3) The atrial wall of the heart secretes atrial natriuretic factor, which lowers blood pressure. (4) Juxtaglomerular cells of the kidney secrete erythropoietin, which stimulates RBC formation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Biology, Ch 19: Chemical Coordination and Integration",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261218_en_10",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "Comb plates, which help in locomotion, are a characteristic feature of:",
+      "options": [
+        "Cnidaria",
+        "Ctenophora",
+        "Porifera",
+        "Platyhelminthes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ctenophores, commonly called sea walnuts or comb jellies (e.g. Pleurobrachia and Ctenoplana), have eight external rows of ciliated comb plates that beat to move the animal. They are exclusively marine, radially symmetrical and diploblastic, with tissue level of organisation. Also worth knowing: (1) Bioluminescence, the ability of a living organism to emit light, is well marked in ctenophores. (2) Digestion is both extracellular and intracellular. (3) Sexes are not separate; reproduction is only sexual, with external fertilisation and indirect development. (4) Unlike cnidarians, ctenophores do not have cnidoblasts (stinging cells).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NCERT Class 11 Biology, Ch 4: Animal Kingdom",
+      "language": "en"
+    }
+  ]
+}
