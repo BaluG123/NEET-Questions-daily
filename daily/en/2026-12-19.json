@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-19",
+  "language": "en",
+  "title": "Daily Dose — 19 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261219_en_01",
+      "subject": "Physics",
+      "topic": "Motion in a Plane",
+      "question": "For a given speed of projection, the horizontal range of a projectile on level ground is maximum when the angle of projection is:",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Range R = u² sin 2θ / g is largest when sin 2θ = 1, i.e. θ = 45°. Angles complementary to each other, such as 30° and 60°, give the same range, though the 60° throw rises higher and stays in the air longer.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 3: Motion in a Plane",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_02",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "A parallel plate capacitor is charged by a battery and then disconnected. If a dielectric slab of dielectric constant K is now inserted completely between the plates, the energy stored in the capacitor:",
+      "options": [
+        "Increases K times",
+        "Decreases to 1/K of its original value",
+        "Remains unchanged",
+        "Becomes zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "With the battery disconnected, the charge Q stays constant while the capacitance rises to KC, so U = Q²/2C falls to U/K. Had the battery remained connected, the potential would stay fixed and the stored energy would instead increase K times.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 2: Electrostatic Potential and Capacitance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_03",
+      "subject": "Physics",
+      "topic": "Dual Nature of Radiation and Matter",
+      "question": "Light of wavelength λ falls on a metal whose threshold wavelength is 2λ. The maximum kinetic energy of the emitted photoelectrons is:",
+      "options": [
+        "hc/λ",
+        "hc/2λ",
+        "2hc/λ",
+        "Zero — no emission occurs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The work function is φ = hc/2λ, so K_max = hc/λ − hc/2λ = hc/2λ — equal to the work function itself. Photons with wavelength longer than the threshold wavelength cannot eject electrons, no matter how intense the light.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 11: Dual Nature of Radiation and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_04",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "The maximum number of electrons that can be accommodated in the shell with principal quantum number n = 3 is:",
+      "options": [
+        "8",
+        "18",
+        "32",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A shell holds 2n² electrons, so n = 3 holds 18: 3s (2) + 3p (6) + 3d (10). The 4s orbital, however, fills before 3d because of its lower energy in multi-electron atoms (the n + l rule).",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_05",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "In the absence of peroxide, the addition of HBr to propene gives mainly:",
+      "options": [
+        "1-Bromopropane",
+        "2-Bromopropane",
+        "1,2-Dibromopropane",
+        "Propane"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By Markovnikov's rule, hydrogen adds to the carbon already carrying more hydrogens, so bromine ends up on the central carbon via the more stable secondary carbocation. In the presence of peroxide, HBr alone reverses this through a free-radical path (the Kharasch effect) and gives 1-bromopropane.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_06",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "A reaction has ΔH < 0 and ΔS < 0. According to ΔG = ΔH − TΔS, this reaction will be spontaneous:",
+      "options": [
+        "At all temperatures",
+        "At no temperature",
+        "Only at low temperatures",
+        "Only at high temperatures"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At low T the favourable −ΔH term dominates, making ΔG negative; at high T the −TΔS term becomes positive and wins, so ΔG turns positive. The freezing of water is a familiar example: it is spontaneous only below 0 °C.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_07",
+      "subject": "Botany",
+      "topic": "Biological Classification",
+      "question": "Mycorrhiza is a symbiotic association between a fungus and:",
+      "options": [
+        "The roots of higher plants",
+        "Cyanobacteria",
+        "The leaves of mosses",
+        "Algae"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The fungal partner absorbs phosphorus and water from the soil for the plant, while the plant supplies carbohydrates in return; Pinus seeds, for example, struggle to establish without their mycorrhizal fungus. Lichens are a different association, between fungi and algae or cyanobacteria.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 2: Biological Classification",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_08",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "Double fertilisation in angiosperms results in the formation of:",
+      "options": [
+        "Two zygotes",
+        "A diploid zygote and a triploid primary endosperm nucleus",
+        "An embryo and a seed coat",
+        "Two primary endosperm nuclei"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One male gamete fuses with the egg to form the diploid zygote (syngamy), while the other fuses with the two polar nuclei to form the triploid primary endosperm nucleus (triple fusion), which develops into the nutritive endosperm. Together, these two events are called double fertilisation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_09",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "In humans, fertilisation normally takes place in the:",
+      "options": [
+        "Uterus",
+        "Ovary",
+        "Ampullary–isthmic junction of the fallopian tube",
+        "Vagina"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sperm and ovum meet at the ampullary–isthmic junction; the zygote then divides as it travels towards the uterus and implants as a blastocyst. Fertilisation is possible only if the ovum and sperm reach this junction at the same time.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 2: Human Reproduction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261219_en_10",
+      "subject": "Zoology",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "A heterozygous blood group A woman (Iᴬi) marries a heterozygous blood group B man (Iᴮi). The possible blood groups among their children are:",
+      "options": [
+        "A and B only",
+        "AB only",
+        "A, B, AB and O",
+        "A and O only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Gametes Iᴬ, i from the mother and Iᴮ, i from the father combine to give IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B) and ii (O) in a 1:1:1:1 ratio. The AB group shows co-dominance — both alleles are fully expressed.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    }
+  ]
+}
