@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-20",
+  "language": "en",
+  "title": "Daily Dose — 20 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261220_en_01",
+      "subject": "Physics",
+      "topic": "Laws of Motion",
+      "question": "A gun of mass M fires a bullet of mass m with velocity v. Assuming the gun is initially at rest, its recoil velocity is:",
+      "options": [
+        "Mv/m in the direction of the bullet",
+        "mv/M opposite to the direction of the bullet",
+        "mv/(M + m) in the direction of the bullet",
+        "Zero, since the gun is much heavier"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Initial momentum is zero, so by conservation of momentum MV + mv = 0, giving V = −mv/M. Rockets and jet engines use the same principle: expelling mass backward pushes the vehicle forward.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 4: Laws of Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_02",
+      "subject": "Physics",
+      "topic": "Alternating Current",
+      "question": "In a series LCR circuit at resonance, the impedance of the circuit is:",
+      "options": [
+        "Maximum",
+        "Minimum and equal to R",
+        "Equal to ωL",
+        "Infinite"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At resonance X_L = X_C, so the two reactances cancel and Z = R, the smallest possible value, making the current maximum. Tuning a radio to a station adjusts the capacitance so the circuit resonates at that station's frequency.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 7: Alternating Current",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_03",
+      "subject": "Physics",
+      "topic": "Kinetic Theory",
+      "question": "At the same temperature, the ratio of the rms speed of hydrogen molecules to that of oxygen molecules is:",
+      "options": [
+        "1 : 4",
+        "4 : 1",
+        "1 : 16",
+        "16 : 1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since v_rms = √(3RT/M), the ratio is √(32/2) = 4 : 1 (H₂ : O₂). Because of this large speed of light molecules, gases such as hydrogen and helium escape from Earth's atmosphere over geological time far more easily than heavier gases.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 12: Kinetic Theory",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_04",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "Which of the following is a disaccharide?",
+      "options": [
+        "Glucose",
+        "Sucrose",
+        "Fructose",
+        "Starch"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sucrose is made of one glucose and one fructose unit joined by a glycosidic bond; because that bond involves both anomeric carbons, it is a non-reducing sugar. Its hydrolysis gives an equimolar mixture of glucose and fructose called invert sugar.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_05",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "Tollens' reagent gives a silver mirror on warming with:",
+      "options": [
+        "Acetone",
+        "Acetaldehyde",
+        "Benzophenone",
+        "Diethyl ether"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Aldehydes are easily oxidised to carboxylate ions while [Ag(NH₃)₂]⁺ is reduced to metallic silver, which deposits as a mirror. Ketones lack the aldehydic hydrogen and do not respond, so this test distinguishes the two classes.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_06",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "The bond order of the superoxide ion, O₂⁻, according to molecular orbital theory is:",
+      "options": [
+        "1",
+        "1.5",
+        "2",
+        "2.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O₂⁻ has 17 electrons: 8 in bonding and 5 in antibonding orbitals, so bond order = (8 − 5)/2 = 1.5. The extra electron enters a π* orbital, leaving one unpaired electron, so the ion is paramagnetic and its bond is longer than in O₂ (bond order 2).",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_07",
+      "subject": "Botany",
+      "topic": "Anatomy of Flowering Plants",
+      "question": "The meristem responsible for increasing the girth (thickness) of a dicot stem is:",
+      "options": [
+        "Apical meristem",
+        "Intercalary meristem",
+        "Lateral meristem",
+        "Root cap"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The vascular cambium adds secondary xylem inward and secondary phloem outward, while the cork cambium forms the protective periderm; together these lateral meristems thicken the stem. Intercalary meristems, found in grasses, instead help the internodes lengthen.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 6: Anatomy of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_08",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "In the lac operon of E. coli, the inducer that binds to the repressor protein is:",
+      "options": [
+        "Glucose",
+        "Lactose",
+        "Tryptophan",
+        "β-galactosidase"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lactose (through its isomer allolactose) binds to the repressor and prevents it from attaching to the operator, so RNA polymerase can transcribe lacZ, lacY and lacA. In the absence of the inducer, the repressor blocks transcription — an elegant switch that saves the bacterium energy.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_09",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "The causative organism of malaria is a protozoan, transmitted to humans by the bite of an infected female:",
+      "options": [
+        "Culex mosquito",
+        "Aedes mosquito",
+        "Anopheles mosquito",
+        "Tsetse fly"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Plasmodium enters as sporozoites through the bite of a female Anopheles. The characteristic cycles of chill and high fever coincide with the release of a toxin, haemozoin, when infected red blood cells burst.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261220_en_10",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "The forelimbs of whales, bats, cheetahs and humans show similar bone structure but different functions. This is an example of:",
+      "options": [
+        "Convergent evolution",
+        "Divergent evolution",
+        "Parallel evolution",
+        "Retrogressive evolution"
+      ],
+      "correctAnswer": 1,
+      "explanation": "These are homologous organs — built on a common ancestral plan but adapted to different functions — and show divergent evolution (adaptive radiation). Analogous organs, such as the wings of a butterfly and a bird, have similar functions but different origins and show convergent evolution.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    }
+  ]
+}
