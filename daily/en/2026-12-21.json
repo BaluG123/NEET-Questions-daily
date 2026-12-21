@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-21",
+  "language": "en",
+  "title": "Daily Dose — 21 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261221_en_01",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "According to Bernoulli's principle, in the streamline flow of an ideal fluid, a region where the speed of the fluid is higher has:",
+      "options": [
+        "Higher pressure",
+        "Lower pressure",
+        "The same pressure",
+        "Zero pressure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bernoulli's principle expresses energy conservation along a streamline: P + ½ρv² + ρgh = constant, so higher speed means lower pressure at the same height. This difference in pressure above and below a curved wing contributes to the lift on an aeroplane.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 9: Mechanical Properties of Fluids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_02",
+      "subject": "Physics",
+      "topic": "Atoms",
+      "question": "In Bohr's model of the hydrogen atom, the radius of the nth stationary orbit is proportional to:",
+      "options": [
+        "n",
+        "n²",
+        "1/n",
+        "1/n²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The radius is r_n = n² a₀ with a₀ = 0.529 Å, whereas the orbital speed falls as 1/n and the energy goes as −13.6/n² eV. The second orbit is therefore four times as large as the first.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 12: Atoms",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_03",
+      "subject": "Physics",
+      "topic": "Oscillations",
+      "question": "A simple pendulum has a time period T on Earth. On a planet whose mass is 1/9 and radius 1/2 of Earth's, its time period would be:",
+      "options": [
+        "T",
+        "1.5 T",
+        "2 T",
+        "(2/3) T"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since g ∝ M/R², g′ = (1/9)/(1/4) × g = 4g/9. As T ∝ 1/√g, T′ = T/√(4/9) = 1.5 T. The pendulum swings more slowly where gravity is weaker — on the Moon (g ≈ g/6) it would be about 2.45 times slower.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 13: Oscillations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_04",
+      "subject": "Chemistry",
+      "topic": "Redox Reactions",
+      "question": "The oxidation number of manganese in KMnO₄ is:",
+      "options": [
+        "+2",
+        "+4",
+        "+6",
+        "+7"
+      ],
+      "correctAnswer": 3,
+      "explanation": "With K = +1 and four O atoms at −2 each, Mn must be +7 for the compound to be neutral. This is manganese's highest oxidation state, so MnO₄⁻ can only be reduced, which makes permanganate a strong oxidising agent.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Redox Reactions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_05",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "Which of the following alkyl halides undergoes SN1 hydrolysis most readily?",
+      "options": [
+        "CH₃Br",
+        "CH₃CH₂Br",
+        "(CH₃)₂CHBr",
+        "(CH₃)₃CBr"
+      ],
+      "correctAnswer": 3,
+      "explanation": "SN1 proceeds through a carbocation intermediate, and the tertiary carbocation from (CH₃)₃CBr is the most stable because of hyperconjugation and the +I effect of three methyl groups. Methyl and primary halides prefer the SN2 pathway, where steric hindrance is the deciding factor.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_06",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "The solubility product of AgCl is 1.0 × 10⁻¹⁰ at 298 K. Its molar solubility in pure water is:",
+      "options": [
+        "1.0 × 10⁻¹⁰ mol L⁻¹",
+        "1.0 × 10⁻⁵ mol L⁻¹",
+        "2.0 × 10⁻⁵ mol L⁻¹",
+        "5.0 × 10⁻¹¹ mol L⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For AgCl, Ksp = [Ag⁺][Cl⁻] = s², so s = √(1.0 × 10⁻¹⁰) = 1.0 × 10⁻⁵ M. In 0.1 M NaCl, the common ion effect pushes the solubility down to about 10⁻⁹ M.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_07",
+      "subject": "Botany",
+      "topic": "Cell Cycle and Cell Division",
+      "question": "The stage of mitosis in which the chromosomes line up at the equatorial plate of the cell is:",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In metaphase, spindle fibres attach to the kinetochore of each chromosome and align them on the metaphase plate. Chromosomes are most condensed and easiest to count at this stage, which is why karyotypes are prepared from metaphase cells.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 10: Cell Cycle and Cell Division",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_08",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "In C₄ plants, the primary acceptor of CO₂ in the mesophyll cells is:",
+      "options": [
+        "RuBP",
+        "Phosphoenolpyruvate (PEP)",
+        "Oxaloacetic acid",
+        "3-Phosphoglyceric acid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "PEP carboxylase fixes CO₂ onto the three-carbon PEP to form four-carbon oxaloacetic acid, the first stable product, which is later passed to the bundle sheath cells where the Calvin cycle runs. RuBP is the CO₂ acceptor in C₃ plants and in the bundle sheath of C₄ plants.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_09",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "The blood group known as the universal donor is:",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Group O red cells carry neither A nor B antigens, so they do not agglutinate with the recipient's antibodies; AB individuals lack both antibodies and are universal recipients. In practice, Rh type and cross-matching are still checked before a transfusion.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261221_en_10",
+      "subject": "Zoology",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "A palindromic nucleotide sequence in DNA, recognised by restriction endonucleases, is one that:",
+      "options": [
+        "Contains only purines on one strand",
+        "Reads the same on both strands when each is read in the 5′→3′ direction",
+        "Is found only in bacterial plasmids",
+        "Contains equal numbers of A and T bases only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "EcoRI, for example, recognises 5′-GAATTC-3′ (the complementary strand reads the same 5′→3′) and cuts between G and A on each strand, leaving sticky ends that DNA ligase can seal to join fragments from different sources — the foundation of recombinant DNA technology.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 9: Biotechnology: Principles and Processes",
+      "language": "en"
+    }
+  ]
+}
