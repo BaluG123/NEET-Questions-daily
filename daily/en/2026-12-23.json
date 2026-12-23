@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-23",
+  "language": "en",
+  "title": "Daily Dose — 23 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261223_en_01",
+      "subject": "Physics",
+      "topic": "Work, Energy and Power",
+      "question": "A block of mass 2 kg, initially at rest, is pulled 5 m along a rough horizontal surface by a constant horizontal force of 20 N. The friction opposing the motion is 8 N. The kinetic energy of the block after 5 m is:",
+      "options": [
+        "60 J",
+        "40 J",
+        "140 J",
+        "100 J"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By the work–energy theorem, the gain in kinetic energy equals the NET work. The applied force does +20 × 5 = 100 J, friction does −8 × 5 = −40 J, so the net work is 60 J and, starting from rest, the kinetic energy is 60 J. Also worth knowing: (1) The mass is not needed for the energy, only for the speed that follows: ½(2)v² = 60 gives v ≈ 7.75 m s⁻¹. (2) On a frictionless surface the same pull would give 100 J, so 40 J has gone to heat. (3) Friction is non-conservative: the work it does depends on the path length, so a longer route wastes more, and no potential energy can be defined for it. (4) Average power here is the net work divided by the time taken, while instantaneous power is F·v.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 5: Work, Energy and Power",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_02",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "A proton and an alpha particle, both starting from rest, are accelerated through the same potential difference and then enter a uniform magnetic field at right angles to it. The ratio of the radius of the alpha particle's path to that of the proton is:",
+      "options": [
+        "2 : 1",
+        "1 : √2",
+        "√2 : 1",
+        "1 : 2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The radius is r = mv/qB. Acceleration through V gives qV = ½mv², so v = √(2qV/m) and therefore r = (1/B)√(2mV/q), that is r ∝ √(m/q). For the proton m/q = 1 and for the alpha particle m/q = 4/2 = 2, so the ratio is √2 : 1. Also worth knowing: (1) Note that it is the mass-to-charge ratio that matters, not the mass alone — the alpha particle is four times heavier but also doubly charged. (2) The time period T = 2πm/qB contains no v, so the period is the same whatever the speed; this is exactly why a cyclotron can use a fixed frequency. (3) The magnetic force is always perpendicular to the velocity, so it does no work and the speed stays constant. (4) If the velocity has a component along B that part is unaffected and the path becomes a helix.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 4: Moving Charges and Magnetism",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_03",
+      "subject": "Physics",
+      "topic": "Dual Nature of Radiation and Matter",
+      "question": "The work function of a metal is 2.0 eV. Light of wavelength 400 nm falls on its surface. The maximum kinetic energy of the emitted photoelectrons is (take hc = 1240 eV nm):",
+      "options": [
+        "0.9 eV",
+        "1.1 eV",
+        "3.1 eV",
+        "5.1 eV"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The photon energy is E = hc/λ = 1240/400 = 3.1 eV. Einstein's equation gives K_max = E − φ₀ = 3.1 − 2.0 = 1.1 eV. Also worth knowing: (1) The threshold wavelength is λ₀ = 1240/2.0 = 620 nm, so any light shorter than 620 nm ejects electrons from this metal and anything longer ejects none, however bright. (2) The stopping potential here is 1.1 V, since eV₀ = K_max; it depends on frequency alone. (3) Raising the intensity raises the number of photoelectrons, and so the photocurrent, but never their maximum kinetic energy — the observation that wave theory could not explain. (4) Emission begins within about 10⁻⁹ s of the light arriving, with no build-up time, which again points to one photon acting on one electron.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 11: Dual Nature of Radiation and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_04",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "A buffer solution contains 0.20 M CH₃COOH and 0.10 M CH₃COONa. Given that the pKa of acetic acid is 4.74 and log 2 = 0.30, the pH of the solution is:",
+      "options": [
+        "5.04",
+        "4.44",
+        "4.74",
+        "4.14"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Henderson–Hasselbalch equation gives pH = pKa + log([salt]/[acid]) = 4.74 + log(0.10/0.20) = 4.74 + log(0.5) = 4.74 − 0.30 = 4.44. Also worth knowing: (1) More acid than salt pushes the pH below pKa; equal amounts make pH = pKa exactly, and that is also where buffer capacity is greatest. (2) Because only the RATIO appears, diluting the whole buffer with water barely shifts its pH, which is what makes buffers useful. (3) A basic buffer such as NH₄OH with NH₄Cl is handled in the mirror form, pOH = pKb + log([salt]/[base]), then pH = 14 − pOH. (4) A buffer works well only within about one pH unit either side of its pKa, so acetate suits roughly pH 3.7 to 5.7.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_05",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "Which of the following pairs of complexes illustrates linkage isomerism?",
+      "options": [
+        "[Co(NH₃)₅(NO₂)]Cl₂ and [Co(NH₃)₅(ONO)]Cl₂",
+        "cis-[Pt(NH₃)₂Cl₂] and trans-[Pt(NH₃)₂Cl₂]",
+        "[Cr(H₂O)₆]Cl₃ and [Cr(H₂O)₅Cl]Cl₂·H₂O",
+        "[Co(NH₃)₅Br]SO₄ and [Co(NH₃)₅SO₄]Br"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Linkage isomerism needs an ambidentate ligand, one that can bind through either of two different donor atoms. The nitrite ion does exactly this: as NO₂ it binds through nitrogen (nitro) and as ONO through oxygen (nitrito), giving two compounds of identical formula but different structure and colour. Also worth knowing: (1) Other common ambidentate ligands are SCN⁻, which binds as thiocyanato-S or isothiocyanato-N, and CN⁻. (2) The bromide and sulphate pair differs in which ion sits inside the coordination sphere, so that is ionisation isomerism, identified by giving different precipitates in solution. (3) The chromium pair differs in how many water molecules are coordinated, which is hydrate isomerism. (4) The platinum pair has the same connections and differs only in spatial arrangement, so it is geometrical, a stereoisomerism, while the other three are structural.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_06",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "Two amino acids in a protein chain are joined to each other by a:",
+      "options": [
+        "Phosphodiester bond",
+        "Hydrogen bond",
+        "Glycosidic bond",
+        "Peptide bond"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A peptide bond is the amide link formed between the carboxyl group of one amino acid and the amino group of the next, with the loss of one molecule of water. Also worth knowing: (1) The other three bonds belong elsewhere: glycosidic links monosaccharides in starch and cellulose, phosphodiester links nucleotides along a DNA or RNA strand, and hydrogen bonds hold shapes together rather than building chains. (2) The sequence of amino acids joined this way is the primary structure of a protein. (3) The secondary structure, the alpha helix and beta pleated sheet, is held by hydrogen bonds between the backbone groups, not by peptide bonds. (4) Heating or adding acid denatures a protein by breaking those hydrogen bonds and unfolding it, while every peptide bond survives — which is why denaturation destroys function but not the chain.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_07",
+      "subject": "Botany",
+      "topic": "Cell Cycle and Cell Division",
+      "question": "A plant cell with 24 chromosomes undergoes meiosis. At the end of meiosis I, each of the two daughter cells contains:",
+      "options": [
+        "24 chromosomes, each with two chromatids",
+        "12 chromosomes, each with two chromatids",
+        "12 chromosomes, each with one chromatid",
+        "24 chromosomes, each with one chromatid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Meiosis I is the reductional division: homologous chromosomes, not sister chromatids, are pulled apart. The chromosome number therefore halves from 24 to 12, but the centromere of each chromosome has not split, so each of those 12 still carries two chromatids. Also worth knowing: (1) Meiosis II is equational — the centromeres divide and the chromatids separate, giving four cells of 12 single-chromatid chromosomes each. (2) DNA was doubled back in S phase, so the cell entering meiosis had 24 chromosomes but 48 chromatids; the number halves twice over, once in each division. (3) Crossing over occurs in pachytene of prophase I, and independent assortment at metaphase I gives 2¹² possible combinations here. (4) If a pair fails to separate, the resulting non-disjunction produces aneuploid gametes, the cause of conditions such as Down's syndrome.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 10: Cell Cycle and Cell Division",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_08",
+      "subject": "Botany",
+      "topic": "Anatomy of Flowering Plants",
+      "question": "In a dicotyledonous root, lateral roots arise from which tissue?",
+      "options": [
+        "Cortex",
+        "Epidermis",
+        "Pericycle",
+        "Endodermis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Lateral roots originate in the pericycle, the layer lying just inside the endodermis and immediately outside the vascular tissue. Also worth knowing: (1) Because they begin deep inside the root and must burrow out through the cortex and epidermis, lateral roots are called endogenous; branches of a stem arise from surface buds and are exogenous. (2) The pericycle is also where the first cork cambium forms and from which part of the vascular cambium arises during secondary growth in dicot roots. (3) The endodermis just outside it carries Casparian strips of suberin, which block the apoplast and force water and minerals to cross through the cell membrane. (4) A dicot root has two to four radial, exarch vascular bundles, while a monocot root has many, which is the quickest way to tell the two apart in section.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 6: Anatomy of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "Carbon dioxide entering a red blood cell is converted to bicarbonate, which then diffuses out into the plasma. Electrical neutrality across the membrane is maintained by the:",
+      "options": [
+        "Inward movement of potassium ions",
+        "Outward movement of hydrogen ions",
+        "Outward movement of sodium ions",
+        "Inward movement of chloride ions"
+      ],
+      "correctAnswer": 3,
+      "explanation": "As each negatively charged bicarbonate ion leaves the red blood cell, a chloride ion moves in to replace its charge. This inward movement of chloride is the chloride shift, also called the Hamburger phenomenon. Also worth knowing: (1) The conversion depends on carbonic anhydrase, an enzyme very highly concentrated in red blood cells, which speeds up CO₂ + H₂O ⇌ H₂CO₃ enormously. (2) About 70% of carbon dioxide travels as bicarbonate, some 20 to 25% as carbamino-haemoglobin, and only about 7% dissolved in plasma. (3) The H⁺ released is mopped up by haemoglobin, and deoxygenated haemoglobin buffers it better than the oxygenated form — the basis of the Haldane effect. (4) In the lung capillaries the entire sequence runs backwards, with chloride moving out as bicarbonate returns and CO₂ is released for exhalation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261223_en_10",
+      "subject": "Zoology",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "A man of blood group A marries a woman of blood group B. Their first child has blood group O. Which blood groups are possible among their later children?",
+      "options": [
+        "O only",
+        "A and B only",
+        "A, B, AB and O",
+        "AB and O only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An O child is ii, so each parent must have passed on an i allele. The father is therefore I^A i and the mother I^B i. Their cross gives I^A I^B (AB), I^A i (A), I^B i (B) and ii (O) in equal proportion, so all four groups are possible, each with a one in four chance. Also worth knowing: (1) The O child is the clue that forces both parents to be heterozygous; had they been I^A I^A and I^B I^B, every child would have been AB. (2) The alleles I^A and I^B are codominant with each other but both dominant over i, so this one gene shows codominance and multiple allelism together. (3) Three alleles exist in the population, yet any one person carries only two of them. (4) Blood group inheritance can exclude a man from being a child's father but can never prove that he is.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    }
+  ]
+}

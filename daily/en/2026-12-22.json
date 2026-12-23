@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-22",
+  "language": "en",
+  "title": "Daily Dose — 22 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261222_en_01",
+      "subject": "Physics",
+      "topic": "Rotational Motion",
+      "question": "A uniform circular disc rolls without slipping on a horizontal surface. What fraction of its total kinetic energy is rotational?",
+      "options": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "1/4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For rolling without slipping, v = ωR. Translational kinetic energy is ½mv². For a disc I = ½mR², so rotational kinetic energy is ½Iω² = ½(½mR²)(v²/R²) = ¼mv². Total = ½mv² + ¼mv² = ¾mv², and the rotational share is (¼mv²)/(¾mv²) = 1/3. Also worth knowing: (1) The same method gives 1/2 for a ring (I = mR²) and 2/7 for a solid sphere (I = ⅖mR²), so the rotational share grows as mass sits farther from the axis. (2) Total kinetic energy of any rolling body is ½mv²(1 + I/mR²), and that bracket alone decides the split. (3) Rolling down an incline, a = g sinθ/(1 + I/mR²), so a sphere beats a disc and a disc beats a ring, whatever their masses or radii. (4) The friction acting in rolling without slipping is static, so it does no work and mechanical energy stays conserved.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 6: System of Particles and Rotational Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_02",
+      "subject": "Physics",
+      "topic": "Thermodynamics",
+      "question": "A Carnot engine operates between a source at 600 K and a sink at 300 K. Keeping the source temperature unchanged, to what temperature must the sink be lowered so that the efficiency becomes 70%?",
+      "options": [
+        "180 K",
+        "150 K",
+        "240 K",
+        "210 K"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Carnot efficiency is η = 1 − T_sink/T_source. Required: 0.70 = 1 − T/600, so T/600 = 0.30 and T = 180 K. Also worth knowing: (1) The original efficiency was 1 − 300/600 = 50%, so the sink must drop by 120 K to gain 20 percentage points — efficiency climbs ever more slowly as it approaches 1. (2) Lowering the sink by a given amount always raises efficiency more than raising the source by the same amount, because the sink sits in the numerator of the ratio. (3) No engine working between the same two temperatures can beat the Carnot value; this is the Carnot theorem, and it holds whatever the working substance. (4) A refrigerator is this engine reversed, with coefficient of performance T_sink/(T_source − T_sink), which falls as the temperature gap widens.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 11: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_03",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "Two bulbs marked 100 W, 220 V and 60 W, 220 V are connected in series across a 220 V supply. Which bulb glows more brightly, and why?",
+      "options": [
+        "The 100 W bulb, because its rated power is higher",
+        "The 60 W bulb, because its resistance is higher",
+        "Both glow equally, because the current is the same",
+        "The 100 W bulb, because its resistance is higher"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Resistance from the rating is R = V²/P, so R₁₀₀ = 48400/100 = 484 Ω and R₆₀ = 48400/60 ≈ 807 Ω. In series the current I is common, and the power actually consumed is P = I²R, which is now largest for the largest resistance. The 60 W bulb therefore glows more brightly. Also worth knowing: (1) In parallel the voltage is common and P = V²/R, so the order reverses and the 100 W bulb is brighter — which is the normal household connection. (2) The marked wattage holds only at the marked voltage; here each bulb gets less than 220 V, so neither delivers its rated power. (3) Total series resistance is 1291 Ω, giving I ≈ 0.17 A against 0.45 A for the 100 W bulb alone. (4) For bulbs in series the lowest-wattage one dominates the total resistance and limits the current.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "A first order reaction is 90% complete in 60 minutes. How long will it take to be 99% complete?",
+      "options": [
+        "90 minutes",
+        "120 minutes",
+        "180 minutes",
+        "600 minutes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For first order, t = (2.303/k) log([A]₀/[A]). At 90% completion [A]₀/[A] = 10, so 60 = (2.303/k) log 10 = 2.303/k. At 99% completion the ratio is 100, so t = (2.303/k) log 100 = 2 × (2.303/k) = 2 × 60 = 120 minutes. Also worth knowing: (1) The general rule is that 99% takes twice as long as 90%, and 99.9% three times as long, because log 10 : log 100 : log 1000 = 1 : 2 : 3. (2) Equivalently, 90% completion is 3.32 half-lives and 99% is 6.64, exactly double. (3) The half-life of a first order reaction, t½ = 0.693/k, is independent of initial concentration — the test that identifies first order from data. (4) Zero order behaves oppositely: there t½ = [A]₀/2k, so it rises with initial concentration.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_05",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "Among the first row transition metals, copper alone has a positive standard electrode potential for the M²⁺/M couple. The main reason is:",
+      "options": [
+        "Its completely filled 3d subshell in the metallic state",
+        "Its unusually high hydration enthalpy",
+        "Its unusually low ionisation enthalpy",
+        "Its high sublimation and ionisation enthalpies are not balanced by its hydration enthalpy"
+      ],
+      "correctAnswer": 3,
+      "explanation": "E°(M²⁺/M) is set by the balance of three terms: sublimation enthalpy, ionisation enthalpy and hydration enthalpy. For copper the first two are exceptionally high, and the hydration enthalpy of Cu²⁺ cannot pay for them, so the overall process is not favourable and E° comes out as +0.34 V. Also worth knowing: (1) A positive E° means copper does not liberate hydrogen from acids, which is why dilute HCl leaves it untouched while dilute HNO₃ dissolves it by oxidation. (2) E° values across the series are irregular rather than smooth, as zinc, manganese and chromium all sit out of line. (3) Mn²⁺ and Zn²⁺ are extra stable from the half-filled d⁵ and filled d¹⁰ configurations. (4) Cu⁺ disproportionates in water to Cu²⁺ and Cu, so copper(I) salts are stable only as insoluble solids or complexes.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_06",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "The correct order of reactivity towards an SN1 reaction for vinyl chloride, allyl chloride and n-propyl chloride is:",
+      "options": [
+        "allyl > n-propyl > vinyl",
+        "n-propyl > allyl > vinyl",
+        "allyl > vinyl > n-propyl",
+        "vinyl > allyl > n-propyl"
+      ],
+      "correctAnswer": 0,
+      "explanation": "SN1 rate follows the stability of the carbocation formed. Allyl chloride gives the allyl cation, stabilised by resonance over two carbons, so it reacts fastest. n-Propyl chloride gives an ordinary primary cation. Vinyl chloride is slowest because the C–Cl bond has partial double bond character from resonance, it is shorter and stronger, and the vinyl cation that would form is highly unstable. Also worth knowing: (1) The same resonance explains why chlorobenzene resists nucleophilic substitution under ordinary conditions. (2) Allylic and benzylic halides are unusual in being reactive by both SN1 and SN2 routes. (3) SN1 goes through a planar carbocation, so an optically active substrate gives a largely racemic product. (4) SN2 is favoured by primary substrates and polar aprotic solvents, and inverts configuration.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_07",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "In a C₄ plant, the four carbon acid formed in the mesophyll travels to the bundle sheath, where it is decarboxylated. The three carbon compound returning to the mesophyll is:",
+      "options": [
+        "Oxaloacetate",
+        "Phosphoenolpyruvate",
+        "Pyruvate",
+        "3-phosphoglycerate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In the Hatch and Slack pathway, PEP in the mesophyll fixes CO₂ to oxaloacetate, which becomes malate. Malate moves into the bundle sheath and is decarboxylated there, releasing CO₂ for the Calvin cycle and leaving pyruvate. Pyruvate returns to the mesophyll, where it is regenerated to PEP at a cost of one ATP. Also worth knowing: (1) PEP carboxylase has no affinity for O₂, so the pump raises CO₂ around RuBisCO and photorespiration is suppressed. (2) The Calvin cycle in a C₄ plant runs only in the bundle sheath, whose cells have thick walls and no intercellular spaces — the Kranz arrangement. (3) This pumping costs 5 ATP per CO₂ against 3 in a C₃ plant, which is why C₄ plants pay off only in heat and bright light. (4) CAM plants run the same chemistry but separate it by night and day rather than by cell type.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_08",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "Which plant growth regulator promotes cell division and delays the ageing of detached leaves?",
+      "options": [
+        "Ethylene",
+        "Gibberellin",
+        "Abscisic acid",
+        "Cytokinin"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Cytokinins are named for their role in cytokinesis. They promote cell division, help break apical dominance by encouraging lateral buds, and delay senescence in detached leaves, an effect called the Richmond–Lang effect. Also worth knowing: (1) Cytokinins are synthesised mainly in root apices and move upward, which is why a shoot without roots ages quickly. (2) The auxin to cytokinin ratio in tissue culture decides the outcome: high auxin gives roots, high cytokinin gives shoots, and a balance keeps the callus undifferentiated. (3) Abscisic acid is the natural antagonist, promoting dormancy, abscission and stomatal closure under stress. (4) Ethylene, the only gaseous regulator, hastens senescence and fruit ripening — the opposite of what cytokinin does here.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 13: Plant Growth and Development",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_09",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "The T wave of a normal human electrocardiogram represents:",
+      "options": [
+        "Repolarisation of the ventricles",
+        "Depolarisation of the ventricles",
+        "Repolarisation of the atria",
+        "Depolarisation of the atria"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In an ECG the P wave is atrial depolarisation, the QRS complex is ventricular depolarisation, and the T wave is ventricular repolarisation, which marks the end of systole. Also worth knowing: (1) Atrial repolarisation has no wave of its own because it is buried inside the much larger QRS complex. (2) Counting QRS complexes in a given time gives the heart rate, so an ECG reports rate as well as rhythm. (3) The impulse begins at the sino-atrial node, the pacemaker, and reaches the ventricles through the atrio-ventricular node and the bundle of His, whose conduction delay lets the atria empty first. (4) Any deviation in the shape or timing of these waves is diagnostically useful, which is why the ECG is central to detecting heart disease.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261222_en_10",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "An action potential travels along an axon in one direction only. The reason is that:",
+      "options": [
+        "The sodium potassium pump drives the impulse forward",
+        "The myelin sheath permits conduction in one direction only",
+        "The region just behind the impulse is refractory and cannot be re-excited at once",
+        "Sodium channels are present only on the forward side of the axon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A depolarised patch of membrane enters a refractory period in which its sodium channels are inactivated and cannot reopen immediately. The local current therefore excites only the resting membrane ahead, never the patch just left behind, and the impulse moves one way. Also worth knowing: (1) During the absolute refractory period no stimulus of any strength works; during the relative period a stronger than normal stimulus can succeed. (2) This same period sets an upper limit on firing frequency, so a stronger stimulus is coded as more impulses per second, not a bigger one. (3) An action potential is all or none: once threshold is crossed its size is fixed. (4) In a myelinated axon the impulse jumps between nodes of Ranvier, which makes conduction far faster while the one way rule still holds.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Neural Control and Coordination",
+      "language": "en"
+    }
+  ]
+}
