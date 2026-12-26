@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "language": "en",
+  "title": "Daily Dose — 25 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261225_en_01",
+      "subject": "Physics",
+      "topic": "Electric Charges and Fields",
+      "question": "For a short electric dipole, the electric field at a point on its axis is compared with the field at a point on its equatorial line at the same distance r from the centre. The ratio E_axial : E_equatorial is:",
+      "options": [
+        "4 : 1",
+        "1 : 1",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For a short dipole, E_axial = 2kp/r³ and E_equatorial = kp/r³, so the ratio is 2 : 1. Also worth knowing: (1) Both fall as 1/r³, faster than the 1/r² of a single point charge, because the two opposite charges nearly cancel at a distance. (2) The directions differ: on the axis the field points along the dipole moment, from negative to positive charge, while on the equatorial line it points opposite to the dipole moment. (3) In a uniform external field a dipole feels a torque pτ = pE sin θ but no net force, so it rotates without translating; in a non-uniform field it also feels a net force and drifts. (4) Potential energy is U = −pE cos θ, least at θ = 0° (stable) and greatest at 180° (unstable), which is why a dipole settles along the field.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 1: Electric Charges and Fields",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_02",
+      "subject": "Physics",
+      "topic": "Oscillations",
+      "question": "A simple pendulum of period T hangs from the ceiling of a lift. If the lift moves upward with a uniform acceleration a, the new period becomes:",
+      "options": [
+        "T√(g/(g + a)), that is shorter than T",
+        "T√((g + a)/g), that is longer than T",
+        "Unchanged at T",
+        "T√(g/(g + a))"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The period is T = 2π√(L/g_eff). In a lift accelerating upward the effective gravity becomes g + a, so the new period is T′ = 2π√(L/(g + a)) = T√(g/(g + a)), which is SHORTER than T — the pendulum swings faster. Also worth knowing: (1) If the lift accelerates downward, g_eff = g − a and the period lengthens; in free fall a = g, so g_eff = 0 and the pendulum stops oscillating altogether. (2) The same reasoning explains why a pendulum clock inside an orbiting satellite does not work, since everything there is in free fall. (3) The period depends on length and effective gravity only, never on the mass of the bob or, for small swings, on the amplitude. (4) A spring-mass oscillator is unaffected by any of this, because its period 2π√(m/k) contains no g at all.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 13: Oscillations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_03",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "The acceleration due to gravity at a depth d below the surface of the Earth, of radius R, is given by:",
+      "options": [
+        "g(1 + d/R)",
+        "g(1 − d/R)",
+        "g(1 − d/R)²",
+        "g R²/(R + d)²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Only the mass of the sphere of radius (R − d) lying below the point pulls on a body there; the shell above it exerts no net force. Taking uniform density, that inner mass varies as (R − d)³, and g′ ∝ M_inner/(R − d)², which leaves g′ = g(1 − d/R). Also worth knowing: (1) At the centre d = R, so g becomes exactly zero — a body at the Earth's centre is weightless though surrounded by the whole planet's mass. (2) Above the surface the law is different, g′ = gR²/(R + h)², which for small heights approximates to g(1 − 2h/R); so for the same small distance, going up reduces g twice as fast as going down. (3) That a uniform shell exerts no field on anything inside it is the gravitational twin of the electrostatic result for a charged conducting shell. (4) g also falls from the poles to the equator, both because the Earth bulges there and because of its rotation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 7: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_04",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "The total number of nodes, radial and angular together, present in a 4d orbital is:",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For an orbital with quantum numbers n and l, the radial nodes number n − l − 1 and the angular nodes number l, so the total is always n − 1. For 4d, n = 4 and l = 2: radial nodes = 4 − 2 − 1 = 1, angular nodes = 2, total 3. Also worth knowing: (1) Because the total is n − 1 regardless of l, every orbital of the fourth shell — 4s, 4p, 4d and 4f — has three nodes in all, differing only in how they split between radial and angular. (2) An angular node is a plane or cone through the nucleus, which is why a 2p orbital has one nodal plane. (3) A node is a surface where the probability of finding the electron is exactly zero; an electron crosses it without ever being found on it. (4) The 1s orbital has n − 1 = 0 nodes, which is why its probability falls off smoothly without ever touching zero before infinity.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_05",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "A current of 9.65 A is passed through an aqueous solution of copper sulphate for 1000 s. The mass of copper deposited at the cathode is (atomic mass of Cu = 63.5 g mol⁻¹, F = 96500 C mol⁻¹):",
+      "options": [
+        "12.7 g",
+        "6.35 g",
+        "3.175 g",
+        "1.5875 g"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Charge passed Q = I × t = 9.65 × 1000 = 9650 C, which is 9650/96500 = 0.1 faraday. The cathode reaction is Cu²⁺ + 2e⁻ → Cu, so 2 faradays deposit 1 mol; 0.1 faraday therefore gives 0.05 mol, that is 0.05 × 63.5 = 3.175 g. Also worth knowing: (1) The number of electrons in the half reaction is what students most often drop — for Ag⁺ + e⁻ → Ag the same charge would deposit 0.1 mol of silver. (2) This is Faraday's first law, mass ∝ charge; the second law says equal charge deposits masses in the ratio of their equivalent masses. (3) Equivalent mass here is 63.5/2 = 31.75, and one faraday always deposits exactly one equivalent. (4) In practice the deposit can fall short if water is reduced at the cathode alongside the metal, which is why very electropositive metals cannot be won from aqueous solution at all.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_06",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "Which alkene, on reductive ozonolysis, gives propanone (acetone) as the only organic product?",
+      "options": [
+        "But-2-ene",
+        "2,3-Dimethylbut-2-ene",
+        "2-Methylbut-2-ene",
+        "Propene"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Reductive ozonolysis cleaves the double bond and caps each carbon with an oxygen. To get only acetone, both doubly bonded carbons must each carry two methyl groups, which is the structure (CH₃)₂C=C(CH₃)₂, 2,3-dimethylbut-2-ene; each half becomes (CH₃)₂C=O. Also worth knowing: (1) Working backwards from the products is the standard way these questions are set — rejoin the two carbonyl carbons with a double bond to recover the alkene. (2) But-2-ene gives two molecules of ethanal, propene gives ethanal plus methanal, and 2-methylbut-2-ene gives acetone plus ethanal, so only one option is symmetrical in the right way. (3) The reduction step, usually Zn and water, is what stops the aldehyde being oxidised further to a carboxylic acid. (4) Because ketones form wherever a double-bond carbon had no hydrogen, the products reveal the exact position of the double bond — the reaction's real use.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_07",
+      "subject": "Botany",
+      "topic": "Organisms and Populations",
+      "question": "In the exponential growth equation dN/dt = rN, the symbol r stands for:",
+      "options": [
+        "The intrinsic rate of natural increase",
+        "The number of individuals added per generation",
+        "The ratio of natality to mortality",
+        "The carrying capacity of the habitat"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Here r is the intrinsic rate of natural increase, the difference between the per capita birth rate and the per capita death rate. It is a single number summarising a population's growth potential in given conditions. Also worth knowing: (1) Exponential growth gives a J-shaped curve and assumes unlimited resources; with resources limited, the logistic equation dN/dt = rN(K − N)/K gives the S-shaped curve instead. (2) K in that equation is the carrying capacity, the population the habitat can sustain — so K and r are distinct ideas and must not be confused. (3) The logistic model is regarded as the more realistic of the two, because no habitat has unlimited resources. (4) A value of r for the human population of India around 1981 was 0.0205, and even so small a figure compounds into rapid growth over decades.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 11: Organisms and Populations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_08",
+      "subject": "Botany",
+      "topic": "Morphology of Flowering Plants",
+      "question": "The edible part of the potato is a modified:",
+      "options": [
+        "Leaf",
+        "Fruit",
+        "Root",
+        "Stem"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The potato is a stem tuber, the swollen tip of an underground branch. Its stem nature is given away by the 'eyes', which are nodes bearing scale leaves and axillary buds — roots never bear buds like this. Also worth knowing: (1) Other underground stems are the rhizome of ginger and turmeric, the corm of Colocasia, and the bulb of onion, all storing food and all bearing nodes. (2) A sweet potato, by contrast, really is a swollen root, and so is a carrot or a radish, which is why they have no eyes. (3) Stems are also modified above ground: the tendrils of a grapevine, the thorns of Citrus and the flattened green phylloclade of Opuntia. (4) The simplest test for a stem is the presence of nodes, internodes and buds, which no root ever shows.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 5: Morphology of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_09",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "The accumulation of urea in the blood because the kidneys fail to remove it is called:",
+      "options": [
+        "Renal calculi",
+        "Glycosuria",
+        "Uremia",
+        "Ketonuria"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Uremia is the retention of urea in the blood caused by kidney malfunction, and it is highly harmful; such patients are treated by haemodialysis. Also worth knowing: (1) The other terms name different findings: glycosuria is glucose in the urine, a sign of diabetes mellitus, and ketonuria is ketone bodies in the urine, which often accompanies it. (2) Renal calculi are stones, crystallised masses of oxalate and other salts formed within the kidney. (3) Inflammation of the glomeruli is glomerulonephritis — so the suffix tells you the kind of problem, with -uria pointing to urine content and -itis to inflammation. (4) The eventual treatment for irreversible failure is transplantation, with a kidney from a close relative preferred because it reduces the chance of rejection by the recipient's immune system.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261225_en_10",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "In a large randomly mating population at Hardy–Weinberg equilibrium, 9% of individuals show a recessive phenotype. The percentage of heterozygous carriers is:",
+      "options": [
+        "42%",
+        "49%",
+        "21%",
+        "30%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The recessive phenotype is q², so q² = 0.09 and q = 0.3. Then p = 1 − 0.3 = 0.7, and the heterozygotes are 2pq = 2 × 0.7 × 0.3 = 0.42, that is 42%. Also worth knowing: (1) Taking the square root first is the whole trick; q is a FREQUENCY, not the 9% itself, and skipping that step is the usual error. (2) The dominant phenotype here is p² + 2pq = 0.49 + 0.42 = 0.91, and the homozygous dominants, 49%, outnumber the carriers only slightly. (3) When a recessive allele is rare, carriers greatly outnumber affected individuals, which is why harmful recessives persist almost unseen in a population. (4) The equilibrium holds only without mutation, migration, genetic drift, natural selection or non-random mating; any of these shifts the allele frequencies, and that shift is what evolution is.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    }
+  ]
+}

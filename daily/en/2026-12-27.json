@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-27",
+  "language": "en",
+  "title": "Daily Dose — 27 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261227_en_01",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "A nucleus of ²³⁸U (Z = 92) decays through a series of emissions to ²⁰⁶Pb (Z = 82). The numbers of alpha and beta minus particles emitted in the whole series are respectively:",
+      "options": [
+        "8 and 6",
+        "8 and 8",
+        "10 and 6",
+        "6 and 8"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only alpha emission changes the mass number, each taking away 4. The drop is 238 − 206 = 32, so 8 alpha particles are emitted. Those 8 alphas would lower Z by 16, from 92 to 76, but the product has Z = 82. Each beta minus raises Z by 1, so 82 − 76 = 6 beta particles are needed. Also worth knowing: (1) Settle the mass number first and the atomic number second; trying both at once is what makes these problems feel harder than they are. (2) An alpha particle is a helium nucleus, ⁴₂He, so emission shifts the nuclide two places left and four rows up in the chart. (3) In beta minus decay a neutron becomes a proton, an electron and an antineutrino, so Z rises by 1 while A is unchanged — the electron is created at the moment of decay and does not pre-exist in the nucleus. (4) Gamma emission changes neither A nor Z, as it only carries away the excess energy of an excited nucleus.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_02",
+      "subject": "Physics",
+      "topic": "Semiconductor Electronics",
+      "question": "Which logic gate gives an output of 1 only when both of its inputs are 0?",
+      "options": [
+        "NAND gate",
+        "NOR gate",
+        "AND gate",
+        "OR gate"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A NOR gate is an OR gate followed by a NOT gate. OR gives 0 only when both inputs are 0, so inverting it gives 1 only in that one case: its truth table reads 1, 0, 0, 0. Also worth knowing: (1) NAND is the mirror image, giving 0 only when both inputs are 1 and reading 0 at the bottom of its table rather than the top. (2) NAND and NOR are called universal gates because either one alone can be wired to build AND, OR and NOT, and so any logic circuit at all — which is why real chips are built mostly from them. (3) The small circle on a gate symbol always marks inversion, so a NOR symbol is simply the OR symbol with a bubble added at its output. (4) For n inputs a truth table has 2ⁿ rows, so a two-input gate has four and a three-input gate eight — worth remembering before trying to write one out.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 14: Semiconductor Electronics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_03",
+      "subject": "Physics",
+      "topic": "Kinetic Theory",
+      "question": "At the same temperature, the ratio of the root mean square speed of hydrogen molecules to that of oxygen molecules is (molar masses 2 and 32 g mol⁻¹):",
+      "options": [
+        "1 : 4",
+        "2 : 1",
+        "16 : 1",
+        "4 : 1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Since v_rms = √(3RT/M), at a common temperature v_rms ∝ 1/√M. So the ratio is √(32/2) = √16 = 4, that is 4 : 1. Also worth knowing: (1) Note that the heavier gas is the slower one, so the ratio inverts the masses; writing √(M_H/M_O) by mistake gives 1 : 4 and is the trap built into these options. (2) Both gases at the same temperature have the SAME average kinetic energy per molecule, (3/2)k_BT, which depends on temperature alone — it is the speed, not the energy, that differs. (3) This is why hydrogen and helium have largely escaped the Earth's atmosphere while nitrogen and oxygen have not: the light molecules move fast enough to exceed escape velocity. (4) For any gas v_rms > v_average > v_most probable, in the ratio √3 : √(8/π) : √2, so the three speeds are close but never equal.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 12: Kinetic Theory",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_04",
+      "subject": "Chemistry",
+      "topic": "Some Basic Concepts of Chemistry",
+      "question": "An organic compound contains 40% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its empirical formula is (atomic masses C = 12, H = 1, O = 16):",
+      "options": [
+        "CHO",
+        "C₂H₄O₂",
+        "CH₂O",
+        "C₂H₆O"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Divide each percentage by the atomic mass: C = 40/12 = 3.33, H = 6.7/1 = 6.7, O = 53.3/16 = 3.33. Dividing through by the smallest, 3.33, gives 1 : 2 : 1, so the empirical formula is CH₂O. Also worth knowing: (1) The empirical formula gives only the simplest whole number ratio, so C₂H₄O₂ and C₆H₁₂O₆ have this very same empirical formula and cannot be told apart from percentages alone. (2) To reach the molecular formula you need the molar mass as well: divide it by the empirical formula mass, 30, and multiply the formula by that whole number — 180/30 = 6 gives glucose. (3) If a ratio comes out near 1.5 or 2.5, multiply every figure by 2 rather than rounding, which is how formulae like C₂H₅ arise. (4) The percentages must sum to about 100, and any shortfall usually means an element such as oxygen was found by difference rather than measured.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 1: Some Basic Concepts of Chemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_05",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "The correct order of basic strength in aqueous solution for aniline, p-nitroaniline and p-toluidine (p-methylaniline) is:",
+      "options": [
+        "p-nitroaniline > aniline > p-toluidine",
+        "p-toluidine > aniline > p-nitroaniline",
+        "aniline > p-toluidine > p-nitroaniline",
+        "p-toluidine > p-nitroaniline > aniline"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Basic strength depends on how available the nitrogen lone pair is. The methyl group of p-toluidine releases electrons, pushing charge towards nitrogen and raising basicity above aniline. The nitro group withdraws electrons strongly, by induction and by resonance, draining the lone pair and making p-nitroaniline far the weakest. Also worth knowing: (1) Aniline is already weaker than ammonia, because its lone pair is delocalised into the benzene ring and so is partly unavailable. (2) An electron-withdrawing group has the opposite effect on an acid, so the same nitro group that weakens this base strengthens a carboxylic acid. (3) The effect is strongest at the ortho and para positions, where resonance can reach the nitrogen; a meta nitro group acts only by induction and weakens the base less. (4) Whatever the ring substituent, all aromatic amines stay weaker bases than aliphatic ones such as methylamine.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_06",
+      "subject": "Chemistry",
+      "topic": "Redox Reactions",
+      "question": "The oxidation number of chromium in potassium dichromate, K₂Cr₂O₇, is:",
+      "options": [
+        "+7",
+        "+12",
+        "+3",
+        "+6"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Potassium is +1 and oxygen is −2. Letting chromium be x: 2(+1) + 2x + 7(−2) = 0, so 2 + 2x − 14 = 0, giving 2x = 12 and x = +6. Also worth knowing: (1) The 2x is where marks are lost — there are TWO chromium atoms, and +12 appears among the options to catch anyone who forgets to divide. (2) Chromium is already at its highest oxidation state here, matching its group number 6, so dichromate can only be reduced, which is why it is a strong oxidising agent. (3) In acidic medium Cr₂O₇²⁻ is reduced to Cr³⁺, a change of 3 per chromium and 6 electrons for the ion, which fixes its equivalent mass as the molar mass divided by 6. (4) The orange dichromate ion and the yellow chromate ion interconvert with pH, chromate in alkali and dichromate in acid, with chromium remaining +6 throughout.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Redox Reactions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_07",
+      "subject": "Botany",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "In the vector pBR322, a foreign DNA fragment is inserted within the gene for tetracycline resistance. The recombinant bacteria obtained will be:",
+      "options": [
+        "Resistant to ampicillin but sensitive to tetracycline",
+        "Sensitive to both ampicillin and tetracycline",
+        "Sensitive to ampicillin but resistant to tetracycline",
+        "Resistant to both ampicillin and tetracycline"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Inserting DNA inside a gene disrupts it, so the tetracycline resistance gene no longer works and the recombinants become tetracycline sensitive. The ampicillin resistance gene is untouched and still functions. This is insertional inactivation. Also worth knowing: (1) It is exactly how recombinants are picked out: grow the colonies on ampicillin to keep only those carrying the plasmid, then replica plate onto tetracycline — the ones that now fail to grow are the recombinants. (2) Non-recombinant cells, carrying a plasmid that merely closed up again, keep both resistances and grow on both plates. (3) The selectable marker is therefore indispensable, since untransformed cells vastly outnumber transformed ones. (4) Because screening by replica plating is laborious, newer vectors use insertional inactivation of β-galactosidase instead, where recombinant colonies simply appear white against blue.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 9: Biotechnology: Principles and Processes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_08",
+      "subject": "Botany",
+      "topic": "Biological Classification",
+      "question": "The five kingdom system of classification was proposed by:",
+      "options": [
+        "Robert Hooke",
+        "Carolus Linnaeus",
+        "R. H. Whittaker",
+        "Ernst Haeckel"
+      ],
+      "correctAnswer": 2,
+      "explanation": "R. H. Whittaker proposed the five kingdoms — Monera, Protista, Fungi, Plantae and Animalia — in 1969. Also worth knowing: (1) His criteria were cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships, which is why fungi were separated from plants once their absorptive nutrition and chitin walls were weighed. (2) Linnaeus gave the two kingdom system of Plantae and Animalia, along with binomial nomenclature, while Haeckel had earlier added Protista as a third kingdom. (3) The two kingdom system failed because it lumped together prokaryotes with eukaryotes and photosynthetic with non-photosynthetic organisms, so a bacterium and an oak tree sat in one kingdom. (4) Even five kingdoms leaves difficulties: viruses, viroids and lichens find no place in the scheme at all, and Monera and Protista remain mixed assemblages.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 2: Biological Classification",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_09",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "Which phylum is characterised by a pseudocoelom together with a complete digestive tract having both a mouth and an anus?",
+      "options": [
+        "Porifera",
+        "Coelenterata",
+        "Platyhelminthes",
+        "Aschelminthes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Aschelminthes, the roundworms, have a body cavity that is not lined by mesoderm throughout, so it is a pseudocoelom, and they were the first group to evolve a complete gut with a separate mouth and anus. Also worth knowing: (1) Platyhelminthes have no body cavity at all, being acoelomate, and their gut is incomplete, so the same opening serves for ingestion and egestion. (2) A complete gut is a real advance: food travels one way through specialised regions, so digestion and absorption can proceed in sequence rather than all at once. (3) Roundworms also show the first organ system level of organisation with a true pseudocoelom, and they are mostly dioecious, with the female usually larger than the male. (4) Ascaris, the common roundworm, and Wuchereria, which causes elephantiasis, both belong here, which is why the phylum matters for the disease chapter too.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 4: Animal Kingdom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261227_en_10",
+      "subject": "Zoology",
+      "topic": "Reproductive Health",
+      "question": "The assisted reproductive technique called intrauterine insemination (IUI) is recommended mainly when:",
+      "options": [
+        "The female cannot produce any ova",
+        "The male partner has a very low sperm count",
+        "The fallopian tubes of the female are blocked",
+        "The uterus cannot support implantation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In IUI, semen collected from the husband or a healthy donor is introduced directly into the uterus, which bypasses the need for the sperm to travel from the vagina. It is advised when the male cannot provide enough motile sperm for natural fertilisation. Also worth knowing: (1) Each technique answers a different problem: blocked tubes call for IVF with embryo transfer, and a uterus that cannot carry a pregnancy calls for a surrogate. (2) In IVF the ovum and sperm are united outside the body, and the embryo is transferred into the uterus — the so-called test tube baby procedure. (3) ZIFT transfers a zygote or early embryo of up to 8 blastomeres into the fallopian tube, while embryos beyond that stage go into the uterus by IUT. (4) GIFT differs again, transferring an ovum from a donor into the fallopian tube of a woman who cannot produce one herself but can otherwise support fertilisation.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 3: Reproductive Health",
+      "language": "en"
+    }
+  ]
+}

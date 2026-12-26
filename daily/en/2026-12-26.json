@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-26",
+  "language": "en",
+  "title": "Daily Dose — 26 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261226_en_01",
+      "subject": "Physics",
+      "topic": "Waves",
+      "question": "A source emitting sound of frequency 500 Hz moves towards a stationary listener at 30 m s⁻¹. If the speed of sound in air is 330 m s⁻¹, the frequency heard by the listener is:",
+      "options": [
+        "458 Hz",
+        "550 Hz",
+        "500 Hz",
+        "545 Hz"
+      ],
+      "correctAnswer": 1,
+      "explanation": "With the source approaching a stationary listener, f′ = f·v/(v − v_s) = 500 × 330/(330 − 30) = 500 × 330/300 = 550 Hz. Also worth knowing: (1) The source speed is subtracted in the DENOMINATOR; a listener moving towards a stationary source instead adds to the numerator, f′ = f(v + v_o)/v, and the two cases give slightly different answers for the same relative speed. (2) As the source passes and recedes, the sign flips to (v + v_s) and the pitch drops to about 458 Hz — the familiar fall in pitch of a passing horn. (3) The effect needs motion along the line joining source and listener; at the instant of closest approach that component is zero, so the frequency heard is momentarily the true 500 Hz. (4) The wavelength ahead of a moving source is genuinely compressed, so this is a real change in the wave, not an illusion of hearing.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 14: Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_02",
+      "subject": "Physics",
+      "topic": "Wave Optics",
+      "question": "In Young's double slit experiment, light of wavelength 600 nm is used with a slit separation of 1 mm, and the screen is 1 m away. The fringe width is:",
+      "options": [
+        "6 mm",
+        "0.006 mm",
+        "0.06 mm",
+        "0.6 mm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Fringe width β = λD/d = (600 × 10⁻⁹ × 1)/(1 × 10⁻³) = 6 × 10⁻⁴ m = 0.6 mm. Also worth knowing: (1) Keeping units consistent is the whole battle here: convert nanometres and millimetres to metres before dividing, and the answer appears without further thought. (2) β grows with wavelength and screen distance and shrinks as the slits are moved apart, so red fringes are wider than blue and a distant screen spreads the pattern out. (3) Immersing the whole apparatus in water of refractive index μ shortens the wavelength to λ/μ, so every fringe narrows by that factor. (4) With white light the central fringe alone is white, because only there do all wavelengths have zero path difference; the fringes on either side are coloured, with violet nearest the centre.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 10: Wave Optics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_03",
+      "subject": "Physics",
+      "topic": "Laws of Motion",
+      "question": "A horizontal force of 10 N is applied to a block of mass 2 kg resting on a rough horizontal surface for which the coefficient of friction is 0.2. The acceleration of the block is (take g = 10 m s⁻²):",
+      "options": [
+        "4 m s⁻²",
+        "5 m s⁻²",
+        "3 m s⁻²",
+        "2 m s⁻²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The normal reaction is N = mg = 2 × 10 = 20 N, so the kinetic friction is f = μN = 0.2 × 20 = 4 N. The net force is 10 − 4 = 6 N, and a = 6/2 = 3 m s⁻². Also worth knowing: (1) Friction depends on the normal reaction, not on the applied force or the area of contact, so pressing the block down would slow it while a wider block of the same mass would not. (2) Had the 10 N been applied at an angle above the horizontal, the vertical component would reduce N and so reduce friction — which is why pulling a load is easier than pushing it. (3) Check first that the applied force exceeds the limiting static friction; if it did not, the block would simply stay put with static friction exactly balancing the push. (4) Rolling friction is far smaller than sliding friction, which is the whole reason for wheels.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 4: Laws of Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_04",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "Given C(s) + O₂(g) → CO₂(g), ΔH = −393.5 kJ and CO(g) + ½O₂(g) → CO₂(g), ΔH = −283.0 kJ, the enthalpy change for C(s) + ½O₂(g) → CO(g) is:",
+      "options": [
+        "−110.5 kJ",
+        "+110.5 kJ",
+        "+676.5 kJ",
+        "−676.5 kJ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By Hess's law the target equation is the first minus the second. Subtracting reverses the second reaction, so ΔH = (−393.5) − (−283.0) = −110.5 kJ. Also worth knowing: (1) Hess's law works because enthalpy is a state function: the total change depends only on the initial and final states, never on the route, so equations may be added, reversed or scaled like algebra. (2) Reversing a reaction flips the sign of ΔH, and multiplying a reaction by a number multiplies ΔH by the same number. (3) This is how enthalpies that cannot be measured directly are found — carbon can never be burnt to give CO alone, since some CO₂ always forms, so this indirect route is the only one available. (4) The value −110.5 kJ is by definition the standard enthalpy of formation of CO, because the equation forms one mole of it from its elements in their standard states.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_05",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "An acyl chloride is hydrogenated over palladium supported on barium sulphate and poisoned with sulphur. The product is:",
+      "options": [
+        "A ketone",
+        "A carboxylic acid",
+        "A primary alcohol",
+        "An aldehyde"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is the Rosenmund reduction, which converts an acyl chloride to an aldehyde: RCOCl + H₂ → RCHO + HCl. Also worth knowing: (1) The poison is the point of the method — barium sulphate lowers the catalyst's activity and sulphur deactivates it further, so hydrogenation stops at the aldehyde instead of running on to the primary alcohol. (2) An unpoisoned palladium or platinum catalyst would reduce the aldehyde straight through to RCH₂OH, which is why the reaction is quoted with its full catalyst description. (3) The same idea of a deliberately weakened catalyst appears in Lindlar's catalyst, which stops alkyne hydrogenation at the cis alkene. (4) Aldehydes can also be made from nitriles by the Stephen reaction using SnCl₂ and HCl, or from acyl chlorides and a bulky hydride donor.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_06",
+      "subject": "Chemistry",
+      "topic": "Classification of Elements and Periodicity",
+      "question": "The screening or shielding effect produced by electrons of a given subshell follows the order:",
+      "options": [
+        "s > p > d > f",
+        "p > s > d > f",
+        "d > f > s > p",
+        "f > d > p > s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Shielding depends on how close an electron comes to the nucleus. An s electron is the most penetrating, so it screens outer electrons best, and penetration falls through p, d and f, giving s > p > d > f. Also worth knowing: (1) The poor shielding by d and f electrons is why the effective nuclear charge rises sharply across the transition and inner transition series, producing the lanthanoid contraction. (2) The same penetration order explains the (n + l) filling rule, since 4s penetrates enough to lie below 3d in energy. (3) Effective nuclear charge Z_eff = Z − σ, where σ is the screening constant, and it is Z_eff, not Z, that governs atomic radius and ionisation enthalpy. (4) Across a period, electrons enter the same shell and shield one another poorly, so Z_eff rises and radii shrink; down a group a whole new shell is added, so radii grow despite the greater nuclear charge.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 3: Classification of Elements and Periodicity in Properties",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_07",
+      "subject": "Botany",
+      "topic": "Ecosystem",
+      "question": "In an ecosystem the gross primary productivity is 1000 kcal m⁻² yr⁻¹ and the producers lose 400 kcal m⁻² yr⁻¹ in respiration. The net primary productivity is:",
+      "options": [
+        "100 kcal m⁻² yr⁻¹",
+        "1400 kcal m⁻² yr⁻¹",
+        "600 kcal m⁻² yr⁻¹",
+        "400 kcal m⁻² yr⁻¹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Net primary productivity is what remains of gross production after the producers have met their own respiratory needs: NPP = GPP − R = 1000 − 400 = 600 kcal m⁻² yr⁻¹. Also worth knowing: (1) NPP, not GPP, is the energy actually available to herbivores, so it is NPP that sets how much animal life an ecosystem can support. (2) Productivity is a RATE, always per unit area per unit time, whereas the standing crop is the biomass present at one moment — the commonest confusion in this chapter. (3) Of this 600 kcal roughly a tenth passes to the next trophic level, the ten per cent law, which is why food chains rarely exceed four or five links. (4) The annual NPP of the whole biosphere is about 170 billion tonnes of dry organic matter, of which the oceans contribute under half despite covering most of the planet.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 12: Ecosystem",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_08",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "Which cell organelle is commonly called the suicide bag of the cell?",
+      "options": [
+        "Ribosome",
+        "Lysosome",
+        "Peroxisome",
+        "Golgi apparatus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lysosomes are membrane-bound vesicles filled with hydrolytic enzymes — proteases, lipases, nucleases and carbohydrases — which are active in acidic conditions. If the membrane ruptures, these enzymes digest the cell's own contents, hence the name. Also worth knowing: (1) Lysosomes are formed by the Golgi apparatus, which packages the enzymes that the rough endoplasmic reticulum has made, so the three work as one pathway. (2) Keeping the enzymes behind a membrane is essential; the cytoplasm is near neutral, so even leaked enzymes work poorly, which gives the cell a second line of defence. (3) They also digest worn-out organelles and material taken in by phagocytosis, so their role is routine housekeeping, not only self-destruction. (4) Ribosomes are the only organelle here that is not membrane bound, being made of RNA and protein in two subunits, 70S in prokaryotes and 80S in eukaryotes.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_09",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "The secondary oocyte released at ovulation in a human female completes its second meiotic division:",
+      "options": [
+        "Only after a sperm has entered it",
+        "Immediately after it enters the fallopian tube",
+        "At the time of implantation in the uterus",
+        "Just before it is released from the follicle"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The secondary oocyte leaves the ovary arrested in metaphase of meiosis II. Entry of a sperm triggers completion of that division, producing the large ovum and the second polar body; fertilisation therefore occurs in a cell that has not yet finished meiosis. Also worth knowing: (1) The first meiotic division is also stalled: the primary oocyte is arrested in prophase I from before birth and resumes only at puberty, so a human oocyte can sit mid-meiosis for decades. (2) Each primary oocyte finally yields just one ovum and three polar bodies, while each primary spermatocyte yields four functional sperm. (3) The unequal division keeps nearly all the cytoplasm in the ovum, which must supply the zygote until implantation. (4) Fertilisation normally takes place in the ampullary region of the fallopian tube, not in the uterus, so the zygote begins dividing while travelling.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 2: Human Reproduction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261226_en_10",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Atrial natriuretic factor, secreted by the walls of the heart when blood pressure rises, acts mainly to:",
+      "options": [
+        "Stimulate the release of renin from the kidney",
+        "Raise blood pressure further by constricting vessels",
+        "Lower blood pressure by dilating blood vessels",
+        "Increase the reabsorption of sodium by the kidney"
+      ],
+      "correctAnswer": 2,
+      "explanation": "When blood pressure rises, the atrial wall of the heart secretes atrial natriuretic factor, which dilates the blood vessels and so brings the pressure down. The heart is therefore an endocrine organ as well as a pump. Also worth knowing: (1) ANF opposes the renin–angiotensin–aldosterone pathway, which works the other way by constricting vessels and retaining sodium and water, so the two together hold pressure within range. (2) Its name describes its other action: natriuresis, the loss of sodium in urine, which carries water with it and reduces blood volume. (3) Other organs with unexpected endocrine roles are the kidney, which releases erythropoietin to stimulate red cell formation, and the gastrointestinal tract, which secretes gastrin, secretin and cholecystokinin. (4) These hormones are not from any named endocrine gland, which is exactly why questions single them out.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    }
+  ]
+}
