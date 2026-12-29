@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-28",
+  "language": "en",
+  "title": "Daily Dose — 28 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261228_en_01",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "At the midpoint of the line joining two equal and opposite point charges, the electric potential and the electric field are respectively:",
+      "options": [
+        "Non-zero and zero",
+        "Non-zero and non-zero",
+        "Zero and zero",
+        "Zero and non-zero"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Potential is a SCALAR, so the +kq/r of one charge and the −kq/r of the other cancel exactly, giving zero. Field is a VECTOR, and at the midpoint both charges push in the same direction — away from the positive and towards the negative — so the two contributions add to 2kq/r², which is not zero. Also worth knowing: (1) Zero potential never implies zero field, and zero field never implies zero potential; inside a charged hollow conductor the field is zero while the potential is constant and non-zero. (2) The related trap is the midpoint of two EQUAL LIKE charges, where the opposite happens: the field cancels and the potential doubles. (3) Because V is a scalar it is always summed algebraically, which makes potential far easier to work with than field, and is why problems are often solved through V first. (4) The whole perpendicular bisector plane of a dipole is at zero potential, so no work is done moving a charge anywhere along it.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 2: Electrostatic Potential and Capacitance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_02",
+      "subject": "Physics",
+      "topic": "Motion in a Plane",
+      "question": "A swimmer who can swim at 5 m s⁻¹ in still water heads straight across a river 100 m wide, flowing at 3 m s⁻¹. The distance downstream at which he reaches the opposite bank is:",
+      "options": [
+        "60 m",
+        "75 m",
+        "80 m",
+        "100 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The two velocity components are independent. Across the river his speed is 5 m s⁻¹, so the crossing takes 100/5 = 20 s. During that time the current carries him downstream at 3 m s⁻¹, a drift of 3 × 20 = 60 m. Also worth knowing: (1) Heading straight across gives the SHORTEST TIME, because the full 5 m s⁻¹ is spent on the crossing; the price is the 60 m drift. (2) To land directly opposite instead, he must aim upstream at an angle θ with sin θ = 3/5, leaving only √(25 − 9) = 4 m s⁻¹ across and lengthening the crossing to 25 s — shortest path and shortest time are different goals. (3) If the current were 5 m s⁻¹ or more he could not reach the point opposite at all, since no upstream component could cancel it. (4) The independence of perpendicular components is the same principle as in projectile motion, where horizontal and vertical motions are handled separately.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 3: Motion in a Plane",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_03",
+      "subject": "Physics",
+      "topic": "Alternating Current",
+      "question": "The average power consumed over one complete cycle in a purely inductive or purely capacitive AC circuit is:",
+      "options": [
+        "V_rms × I_rms × √2",
+        "V_rms × I_rms",
+        "Zero",
+        "½ V_rms × I_rms"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Average power is V_rms·I_rms·cos φ. In a purely inductive circuit the current lags the voltage by 90° and in a purely capacitive one it leads by 90°, so cos φ = cos 90° = 0 and the average power is zero. Also worth knowing: (1) The current is real and large, yet no energy is consumed — it is called a wattless current, because energy is stored in the field for a quarter cycle and returned in the next. (2) cos φ is the power factor; it is 1 for a pure resistor, which is the only element that actually dissipates energy as heat. (3) This is exactly why a choke coil is used in place of a resistor to cut current in an AC circuit: it limits the current without wasting power. (4) At resonance in a series LCR circuit the inductive and capacitive reactances cancel, the impedance is purely resistive, φ becomes 0 and the power factor returns to 1.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 7: Alternating Current",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_04",
+      "subject": "Chemistry",
+      "topic": "Organic Chemistry: Some Basic Principles",
+      "question": "The IUPAC name of the compound (CH₃)₂CH–CH₂–CH(CH₃)–CH₃ is:",
+      "options": [
+        "2,3-Dimethylpentane",
+        "2,4-Dimethylpentane",
+        "2-Methylhexane",
+        "3,4-Dimethylpentane"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Writing the skeleton out, the longest continuous chain holds five carbons, so the parent is pentane, with a methyl group on the second and the fourth carbon. Numbering from the end that gives the lower set of locants makes it 2,4-dimethylpentane. Also worth knowing: (1) The locant set 2,4 beats 3,4 at the first point of difference, which is the rule that decides between those two options. (2) Counting seven carbons and calling it a hexane derivative is the usual error — the longest chain must be traced through the branches, not read off the written formula left to right. (3) Where two chains of equal length exist, the one carrying more substituents is chosen as the parent. (4) Substituent names are cited alphabetically, with multiplying prefixes such as di and tri ignored in the alphabetical ordering but counted in the locants.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 8: Organic Chemistry: Some Basic Principles and Techniques",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_05",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "Among the elements of the first transition series, the highest melting point is shown by chromium. The reason is:",
+      "options": [
+        "Its maximum number of unpaired d electrons available for metallic bonding",
+        "Its completely filled 3d subshell",
+        "Its highest nuclear charge in the series",
+        "Its smallest atomic radius in the series"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The strength of metallic bonding in a transition metal depends on how many unpaired d electrons can take part. Chromium, with the configuration 3d⁵ 4s¹, has six unpaired electrons, the most in the series, giving the strongest bonding and the highest melting point. Also worth knowing: (1) Melting points therefore rise to a maximum near the middle of the series and fall away on both sides, as the d electrons begin to pair up again. (2) Manganese breaks the pattern with an unusually low melting point, because its stable half-filled 3d⁵ core with a filled 4s² holds its electrons back from bonding. (3) Zinc, cadmium and mercury have no unpaired d electrons at all, which is why their melting points are very low and mercury is liquid at room temperature. (4) The same unpaired d electrons account for the hardness, high enthalpies of atomisation and good electrical conductivity of these metals.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_06",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "Ethylmagnesium bromide is treated with water. The organic product formed is:",
+      "options": [
+        "Diethyl ether",
+        "Ethanol",
+        "Ethane",
+        "Ethene"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In a Grignard reagent the carbon bonded to magnesium carries a strong partial negative charge and behaves as a carbanion, so it grabs a proton from water. Ethyl magnesium bromide therefore gives ethane, C₂H₆, along with Mg(OH)Br. Also worth knowing: (1) This is why Grignard reagents must be made and used under strictly anhydrous conditions — a trace of moisture destroys the reagent before it can do any useful work. (2) Any compound with an acidic hydrogen does the same thing, so alcohols, amines and terminal alkynes all decompose Grignard reagents just as water does. (3) Used properly, the same carbanion character adds to carbonyl compounds: methanal gives a primary alcohol, other aldehydes a secondary alcohol, and ketones a tertiary alcohol. (4) Dry ether serves as the solvent because its oxygen lone pairs coordinate to magnesium and stabilise the reagent without having any acidic hydrogen of its own.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_07",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "The number of meiotic divisions required in the anther to produce 200 pollen grains is:",
+      "options": [
+        "100",
+        "800",
+        "200",
+        "50"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each pollen mother cell undergoes one meiotic division to produce a tetrad of four microspores, and each microspore matures into a pollen grain. So 200 pollen grains need 200/4 = 50 meiotic divisions. Also worth knowing: (1) The ovule side works differently: one megaspore mother cell gives four megaspores but only ONE survives, so each seed needs its own meiosis — 200 seeds would need 200 meioses, not 50. (2) A mature pollen grain is already two-celled, a vegetative and a generative cell, formed by a MITOTIC division after meiosis; in many plants the generative cell divides again to give the two male gametes. (3) The eight-nucleate embryo sac likewise arises by three free nuclear mitoses of the one functional megaspore, not by further meiosis. (4) Counting questions like this turn on remembering which products survive — four from each pollen mother cell, one from each megaspore mother cell.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_08",
+      "subject": "Botany",
+      "topic": "Biomolecules",
+      "question": "Inulin, a storage carbohydrate found in the tubers of dahlia, is a polymer of:",
+      "options": [
+        "Glucose",
+        "Fructose",
+        "Galactose",
+        "Mannose"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Inulin is a polyfructan, a polymer of fructose units, stored in the tubers of dahlia, chicory and related plants. Also worth knowing: (1) Most familiar polysaccharides are glucose polymers — starch and glycogen for storage, cellulose for structure — so inulin is worth remembering precisely because it breaks that pattern. (2) Humans have no enzyme to hydrolyse inulin, so it passes through undigested and is used clinically to measure the glomerular filtration rate, since the kidney filters it but neither reabsorbs nor secretes it. (3) Starch is a mixture of unbranched amylose and branched amylopectin, while glycogen is more highly branched still, which lets it be mobilised faster. (4) Cellulose is also a glucose polymer, but its β-1,4 linkages cannot be broken by human enzymes, which is why it serves as dietary fibre rather than food.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 9: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_09",
+      "subject": "Zoology",
+      "topic": "Structural Organisation in Animals",
+      "question": "The excretory organs of the cockroach Periplaneta, which remove nitrogenous waste from the haemolymph, are the:",
+      "options": [
+        "Green glands",
+        "Nephridia",
+        "Malpighian tubules",
+        "Flame cells"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The cockroach excretes through 100 to 150 yellow, thin Malpighian tubules attached at the junction of the midgut and hindgut. They absorb nitrogenous waste from the haemolymph and convert it to uric acid, which leaves through the hindgut. Also worth knowing: (1) The cockroach is uricotelic, excreting almost solid uric acid with very little water — an adaptation to life on land that insects share with birds and reptiles. (2) The other names belong to different animals: nephridia to the earthworm, flame cells to flatworms, and green glands to prawns. (3) Because the cockroach has an open circulatory system, the tubules bathe directly in haemolymph rather than filtering blood under pressure as a kidney does. (4) Uric acid is also stored in the fat body of the cockroach, giving a second route of nitrogen disposal that needs no water at all.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 7: Structural Organisation in Animals",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261228_en_10",
+      "subject": "Zoology",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "The chromosomal theory of inheritance, which held that Mendel's factors are carried on chromosomes, was proposed by:",
+      "options": [
+        "Sutton and Boveri",
+        "Mendel and Correns",
+        "Watson and Crick",
+        "Morgan and Bridges"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Walter Sutton and Theodore Boveri independently noticed that chromosomes behave in meiosis exactly as Mendel's factors must, and in 1902 proposed that the factors are carried on chromosomes. Also worth knowing: (1) The parallel is precise: chromosomes occur in pairs, separate at meiosis so each gamete gets one of each pair, and different pairs assort independently — which is Mendel's law of segregation and law of independent assortment in physical form. (2) Thomas Hunt Morgan came later and supplied the experimental proof, working on Drosophila melanogaster, and his discovery of linkage showed that genes on the SAME chromosome do not assort independently. (3) Mendel's own work was published in 1865 but ignored until 1900, when de Vries, Correns and von Tschermak rediscovered it. (4) Watson and Crick belong to a different story altogether, the double helical structure of DNA in 1953.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    }
+  ]
+}

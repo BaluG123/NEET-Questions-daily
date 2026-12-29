@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-29",
+  "language": "en",
+  "title": "Daily Dose — 29 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261229_en_01",
+      "subject": "Physics",
+      "topic": "Magnetism and Matter",
+      "question": "A bar magnet of magnetic moment M is cut into two equal pieces by a cut perpendicular to its length. The magnetic moment of each piece is:",
+      "options": [
+        "M/4",
+        "M",
+        "M/2",
+        "2M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Magnetic moment is M = m × 2l, the pole strength times the magnetic length. Cutting across the length halves the length but leaves the pole strength unchanged, since each new piece still has a full north and south face of the same area. So each piece has moment M/2. Also worth knowing: (1) Cutting the magnet LENGTHWISE instead halves the pole strength while keeping the length, so the moment is again M/2 — but for the opposite reason, which is what such questions test. (2) No cut ever produces an isolated pole: every fragment is a complete dipole, which is why the net magnetic flux through any closed surface is always zero. (3) If the two halves are then placed side by side with like poles together, the moments add vectorially to give M again. (4) Placed at right angles instead, the resultant is √((M/2)² + (M/2)²) = M/√2, a standard follow-up to this question.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 5: Magnetism and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_02",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Solids",
+      "question": "A steel wire 2 m long and of cross-sectional area 1 mm² carries a load of 100 N. If the Young's modulus of steel is 2 × 10¹¹ N m⁻², the elongation produced is:",
+      "options": [
+        "0.1 mm",
+        "1 mm",
+        "10 mm",
+        "0.01 mm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "From Y = (F/A)/(ΔL/L), the elongation is ΔL = FL/(AY) = (100 × 2)/(1 × 10⁻⁶ × 2 × 10¹¹) = 200/(2 × 10⁵) = 1 × 10⁻³ m = 1 mm. Also worth knowing: (1) Converting 1 mm² to 10⁻⁶ m² is where most marks are lost; an area conversion squares the length factor, so the figure is a million times smaller, not a thousand. (2) Elongation is proportional to the original length, so a wire twice as long stretches twice as far under the same load — which is why Young's modulus is defined with strain as a RATIO rather than as an absolute stretch. (3) A thicker wire of the same material stretches less, as ΔL goes inversely with area, but the modulus itself is a property of the material alone and does not change. (4) The relation holds only within the proportionality limit; beyond the elastic limit the wire takes a permanent set and Hooke's law no longer applies.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 8: Mechanical Properties of Solids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_03",
+      "subject": "Physics",
+      "topic": "Motion in a Straight Line",
+      "question": "A car starts from rest and accelerates uniformly at 2 m s⁻² for 5 s, then decelerates uniformly at 5 m s⁻² until it stops. The total distance travelled is:",
+      "options": [
+        "35 m",
+        "45 m",
+        "50 m",
+        "25 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In the first phase v = 0 + 2 × 5 = 10 m s⁻² × s = 10 m s⁻¹, and the distance is ½ × 2 × 5² = 25 m. In the second phase the car decelerates from 10 m s⁻¹ to rest, covering v²/(2a) = 100/(2 × 5) = 10 m. The total is 25 + 10 = 35 m. Also worth knowing: (1) The peak speed is the link between the two phases, so find it first; trying to apply one equation to the whole journey fails because the acceleration is not uniform throughout. (2) The deceleration phase lasts only 10/5 = 2 s, so the car spends 5 s speeding up and 2 s slowing down, a total of 7 s. (3) On a velocity–time graph the whole journey is a triangle of base 7 s and height 10 m s⁻¹, whose area ½ × 7 × 10 = 35 m confirms the answer in one step. (4) Distance and displacement are equal here only because the motion never reverses direction.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 2: Motion in a Straight Line",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "For the reaction A + B → products, doubling [A] at constant [B] makes the rate four times larger, while doubling [B] at constant [A] leaves the rate unchanged. The overall order of the reaction is:",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Rate = k[A]^x[B]^y. Doubling [A] multiplies the rate by 2^x = 4, so x = 2. Doubling [B] multiplies it by 2^y = 1, so y = 0. The overall order is x + y = 2 + 0 = 2. Also worth knowing: (1) A zero order in B means B does not appear in the rate law at all, even though it is consumed — a sure sign that B enters only after the slow step. (2) Order is found by EXPERIMENT and need not match the stoichiometric coefficients; here the balanced equation shows one B, yet the order in B is zero. (3) The unit of k follows from the overall order: for second order it is mol⁻¹ L s⁻¹, since rate must still come out as mol L⁻¹ s⁻¹. (4) Order can be fractional or even negative for complex reactions, which molecularity never can, since molecularity counts actual colliding species in an elementary step and must be a small whole number.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_05",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "Among O₂, O₂⁺, O₂⁻ and O₂²⁻, the species with the shortest bond length is:",
+      "options": [
+        "O₂",
+        "O₂⁺",
+        "O₂⁻",
+        "O₂²⁻"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bond length falls as bond order rises. Working the molecular orbital bond orders out gives O₂⁺ = 2.5, O₂ = 2.0, O₂⁻ = 1.5 and O₂²⁻ = 1.0, so O₂⁺ has the highest bond order and therefore the shortest bond. Also worth knowing: (1) Removing an electron from O₂ takes it out of an ANTIBONDING π* orbital, which is why the cation is more strongly bonded than the neutral molecule — electrons are not always lost from bonding orbitals. (2) Adding electrons fills those same π* orbitals and weakens the bond, so the peroxide ion O₂²⁻ has only a single bond. (3) Bond dissociation enthalpy follows the same order as bond order, so O₂⁺ is also the hardest of the four to pull apart. (4) O₂, with two unpaired electrons in the π* orbitals, is paramagnetic — the observation that valence bond theory could not explain and molecular orbital theory could.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_06",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "The alpha helix of a protein is held in shape by hydrogen bonds formed between:",
+      "options": [
+        "The C=O group of one residue and the N–H group of the fourth residue along the chain",
+        "The amino and carboxyl groups at the two ends of the chain",
+        "Two separate polypeptide chains lying side by side",
+        "The side chains of adjacent amino acid residues"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In the right-handed alpha helix the backbone coils so that the carbonyl oxygen of each residue hydrogen bonds to the amide hydrogen of the residue four places further along, giving about 3.6 residues per turn. Also worth knowing: (1) The bonds run WITHIN one chain and roughly parallel to the helix axis, which is what distinguishes the alpha helix from the beta pleated sheet, where the bonds run between neighbouring stretches of chain. (2) Side chains point outward from the helix and take no part in holding it together, though they decide how the helix packs in the folded protein. (3) Proline interrupts a helix, because its ring leaves no amide hydrogen to donate and forces a kink in the backbone. (4) This is the secondary structure; the primary structure is the sequence itself, the tertiary is the overall three-dimensional fold, and the quaternary is the assembly of several chains, as in haemoglobin.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_07",
+      "subject": "Botany",
+      "topic": "Biodiversity and Conservation",
+      "question": "In the species–area relationship S = CA^Z, the value of the slope Z for species-area relationships analysed among very large areas such as entire continents lies in the range:",
+      "options": [
+        "1.5 to 2.0",
+        "0.1 to 0.2",
+        "0.6 to 1.2",
+        "0.3 to 0.5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Alexander von Humboldt first noticed that species richness rises with area, and on a log–log plot the relationship is a straight line of slope Z. For small areas within one region Z lies between 0.1 and 0.2, but across whole continents the slope is much steeper, between 0.6 and 1.2. Also worth knowing: (1) The steeper continental slope says that a given proportional increase in area adds far more species when comparing continents than when comparing plots within one forest. (2) Remarkably, the small-area value of about 0.1 to 0.2 holds whatever the taxon or the region — birds, bats, freshwater fish or flowering plants all give much the same slope. (3) Taking logarithms converts the curve to log S = log C + Z log A, a straight line, which is why the relationship is always plotted that way. (4) The same mathematics underpins conservation planning, since it predicts how many species are lost when a habitat is reduced to a fraction of its original area.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 13: Biodiversity and Conservation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_08",
+      "subject": "Botany",
+      "topic": "Plant Kingdom",
+      "question": "Which of the following pteridophytes is heterosporous, producing two different kinds of spores?",
+      "options": [
+        "Pteris",
+        "Lycopodium",
+        "Equisetum",
+        "Selaginella"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Selaginella, along with the water fern Salvinia, produces small microspores and large megaspores instead of one kind of spore, so it is heterosporous. Also worth knowing: (1) Heterospory matters far beyond these two genera: the megaspore germinates inside the parent sporangium into a female gametophyte, and that retention is regarded as the beginning of the seed habit. (2) Most pteridophytes, Equisetum, Pteris and Lycopodium among them, are homosporous and shed a single kind of spore that grows into a bisexual prothallus. (3) In all pteridophytes the main plant body is the diploid sporophyte, with a small independent gametophyte — the reverse of the bryophyte arrangement. (4) Fertilisation still needs water for the flagellated antherozoids to swim to the archegonium, which is why pteridophytes remain tied to damp, shady places.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 3: Plant Kingdom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_09",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "In the life cycle of Plasmodium, the stage that is infective to humans and the stage taken up by the female Anopheles mosquito are respectively:",
+      "options": [
+        "Sporozoite and gametocyte",
+        "Merozoite and sporozoite",
+        "Sporozoite and merozoite",
+        "Gametocyte and sporozoite"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The mosquito injects sporozoites with its saliva, so that is the stage infective to humans. Inside the human the parasite multiplies in liver cells and then in red blood cells, and some develop into gametocytes, which the mosquito sucks up with the blood. Also worth knowing: (1) The parasite completes its sexual phase inside the MOSQUITO, so the mosquito is the definitive host and the human the intermediate host — the opposite of what the word vector suggests. (2) Merozoites are the stage that bursts out of infected red blood cells; it is their release, along with the toxin haemozoin, that causes the chill and high fever recurring every three or four days. (3) Only the FEMALE Anopheles bites, since she needs a blood meal for her eggs; the male feeds on plant juices. (4) Plasmodium vivax, P. malariae and P. falciparum all cause malaria, with the malignant form from P. falciparum being the one that can prove fatal.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261229_en_10",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Melatonin, secreted by the pineal gland, plays a major role in regulating:",
+      "options": [
+        "The reabsorption of sodium by the kidney",
+        "The basal metabolic rate",
+        "The diurnal rhythm of the body, including the sleep and wake cycle",
+        "The calcium level of the blood"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The pineal gland, lying on the dorsal side of the forebrain, secretes melatonin, which regulates the twenty-four hour rhythm of the body — the sleep and wake cycle, the daily rhythm of body temperature, and seasonal patterns of reproduction. Also worth knowing: (1) Melatonin secretion rises in darkness and falls in light, which is how the gland keeps the body's clock in step with day and night. (2) It also influences metabolism, pigmentation and the body's defence capability, so its role is broader than sleep alone. (3) The other options belong to different hormones entirely: thyroxine sets the basal metabolic rate, parathormone and calcitonin govern blood calcium, and aldosterone drives sodium reabsorption. (4) The pineal is easy to confuse with the pituitary, but they differ in position and function — the pituitary sits in a bony cavity at the base of the brain and controls other endocrine glands.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    }
+  ]
+}
