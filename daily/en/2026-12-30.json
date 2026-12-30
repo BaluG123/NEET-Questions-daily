@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-30",
+  "language": "en",
+  "title": "Daily Dose — 30 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261230_en_01",
+      "subject": "Physics",
+      "topic": "Atoms",
+      "question": "The wavelength of the first line of the Lyman series of hydrogen is λ. The wavelength of the second line of the Balmer series of hydrogen is:",
+      "options": [
+        "λ/4",
+        "27λ/5",
+        "16λ",
+        "4λ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first Lyman line is the jump 2 → 1, so 1/λ = R(1 − 1/4) = 3R/4. The second Balmer line is the jump 4 → 2, so 1/λ′ = R(1/4 − 1/16) = 3R/16. Dividing the two gives λ′ = 4λ. Also worth knowing: (1) 27λ/5 is the FIRST Balmer line (3 → 2, where 1/λ′ = 5R/36), so counting the lines carefully is half the question. (2) The numbers agree with experiment: the first Lyman line is about 122 nm in the ultraviolet, and four times that is about 486 nm, the blue-green H-beta line. (3) The energies tell the same story: 10.2 eV for 2 → 1 and 2.55 eV for 4 → 2, a ratio of exactly 4. (4) The 4 → 2 line of He⁺ has the same wavelength λ as the 2 → 1 line of hydrogen, because Z² = 4 cancels the factor of 4.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 12: Atoms",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_02",
+      "subject": "Physics",
+      "topic": "Thermal Properties of Matter",
+      "question": "Steam at 100 °C is passed into 112 g of water at 20 °C, kept in a vessel of negligible heat capacity, until the temperature becomes 80 °C. The mass of steam condensed is: (latent heat of vaporisation = 540 cal g⁻¹, specific heat of water = 1 cal g⁻¹ °C⁻¹)",
+      "options": [
+        "12.0 g",
+        "12.4 g",
+        "67.2 g",
+        "336 g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Heat gained by the water = 112 × 1 × (80 − 20) = 6720 cal. Each gram of steam gives 540 cal on condensing and a further 20 cal as the hot water formed cools from 100 °C to 80 °C, so it gives 560 cal in all. Mass of steam = 6720/560 = 12 g. Also worth knowing: (1) 12.4 g is the answer you get by forgetting that the condensed water also cools down, the commonest slip in such problems. (2) 336 g comes from leaving out the latent heat completely, which shows how large a share it has. (3) The condensed steam stays in the vessel, so the final mass of water is 112 + 12 = 124 g, a frequent follow-up question. (4) This extra 540 cal per gram is why steam at 100 °C burns the skin far more severely than water at 100 °C.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 10: Thermal Properties of Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_03",
+      "subject": "Physics",
+      "topic": "Electromagnetic Waves",
+      "question": "The magnetic field of a plane electromagnetic wave travelling in vacuum is B = 4 × 10⁻⁷ sin(200x − 6 × 10¹⁰ t) T, directed along the y-axis. The amplitude of its electric field and the axis along which it oscillates are:",
+      "options": [
+        "120 V m⁻¹, along the y-axis",
+        "120 V m⁻¹, along the z-axis",
+        "120 V m⁻¹, along the x-axis",
+        "1.3 × 10⁻¹⁵ V m⁻¹, along the z-axis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In vacuum E₀ = cB₀ = 3 × 10⁸ × 4 × 10⁻⁷ = 120 V m⁻¹. The term (200x − 6 × 10¹⁰ t) shows that the wave travels along +x. The electric field must be perpendicular both to this direction and to B along y, so it oscillates along the z-axis. Also worth knowing: (1) The equation can be checked: ω/k = 6 × 10¹⁰/200 = 3 × 10⁸ m s⁻¹, the speed of light. (2) A plus sign, (kx + ωt), would mean a wave travelling along −x, a small change that examiners like to make. (3) The direction of travel is that of E × B, so when B points along +y, E points along −z. (4) The wavelength is 2π/200 ≈ 3.1 cm, which places this wave in the microwave region.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 8: Electromagnetic Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_04",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "At a certain temperature and a total pressure of 3 atm, N₂O₄ is 50% dissociated according to N₂O₄(g) ⇌ 2NO₂(g). The value of Kp at this temperature is:",
+      "options": [
+        "2 atm",
+        "3 atm",
+        "4 atm",
+        "0.25 atm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Start with 1 mol of N₂O₄. At 50% dissociation 0.5 mol of N₂O₄ and 1.0 mol of NO₂ are present, 1.5 mol in all. The partial pressures are N₂O₄ = (0.5/1.5) × 3 = 1 atm and NO₂ = (1.0/1.5) × 3 = 2 atm. So Kp = (2)²/1 = 4 atm. Also worth knowing: (1) 2 atm is the result of forgetting to square the pressure of NO₂. (2) The general result is Kp = 4α²P/(1 − α²); leaving out the (1 − α²) term gives the wrong value 3 atm, so that shortcut is safe only when α is very small. (3) If the total pressure is raised at the same temperature, α falls but Kp stays the same, because Kp depends only on temperature. (4) Here Δn = 1, so Kp = Kc(RT). The dissociation is endothermic, which is why the brown colour of NO₂ deepens on warming.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_05",
+      "subject": "Chemistry",
+      "topic": "p-Block Elements",
+      "question": "The correct order of bond dissociation enthalpy of the halogen molecules is:",
+      "options": [
+        "Cl₂ > Br₂ > F₂ > I₂",
+        "F₂ > Cl₂ > Br₂ > I₂",
+        "I₂ > Br₂ > Cl₂ > F₂",
+        "Cl₂ > F₂ > Br₂ > I₂"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The bond normally weakens down the group as the atoms grow larger, which gives Cl₂ > Br₂ > I₂. Fluorine breaks the pattern: its atoms are so small that the lone pairs on the two atoms repel each other strongly, and the F–F bond becomes weaker than Br–Br. The values are about 243 (Cl₂), 193 (Br₂), 159 (F₂) and 151 kJ mol⁻¹ (I₂). Also worth knowing: (1) The weak F–F bond, together with the very high hydration enthalpy of F⁻, makes fluorine the strongest oxidising agent even though chlorine has the more negative electron gain enthalpy. (2) The same crowding makes the N–N single bond weaker than P–P, and O–O weaker than S–S. (3) The hydrogen halides show no such break: bond strength falls steadily as HF > HCl > HBr > HI. (4) That is why the acid strength in water rises the other way, with HI the strongest.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NEET syllabus, Inorganic Chemistry: p-Block Elements (Groups 13 to 18)",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_06",
+      "subject": "Chemistry",
+      "topic": "Alcohols, Phenols and Ethers",
+      "question": "Propene is treated with diborane followed by alkaline hydrogen peroxide to give X. X is then oxidised with pyridinium chlorochromate (PCC) to give Y. Y is:",
+      "options": [
+        "Propanone",
+        "Propanoic acid",
+        "Propan-2-ol",
+        "Propanal"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Hydroboration-oxidation adds H and OH across the double bond so that OH goes to the terminal carbon. X is therefore propan-1-ol, a primary alcohol. PCC oxidises a primary alcohol only as far as the aldehyde, so Y is propanal, CH₃CH₂CHO. Also worth knowing: (1) Acid-catalysed hydration of propene gives propan-2-ol instead, and PCC would turn that into propanone, which is the trap in this question. (2) The product looks anti-Markovnikov, but no free radical is involved: boron simply attaches to the less crowded carbon and OH later takes its place. (3) A strong oxidising agent such as acidified KMnO₄ would not stop at the aldehyde and would give propanoic acid. (4) Propanal reduces Tollens' reagent but fails the iodoform test; propanone does exactly the opposite, a neat way to tell the two apart.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 7: Alcohols, Phenols and Ethers",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_07",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "A short stretch of the template strand of a gene reads 3′–TACGGCATT–5′. The mRNA transcribed from it is:",
+      "options": [
+        "5′–UACGGCAUU–3′",
+        "5′–AUGCCGUAA–3′",
+        "3′–AUGCCGUAA–5′",
+        "5′–ATGCCGTAA–3′"
+      ],
+      "correctAnswer": 1,
+      "explanation": "RNA is complementary and antiparallel to the template strand. Pairing A with U, T with A, G with C and C with G along 3′–TACGGCATT–5′ gives 5′–AUGCCGUAA–3′. Also worth knowing: (1) RNA polymerase moves along the template in the 3′ → 5′ direction and builds the RNA in the 5′ → 3′ direction, so an option with the right letters but reversed ends is still wrong. (2) 5′–ATGCCGTAA–3′ is the coding strand of this gene; it has the same sequence as the mRNA with T in place of U, although it codes for nothing by itself. (3) Read as codons, the message is AUG (start, methionine), CCG (proline) and UAA (stop), so this stretch would code for only two amino acids. (4) In eukaryotes the first transcript is hnRNA, which must be spliced, capped and tailed before it leaves the nucleus as mRNA.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_08",
+      "subject": "Botany",
+      "topic": "Microbes in Human Welfare",
+      "question": "Many fungi of the genus Glomus form mycorrhiza with plant roots. In this partnership, the fungus mainly helps the plant to obtain:",
+      "options": [
+        "Nitrogen fixed from the air",
+        "Sugars from dead leaves",
+        "Phosphorus from the soil",
+        "Oxygen from the soil"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The fine threads of the fungus spread far beyond the root and absorb phosphorus from the soil, which they pass on to the plant. Also worth knowing: (1) Plants with such partners also show resistance to root-borne pathogens and better tolerance of salinity and drought, so growth improves overall. (2) Fixing nitrogen from the air is the work of bacteria and cyanobacteria, such as Rhizobium in legume nodules, free-living Azotobacter and Azospirillum, and Anabaena and Nostoc in paddy fields; no fungus does it. (3) The benefit runs both ways: the plant supplies the fungus with sugars made in photosynthesis, so this is mutualism. (4) Glomus, Rhizobium and cyanobacteria are all used as biofertilisers, which reduces the need for chemical fertilisers in organic farming.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 8: Microbes in Human Welfare",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_09",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "In the ECG of a resting adult, two successive R waves are 0.8 s apart. If the stroke volume is 70 mL, the cardiac output is:",
+      "options": [
+        "3.36 L per minute",
+        "5.25 L per minute",
+        "4.20 L per minute",
+        "5.60 L per minute"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One heartbeat is completed between two successive R waves, so the heart rate is 60/0.8 = 75 beats per minute. Cardiac output = stroke volume × heart rate = 70 × 75 = 5250 mL, or 5.25 L per minute. Also worth knowing: (1) Multiplying 60 by 0.8 instead of dividing gives 48 beats and the wrong answer 3.36 L, so check that a SHORTER gap gives a FASTER heart. (2) Counting the QRS complexes in a given time is the standard way to find the heart rate from an ECG. (3) The stroke volume is itself a difference: about 120 mL of blood fills the ventricle at the end of diastole and about 50 mL remains after systole, leaving 70 mL pumped out. (4) Trained athletes have a larger stroke volume, so at rest their heart can beat more slowly and still deliver the same output.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261230_en_10",
+      "subject": "Zoology",
+      "topic": "Biotechnology and its Applications",
+      "question": "In gene therapy for adenosine deaminase (ADA) deficiency, a patient who receives lymphocytes carrying a functional ADA gene still needs such infusions again and again. The reason is that:",
+      "options": [
+        "The engineered lymphocytes are not immortal",
+        "The retroviral vector destroys the ADA enzyme",
+        "The ADA gene changes back to its faulty form",
+        "ADA is needed only during childhood"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The patient's lymphocytes are grown outside the body, a functional ADA cDNA is put into them with a retroviral vector, and the cells are returned to the blood. These cells have a limited life and die in time, so fresh engineered lymphocytes must be infused periodically. Also worth knowing: (1) A permanent cure may be possible if the gene is introduced into cells at an early embryonic stage, because every cell formed later would then carry it. (2) ADA is essential for the immune system to work, and the disorder is caused by deletion of the gene for this enzyme. (3) The first clinical gene therapy, in 1990, treated a four-year-old girl with this deficiency. (4) Bone marrow transplantation and enzyme replacement by injecting functional ADA are also used, but as NCERT points out, neither is completely curative.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 10: Biotechnology and its Applications",
+      "language": "en"
+    }
+  ]
+}
