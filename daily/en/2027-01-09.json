@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-09",
+  "language": "en",
+  "title": "Daily Dose — 9 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270109_en_01",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "The magnetic field at the centre of a circular current loop of radius R is B. The field on its axis at a distance √3 R from the centre is:",
+      "options": [
+        "B/4",
+        "B/2",
+        "B/8",
+        "B/√3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "On the axis B(x) = μ₀IR²/2(R² + x²)^(3/2), and at the centre B = μ₀I/2R. The ratio is R³/(R² + x²)^(3/2). With x = √3 R it is R³/(4R²)^(3/2) = 1/8. Also worth knowing: (1) B/4 comes from using the power 1 instead of 3/2. (2) The field is strongest at the centre and falls off on both sides; far away it varies as 1/x³, like the axial field of a small magnet. (3) The loop behaves as a magnetic dipole of moment IπR², directed along the axis. (4) For N turns every value is simply multiplied by N.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 4: Moving Charges and Magnetism",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_02",
+      "subject": "Physics",
+      "topic": "Thermal Properties of Matter",
+      "question": "Steel rails 10 m long are laid when the temperature is 0 °C. The gap needed between two rails so that they just touch at 50 °C is: (α for steel = 1.2 × 10⁻⁵ °C⁻¹)",
+      "options": [
+        "12 mm",
+        "0.6 mm",
+        "60 mm",
+        "6 mm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each rail grows by ΔL = LαΔT = 10 × 1.2 × 10⁻⁵ × 50 = 6 × 10⁻³ m = 6 mm. Each gap is filled by half the expansion of the rail on either side, which together make one full expansion, so the gap is 6 mm. Also worth knowing: (1) 12 mm comes from adding the full expansion of both rails. (2) Without a gap the rails would buckle, because the thermal stress YαΔT does not depend on the length and is very large for steel. (3) The coefficient of volume expansion is three times α for a solid that expands equally in all directions.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 10: Thermal Properties of Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_03",
+      "subject": "Physics",
+      "topic": "Units and Measurements",
+      "question": "In an experiment with a simple pendulum, the length is (25.0 ± 0.1) cm and the time for 100 oscillations is (100 ± 1) s. The percentage error in the value of g is:",
+      "options": [
+        "1.4%",
+        "0.6%",
+        "2.4%",
+        "2.0%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "g = 4π²L/T², so Δg/g = ΔL/L + 2ΔT/T. Here ΔL/L = 0.1/25 = 0.4% and ΔT/T = 1/100 = 1%, so the error is 0.4 + 2 × 1 = 2.4%. Also worth knowing: (1) 1.4% comes from forgetting that T is squared. (2) The percentage error in the time of ONE oscillation is the same 1%, because both the time and its error are divided by 100. (3) Errors are always added in this method, never subtracted, even though T² is in the denominator. (4) Timing many oscillations is done precisely to make this percentage error small.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 1: Units and Measurements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_04",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "question": "A 0.10 molal aqueous solution of a weak monobasic acid freezes at −0.2046 °C. Its percentage ionisation is: (Kf = 1.86 K kg mol⁻¹)",
+      "options": [
+        "5%",
+        "10%",
+        "1.1%",
+        "90%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Without ionisation the depression would be 1.86 × 0.10 = 0.186 K. So i = 0.2046/0.186 = 1.10. For HA ⇌ H⁺ + A⁻, i = 1 + α, which gives α = 0.10 or 10%. Also worth knowing: (1) 1.1 is the value of i itself, not the percentage. (2) For a solute that forms n ions, i = 1 + (n − 1)α; for a strong electrolyte such as NaCl i is nearly 2. (3) If the solute ASSOCIATED, as acetic acid does in benzene, i would be less than 1. (4) The measured molar mass would come out too low here, because more particles are present than expected.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 1: Solutions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_05",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "Which of the following molecules has a see-saw shape?",
+      "options": [
+        "XeF₄",
+        "CF₄",
+        "SF₄",
+        "SiF₄"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Sulphur in SF₄ has four bond pairs and one lone pair, five pairs in all, arranged as a trigonal bipyramid (sp³d). The lone pair takes an equatorial position, and the four S–F bonds then have a see-saw shape. Also worth knowing: (1) XeF₄ has four bond pairs and TWO lone pairs, so it is square planar (sp³d²). CF₄ and SiF₄ have no lone pair and are tetrahedral. (2) The lone pair prefers the equatorial place because there it has only two neighbours at 90° instead of three. (3) With five pairs, one, two and three lone pairs give see-saw (SF₄), T-shaped (ClF₃) and linear (XeF₂).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_06",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "A compound C₃H₉N reacts with Hinsberg's reagent to give a solid that does NOT dissolve in alkali. The compound is:",
+      "options": [
+        "Propan-1-amine",
+        "N-Methylethanamine",
+        "Propan-2-amine",
+        "N,N-Dimethylmethanamine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A secondary amine gives a sulphonamide with no hydrogen left on the nitrogen, so the solid is not acidic and does not dissolve in alkali. The only secondary amine with this formula is N-methylethanamine, CH₃NHC₂H₅. Also worth knowing: (1) Propan-1-amine and propan-2-amine are primary. Their sulphonamides still have an acidic N–H and dissolve in alkali. (2) N,N-Dimethylmethanamine is tertiary and does not react with the reagent at all. (3) Hinsberg's reagent is benzenesulphonyl chloride, C₆H₅SO₂Cl. (4) Only the primary ones among these would give the foul smelling carbylamine test.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_07",
+      "subject": "Botany",
+      "topic": "Cell Cycle and Cell Division",
+      "question": "A yeast cell completes its cell cycle in about 90 minutes. Starting from one cell, the number of cells present after 6 hours will be:",
+      "options": [
+        "8",
+        "4",
+        "32",
+        "16"
+      ],
+      "correctAnswer": 3,
+      "explanation": "6 hours = 360 minutes, which is 360/90 = 4 cell cycles. Each cycle doubles the number of cells, so there will be 2⁴ = 16 cells. Also worth knowing: (1) 4 is the number of divisions, or generations, not the number of cells, and 8 comes from multiplying 2 by 4 instead of raising it to the power 4. (2) A human cell in culture takes about 24 hours for one cycle, and mitosis itself lasts only about one hour of it. (3) So interphase takes up more than 95 per cent of the cycle. It is called the resting phase, yet the cell is busy growing and copying its DNA.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 10: Cell Cycle and Cell Division",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_08",
+      "subject": "Botany",
+      "topic": "Morphology of Flowering Plants",
+      "question": "In pea, the ovules are borne on the ridge along the ventral suture of the ovary, in two rows. This type of placentation is called:",
+      "options": [
+        "Marginal",
+        "Axile",
+        "Parietal",
+        "Basal"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In marginal placentation the placenta forms a ridge along the ventral suture of the ovary and the ovules are borne on this ridge in two rows, as in pea. Also worth knowing: (1) Axile placentation, as in China rose, tomato and lemon, has the placenta at the centre of an ovary with many chambers. (2) Parietal, as in mustard and Argemone, has the ovules on the inner wall. (3) Basal, as in sunflower and marigold, has a single ovule at the base. (4) Free central, as in Dianthus and primrose, has ovules on a central axis but no partitions.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 5: Morphology of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "Every 100 mL of oxygenated blood delivers about 5 mL of O₂ to the tissues under normal conditions. If the cardiac output is 5 litres per minute, the O₂ delivered to the tissues in one minute is:",
+      "options": [
+        "25 mL",
+        "1000 mL",
+        "5 mL",
+        "250 mL"
+      ],
+      "correctAnswer": 3,
+      "explanation": "5 litres = 5000 mL, which is 50 portions of 100 mL. Each gives up 5 mL of O₂, so the tissues receive 50 × 5 = 250 mL in a minute. Also worth knowing: (1) 1000 mL is the amount CARRIED by the blood, since 100 mL of oxygenated blood holds about 20 mL of O₂; only about a quarter of it is given up at rest. (2) The rest is a reserve, which is used during exercise when the pO₂ of the tissues falls. (3) Blood also brings back about 4 mL of CO₂ for every 100 mL of deoxygenated blood to the alveoli. (4) About 97 per cent of the O₂ travels as oxyhaemoglobin.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270109_en_10",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "The numbers of sperms and ova formed from 50 primary spermatocytes and 50 primary oocytes, if all complete meiosis, are respectively:",
+      "options": [
+        "200 and 50",
+        "200 and 200",
+        "50 and 50",
+        "100 and 50"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each primary spermatocyte gives 4 sperms, so 50 give 200. Each primary oocyte gives only ONE ovum, so 50 give 50; the other products are small polar bodies. Also worth knowing: (1) The division of an oocyte is unequal, so that the ovum keeps almost all the food material of the cell. (2) 100 would be the number of secondary spermatocytes. (3) Oogenesis begins before birth, and the primary oocytes stay arrested in prophase I until puberty, while spermatogenesis begins only at puberty. (4) The second meiotic division of the oocyte is completed only when a sperm enters it.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 2: Human Reproduction",
+      "language": "en"
+    }
+  ]
+}

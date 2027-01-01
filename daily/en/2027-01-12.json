@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-12",
+  "language": "en",
+  "title": "Daily Dose — 12 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270112_en_01",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "A planet has the same average density as the Earth but twice its radius. If the escape speed from the Earth is 11.2 km s⁻¹, the escape speed from the planet is:",
+      "options": [
+        "11.2 km s⁻¹",
+        "5.6 km s⁻¹",
+        "22.4 km s⁻¹",
+        "44.8 km s⁻¹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Escape speed v = √(2GM/R). With M = (4/3)πR³ρ this becomes v = R√(8πGρ/3). For the same density v is proportional to R, so it doubles: 22.4 km s⁻¹. Also worth knowing: (1) 11.2 would be right only if M/R stayed the same; here M is 8 times and R is 2 times as large. (2) The value of g on the planet is also doubled, since g = (4/3)πGρR. (3) Escape speed does not depend on the mass of the body thrown or on the direction of throw. (4) It is √2 times the speed of a satellite moving close to the surface.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 7: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_02",
+      "subject": "Physics",
+      "topic": "Alternating Current",
+      "question": "An ideal transformer steps 220 V down to 11 V. If the secondary supplies a current of 4 A to a lamp, the current in the primary is:",
+      "options": [
+        "0.2 A",
+        "80 A",
+        "4 A",
+        "2 A"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In an ideal transformer input power = output power, so 220 × Iₚ = 11 × 4 and Iₚ = 44/220 = 0.2 A. Also worth knowing: (1) 80 A comes from using the ratio the wrong way round. When the voltage goes down the current goes UP in the secondary. (2) The turns ratio here is 20 : 1. (3) This is why electric power is sent over long distances at high voltage: the current is small, and so is the heat loss I²R in the cables. (4) A transformer works only with AC, since a steady current gives no changing flux.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 7: Alternating Current",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_03",
+      "subject": "Physics",
+      "topic": "Semiconductor Electronics",
+      "question": "Pure silicon has 2 × 10¹⁶ electrons and the same number of holes per m³. On doping with arsenic the electron density becomes 4 × 10²² m⁻³. The hole density is now:",
+      "options": [
+        "4 × 10²² m⁻³",
+        "1 × 10¹⁰ m⁻³",
+        "2 × 10¹⁶ m⁻³",
+        "8 × 10³⁸ m⁻³"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In thermal equilibrium nₑnₕ = nᵢ². So nₕ = (2 × 10¹⁶)²/(4 × 10²²) = 4 × 10³²/4 × 10²² = 1 × 10¹⁰ m⁻³. Also worth knowing: (1) The hole density FALLS below the pure value, because the many extra electrons recombine with holes. (2) Arsenic has five valence electrons and makes an n-type semiconductor, with electrons as majority carriers. (3) The crystal as a whole is still electrically neutral, as each donated electron leaves behind a positive arsenic ion. (4) Only about one atom in a million needs to be replaced to change the conductivity greatly.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 14: Semiconductor Electronics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_04",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "The solubility product of AgCl is 1.0 × 10⁻¹⁰ at 298 K. Its molar solubility in 0.10 M NaCl solution is:",
+      "options": [
+        "1.0 × 10⁻⁵ M",
+        "1.0 × 10⁻¹⁰ M",
+        "1.0 × 10⁻⁹ M",
+        "1.0 × 10⁻¹¹ M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ksp = [Ag⁺][Cl⁻]. The Cl⁻ from NaCl is 0.10 M, and that from AgCl is negligible beside it. So [Ag⁺] = 1.0 × 10⁻¹⁰/0.10 = 1.0 × 10⁻⁹ M, which is the solubility. Also worth knowing: (1) In pure water the solubility is √Ksp = 1.0 × 10⁻⁵ M, ten thousand times larger; the drop is the common ion effect. (2) Ksp itself does not change, since it depends only on temperature. (3) In qualitative analysis the same effect is used when NH₄Cl is added before NH₄OH, so that only the group III hydroxides are precipitated.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_05",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "Among the elements of the first transition series, the greatest number of different oxidation states is shown by:",
+      "options": [
+        "Scandium",
+        "Zinc",
+        "Manganese",
+        "Copper"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Manganese has the configuration 3d⁵ 4s², with five unpaired d electrons and two s electrons that can all take part in bonding. It shows every state from +2 to +7. Also worth knowing: (1) The number of oxidation states rises towards the middle of the series and then falls, because at the ends there are either too few electrons to lose or too many paired d electrons. (2) Scandium shows only +3 and zinc only +2. (3) The highest state of manganese, +7, is seen in MnO₄⁻, where it is joined to oxygen, which can form multiple bonds with the metal. (4) With fluorine its highest state is only +4, in MnF₄.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_06",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "Ethanal is treated with dilute NaOH and the product is then heated. The final organic product is:",
+      "options": [
+        "3-Hydroxybutanal",
+        "But-2-enal",
+        "Butanal",
+        "Ethanol and sodium ethanoate"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ethanal has α-hydrogens, so two molecules join in an aldol reaction to give 3-hydroxybutanal. On heating, this loses a molecule of water and gives the α,β-unsaturated aldehyde but-2-enal, CH₃CH=CHCHO. Also worth knowing: (1) 3-Hydroxybutanal is the aldol itself, the answer if the mixture is NOT heated. (2) Ethanol and sodium ethanoate would be the products of a Cannizzaro reaction, which needs an aldehyde without α-hydrogen. (3) The water is lost easily because the new double bond is conjugated with the C=O group. (4) With ethanal and propanal together, four different aldols are possible.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_07",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "If one single base near the beginning of the coding sequence of a gene is deleted, the usual result is that:",
+      "options": [
+        "Only the one codon at that point is changed",
+        "No codon is changed at all",
+        "Only the last codon is changed",
+        "All the codons after that point are changed"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The code is read in groups of three without any commas. If one base is lost, the reading frame shifts by one place, so every codon after that point is read wrongly. This is a frameshift mutation. Also worth knowing: (1) A SUBSTITUTION of one base changes only one codon, as in sickle cell anaemia, where GAG becomes GUG and glutamic acid is replaced by valine. (2) If three bases, or a multiple of three, are deleted, one or more amino acids are lost but the reading frame is not disturbed. (3) Such experiments gave the proof that a codon is a triplet.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_08",
+      "subject": "Botany",
+      "topic": "Biodiversity and Conservation",
+      "question": "Among all the animal species recorded on the Earth, the most species-rich group is:",
+      "options": [
+        "Insects",
+        "Fishes",
+        "Birds",
+        "Mammals"
+      ],
+      "correctAnswer": 0,
+      "explanation": "More than 70 per cent of all the species recorded are animals, and insects alone make up more than 70 per cent of the animals. That means that out of every 10 animals on this planet, 7 are insects. Also worth knowing: (1) Among plants and plant-like organisms, the number of FUNGI species is more than the combined total of fishes, amphibians, reptiles and mammals. (2) Robert May's estimate puts the global species diversity at about 7 million. (3) India has only 2.4 per cent of the world's land area, but its share of the global species diversity is an impressive 8.1 per cent.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 13: Biodiversity and Conservation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_09",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "Anti-Rh antibodies are given to an Rh-negative mother immediately after the delivery of her first Rh-positive baby. This is done in order to:",
+      "options": [
+        "Protect the first baby from anaemia and jaundice",
+        "Change the blood of the mother to Rh-positive",
+        "Prevent the loss of blood during delivery",
+        "Protect the next Rh-positive foetus from her antibodies"
+      ],
+      "correctAnswer": 3,
+      "explanation": "During delivery some Rh-positive blood of the baby may enter the mother's blood. She would then begin to form antibodies against Rh. The injected antibodies destroy these foetal cells before her body responds, so a later Rh-positive foetus is safe. Also worth knowing: (1) The first baby usually escapes harm, as the two bloods are well separated by the placenta until delivery. (2) Without the injection the antibodies could cross into the next foetus and destroy its RBCs, causing severe anaemia and jaundice. This is erythroblastosis foetalis. (3) Nearly 80 per cent of humans are Rh-positive.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270112_en_10",
+      "subject": "Zoology",
+      "topic": "Reproductive Health",
+      "question": "In which assisted reproductive technique is a single sperm injected directly into the ovum in the laboratory?",
+      "options": [
+        "ICSI",
+        "GIFT",
+        "ZIFT",
+        "IUI"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ICSI stands for Intra Cytoplasmic Sperm Injection. An embryo is formed in the laboratory by injecting one sperm straight into the ovum, so it helps when the sperms are too few or too weak to enter the ovum themselves. Also worth knowing: (1) In GIFT an OVUM from a donor is transferred into the fallopian tube of a woman who cannot produce one but can provide a suitable place for fertilisation. (2) In ZIFT the zygote or an early embryo with up to 8 blastomeres is transferred into the fallopian tube, while an embryo with more than 8 goes into the uterus (IUT). (3) In IUI semen is introduced into the vagina or the uterus. (4) Of these, GIFT and IUI are in vivo methods.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 3: Reproductive Health",
+      "language": "en"
+    }
+  ]
+}

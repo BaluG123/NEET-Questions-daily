@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-03",
+  "language": "en",
+  "title": "Daily Dose — 3 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270103_en_01",
+      "subject": "Physics",
+      "topic": "Alternating Current",
+      "question": "A series LCR circuit has R = 30 Ω, X_L = 80 Ω and X_C = 40 Ω, and is joined to a 200 V (rms) AC supply. The average power used by the circuit is:",
+      "options": [
+        "800 W",
+        "480 W",
+        "640 W",
+        "1333 W"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Z = √(30² + (80 − 40)²) = 50 Ω, so I = 200/50 = 4 A. Power is used only in the resistor: P = I²R = 16 × 30 = 480 W. Also worth knowing: (1) 800 W is V × I, the apparent power; it must be multiplied by the power factor R/Z = 0.6 to get 480 W. (2) 1333 W would be used only at resonance, when X_L = X_C and Z = R. (3) Here X_L is greater than X_C, so the current lags behind the voltage. (4) A pure inductor or a pure capacitor uses no average power at all.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 7: Alternating Current",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_02",
+      "subject": "Physics",
+      "topic": "Laws of Motion",
+      "question": "A 5 kg block rests on a rough floor with μₛ = 0.5 and μₖ = 0.3. A horizontal force of 20 N is applied to it. The force of friction on the block is: (g = 10 m s⁻²)",
+      "options": [
+        "25 N",
+        "15 N",
+        "50 N",
+        "20 N"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The largest possible static friction is μₛN = 0.5 × 50 = 25 N. The applied 20 N is less than this, so the block does not move, and friction simply balances the applied force: 20 N. Also worth knowing: (1) 25 N is the limiting value, reached only when the block is just about to slide. Static friction adjusts itself and is not always μₛN. (2) 15 N is the kinetic friction, which acts only after sliding begins. (3) So the first step in any such problem is to compare the applied force with μₛN and decide whether the body moves.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 4: Laws of Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_03",
+      "subject": "Physics",
+      "topic": "Wave Optics",
+      "question": "The fringe width in a Young's double slit experiment in air is 0.60 mm. If the whole apparatus is placed in water of refractive index 4/3, the fringe width becomes:",
+      "options": [
+        "0.45 mm",
+        "0.80 mm",
+        "0.60 mm",
+        "0.34 mm"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fringe width β = λD/d. In water the wavelength becomes λ/n, so β = 0.60/(4/3) = 0.45 mm. Also worth knowing: (1) 0.80 mm comes from multiplying by n instead of dividing. (2) Only the wavelength and the speed change in water; the frequency, and so the colour seen, stays the same. (3) The central bright fringe stays where it is, and all the others move closer to it. (4) The fringe width also shrinks if the slits are moved apart or if the screen is brought nearer.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 10: Wave Optics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_04",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "For a reaction ΔH = +30 kJ mol⁻¹ and ΔS = +75 J K⁻¹ mol⁻¹. Assuming these values do not change with temperature, the reaction is spontaneous:",
+      "options": [
+        "Only below 400 K",
+        "At all temperatures",
+        "Only above 0.4 K",
+        "Only above 400 K"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ΔG = ΔH − TΔS must be negative. ΔG is zero at T = ΔH/ΔS = 30,000/75 = 400 K. Since ΔS is positive, the −TΔS term grows with temperature, so ΔG is negative only above 400 K. Also worth knowing: (1) 0.4 K is the result of forgetting to change kJ into J, the most frequent mistake in this type of question. (2) If both ΔH and ΔS were negative, the reaction would be spontaneous only BELOW the temperature ΔH/ΔS. (3) At exactly 400 K the system is at equilibrium.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_05",
+      "subject": "Chemistry",
+      "topic": "The d- and f-Block Elements",
+      "question": "Which pair of ions has the same spin-only magnetic moment? (atomic numbers: Ti 22, V 23, Cr 24, Mn 25, Fe 26, Co 27, Ni 28)",
+      "options": [
+        "Cr³⁺ and Fe²⁺",
+        "Ti³⁺ and V³⁺",
+        "Mn²⁺ and Fe³⁺",
+        "Co²⁺ and Ni²⁺"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The spin-only moment depends only on the number of unpaired electrons. Mn²⁺ and Fe³⁺ are both 3d⁵ with five unpaired electrons, so both have a moment of 5.92 BM. Also worth knowing: (1) The others differ: Cr³⁺ has 3 and Fe²⁺ has 4, Ti³⁺ has 1 and V³⁺ has 2, Co²⁺ has 3 and Ni²⁺ has 2. (2) When a transition metal forms an ion, the 4s electrons leave before the 3d electrons, which is where most mistakes begin. (3) The half filled 3d⁵ set also explains why Mn²⁺ is not easily oxidised to Mn³⁺, while Fe²⁺ changes readily to Fe³⁺.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 4: The d- and f-Block Elements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_06",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "Aniline is treated with NaNO₂ and HCl at 273 K to give X. X with CuCN gives Y, and complete hydrolysis of Y in acid gives Z. Z is:",
+      "options": [
+        "Benzylamine",
+        "Benzoic acid",
+        "Phenol",
+        "Benzamide"
+      ],
+      "correctAnswer": 1,
+      "explanation": "X is benzenediazonium chloride. CuCN replaces the diazonium group by –CN (Sandmeyer reaction), so Y is benzonitrile, C₆H₅CN. Complete acid hydrolysis of a nitrile gives a carboxylic acid, so Z is benzoic acid. Also worth knowing: (1) Hydrolysis stopped half way would give benzamide, which is why the word complete matters. (2) Reducing Y with LiAlH₄ would give benzylamine instead. (3) Phenol forms when the diazonium salt itself is warmed with water. (4) This route adds one carbon atom to the ring, something direct substitution with CN⁻ cannot do.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_07",
+      "subject": "Botany",
+      "topic": "Molecular Basis of Inheritance",
+      "question": "A piece of double stranded DNA has 1000 base pairs, and 300 of its bases are adenine. The total number of hydrogen bonds between its two strands is:",
+      "options": [
+        "2700",
+        "2300",
+        "2000",
+        "3000"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Adenine 300 means thymine 300, so there are 300 A–T pairs. The other 700 pairs are G–C. Hydrogen bonds = 300 × 2 + 700 × 3 = 600 + 2100 = 2700. Also worth knowing: (1) 2300 comes from giving three bonds to A–T and two to G–C. (2) Read the units with care: 1000 base PAIRS means 2000 bases in all, so the amount of adenine is 15 per cent, not 30. (3) DNA rich in G–C needs a higher temperature to separate its strands, because each such pair has one extra hydrogen bond.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 5: Molecular Basis of Inheritance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_08",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "The folds called cristae, which increase the surface area for ATP formation, are formed by the:",
+      "options": [
+        "Outer membrane of the mitochondrion",
+        "Inner membrane of the chloroplast",
+        "Membrane of the Golgi apparatus",
+        "Inner membrane of the mitochondrion"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The inner membrane of the mitochondrion is thrown into many infoldings called cristae, which point towards the matrix. The enzymes of electron transport and ATP synthesis lie on this membrane, so a larger area means more ATP. Also worth knowing: (1) In the chloroplast the corresponding internal system is the thylakoids, flat sacs that are stacked into grana. (2) The mitochondrial matrix holds a circular DNA, a few RNA molecules and 70S ribosomes, so the organelle can make some of its own proteins. (3) Mitochondria divide by fission.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_09",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "If only the dorsal root of a spinal nerve is cut, the part of the body served by that nerve will:",
+      "options": [
+        "Lose movement but still feel sensation",
+        "Lose sensation but still be able to move",
+        "Lose both sensation and movement",
+        "Be unaffected in sensation and movement"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The dorsal root carries only afferent (sensory) fibres into the spinal cord, and the ventral root carries efferent (motor) fibres out of it. Cutting the dorsal root stops sensory impulses, so feeling is lost, but the muscles can still be made to move. Also worth knowing: (1) Cutting the ventral root has the opposite effect: the part can feel but cannot move. (2) The two roots join to form the spinal nerve, which is therefore mixed, so damage to the whole nerve takes away both. (3) In a reflex arc the impulse enters by the dorsal root and leaves by the ventral root.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Neural Control and Coordination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270103_en_10",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "An animal has a soft unsegmented body, usually covered by a hard shell, with a head, a muscular foot and a visceral hump. It belongs to the phylum:",
+      "options": [
+        "Annelida",
+        "Arthropoda",
+        "Mollusca",
+        "Echinodermata"
+      ],
+      "correctAnswer": 2,
+      "explanation": "These are the main features of Mollusca, the second largest animal phylum. A soft spongy layer of skin forms a mantle over the visceral hump. Also worth knowing: (1) The space between the hump and the mantle is the mantle cavity, in which feather-like gills help in both respiration and excretion. (2) The mouth has a file-like rasping organ for feeding, the radula. (3) Annelids are clearly segmented, arthropods have jointed legs and a chitinous exoskeleton, and echinoderms have a water vascular system. (4) Examples are Pila, Pinctada, Sepia, Loligo and Octopus.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 4: Animal Kingdom",
+      "language": "en"
+    }
+  ]
+}

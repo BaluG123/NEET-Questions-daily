@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-08",
+  "language": "en",
+  "title": "Daily Dose — 8 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270108_en_01",
+      "subject": "Physics",
+      "topic": "Waves",
+      "question": "An air column 25 cm long is closed at one end. If the speed of sound is 340 m s⁻¹, which of these frequencies can NOT set it into resonance?",
+      "options": [
+        "340 Hz",
+        "1020 Hz",
+        "1700 Hz",
+        "680 Hz"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The fundamental frequency of a closed pipe is v/4L = 340/(4 × 0.25) = 340 Hz. Such a pipe gives only the odd harmonics: 340, 1020, 1700 Hz and so on. 680 Hz would be the second harmonic, which is missing. Also worth knowing: (1) The reason is that the closed end must be a node and the open end an antinode, so the length must be an odd number of quarter wavelengths. (2) If the same pipe were open at BOTH ends, its fundamental would be 680 Hz and it would give all the multiples of 680 Hz. (3) Remember to change 25 cm into 0.25 m. (4) 1020 Hz is the first overtone but the third harmonic; do not mix up the two names.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 14: Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_02",
+      "subject": "Physics",
+      "topic": "Work, Energy and Power",
+      "question": "The bob of a simple pendulum of length 0.8 m is released from the horizontal position. Its speed at the lowest point is: (g = 10 m s⁻²)",
+      "options": [
+        "2.8 m s⁻¹",
+        "4 m s⁻¹",
+        "8 m s⁻¹",
+        "16 m s⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The bob falls through a height equal to the length, 0.8 m. By conservation of energy ½mv² = mgh, so v = √(2 × 10 × 0.8) = √16 = 4 m s⁻¹. Also worth knowing: (1) 16 is v², a sign of forgetting the square root, and 2.8 comes from using √(gL) without the 2. (2) The tension does no work, because it is always at right angles to the motion. (3) At the lowest point the tension is mg + mv²/L = mg + 2mg = 3mg, a very common follow-up. (4) The mass of the bob does not matter.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 5: Work, Energy and Power",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_03",
+      "subject": "Physics",
+      "topic": "Electromagnetic Waves",
+      "question": "The electric field of a plane electromagnetic wave in vacuum has an amplitude of 60 V m⁻¹. Its average intensity is about: (ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻², c = 3 × 10⁸ m s⁻¹)",
+      "options": [
+        "4.8 W m⁻²",
+        "9.6 W m⁻²",
+        "2.4 W m⁻²",
+        "0.16 W m⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Average intensity I = ½ε₀cE₀² = ½ × 8.85 × 10⁻¹² × 3 × 10⁸ × 3600 = 4.8 W m⁻². Also worth knowing: (1) 9.6 is the PEAK value; the factor ½ appears because the average of sin² over a cycle is ½. (2) The electric and the magnetic fields carry equal shares of this energy. (3) Intensity varies as the square of the amplitude, so doubling E₀ makes it 4 times larger. (4) The magnetic field in this wave is tiny, B₀ = E₀/c = 2 × 10⁻⁷ T, and yet it carries half of the energy.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 8: Electromagnetic Waves",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_04",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "The ionisation energy of hydrogen is 13.6 eV. The energy needed to remove the electron from a Li²⁺ ion in its ground state is:",
+      "options": [
+        "40.8 eV",
+        "54.4 eV",
+        "122.4 eV",
+        "13.6 eV"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For a one-electron species the energy is 13.6 Z²/n² eV. For Li²⁺, Z = 3 and n = 1, so it is 13.6 × 9 = 122.4 eV. Also worth knowing: (1) 40.8 comes from multiplying by Z instead of Z². (2) 54.4 eV is the value for He⁺, where Z = 2. (3) The radius behaves in the opposite way: r = a₀n²/Z, so the first orbit of Li²⁺ has one third of the radius of hydrogen's. (4) This formula works only for species with a SINGLE electron, such as H, He⁺, Li²⁺ and Be³⁺, because there is no repulsion between electrons.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_05",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "When glucose is heated for a long time with hydrogen iodide (HI), it forms:",
+      "options": [
+        "n-Hexane",
+        "Gluconic acid",
+        "Saccharic acid",
+        "Sorbitol"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Prolonged heating with HI removes all the oxygen and leaves n-hexane. This shows that the six carbon atoms of glucose are joined in a straight chain. Also worth knowing: (1) Each reaction of glucose proves one point about its structure: bromine water gives gluconic acid, which shows that the carbonyl group is an aldehyde. (2) Nitric acid gives saccharic acid, which shows a primary alcoholic –CH₂OH group. (3) Acetic anhydride gives a pentaacetate, which shows five –OH groups on different carbon atoms. (4) Yet glucose does not give Schiff's test or react with NaHSO₃, because it exists mainly in a ring form.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_06",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "Which of these isomers of C₄H₉Br reacts fastest with sodium cyanide by the Sₙ2 mechanism?",
+      "options": [
+        "1-Bromobutane",
+        "1-Bromo-2-methylpropane",
+        "2-Bromobutane",
+        "2-Bromo-2-methylpropane"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In the Sₙ2 reaction the nucleophile attacks from the side opposite to the halogen, so crowding near the carbon slows it down. 1-Bromobutane is primary with no branch near the reacting carbon, so it reacts fastest. Also worth knowing: (1) 1-Bromo-2-methylpropane is also primary, but the branch on the next carbon hinders the attack, a point many students miss. (2) 2-Bromobutane is secondary and 2-bromo-2-methylpropane is tertiary; the last one hardly reacts by this path. (3) For Sₙ1 the order is reversed, with the tertiary halide fastest. (4) An Sₙ2 reaction turns the molecule inside out, called inversion of configuration.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_07",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "Tomatoes and bell peppers give higher yields in greenhouses whose air is enriched with CO₂. This method works well because these are:",
+      "options": [
+        "C₄ plants, in which more CO₂ raises the rate of photosynthesis",
+        "CAM plants, which take in CO₂ mainly at night",
+        "C₃ plants, in which more CO₂ raises the rate of photosynthesis",
+        "Shade plants, which do not need much light"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both are C₃ plants. At the present level of CO₂ in air, C₃ plants are not saturated, so extra CO₂ increases their rate of photosynthesis and yield. Also worth knowing: (1) C₄ plants show saturation at about 360 μL L⁻¹, while C₃ plants respond to higher CO₂ and saturate only beyond 450 μL L⁻¹. (2) So the present CO₂ level in air is limiting for C₃ plants. (3) CO₂ is the major limiting factor for photosynthesis, its share of air being only about 0.03 to 0.04 per cent. (4) Extra CO₂ also helps C₃ plants by reducing photorespiration, as it competes with O₂ for RuBisCO.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_08",
+      "subject": "Botany",
+      "topic": "The Living World",
+      "question": "The housefly, Musca domestica, belongs to the order:",
+      "options": [
+        "Hymenoptera",
+        "Lepidoptera",
+        "Coleoptera",
+        "Diptera"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The housefly is placed in the order Diptera, a name that means two wings. Also worth knowing: (1) Its full placing is: family Muscidae, order Diptera, class Insecta, phylum Arthropoda. (2) Other examples given in NCERT are man (family Hominidae, order Primata, class Mammalia), mango (family Anacardiaceae, order Sapindales) and wheat (family Poaceae, order Poales). (3) Names of plant families always end in -aceae, which helps to recognise a family in a question. (4) As we go up from species to kingdom, the number of common characters keeps decreasing.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 1: The Living World",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_09",
+      "subject": "Zoology",
+      "topic": "Locomotion and Movement",
+      "question": "Calcium ions released into the sarcoplasm start the contraction of a muscle by binding to:",
+      "options": [
+        "The head of the myosin molecule",
+        "A subunit of troponin on the actin filament",
+        "The Z line of the sarcomere",
+        "ATP present in the sarcoplasm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Calcium binds to a subunit of troponin on the thin filaments. This removes the masking of the active sites for myosin, so that cross bridges can form between actin and myosin. Also worth knowing: (1) The calcium is stored in the sarcoplasmic reticulum and is released when an action potential spreads through the sarcolemma. (2) The myosin head carries the ATP binding site and the site for actin; energy from ATP hydrolysis lets it bind and pull the actin filament. (3) Relaxation begins when calcium is pumped back into the reticulum and the sites are masked again. (4) A fresh ATP molecule is needed to break each cross bridge.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 17: Locomotion and Movement",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270108_en_10",
+      "subject": "Zoology",
+      "topic": "Biotechnology and its Applications",
+      "question": "The diagnostic test ELISA is based on the principle of:",
+      "options": [
+        "Hybridisation of DNA with a probe",
+        "Amplification of nucleic acid",
+        "Separation of DNA by electric charge",
+        "Antigen-antibody interaction"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ELISA stands for Enzyme Linked Immuno-Sorbent Assay. An infection is detected either by the presence of antigens of the pathogen, such as proteins and glycoproteins, or by the antibodies made against it. Also worth knowing: (1) PCR works by amplifying the nucleic acid, so it can detect a very low number of a bacterium or virus even before symptoms appear. (2) A probe is a single stranded DNA or RNA tagged with a radioactive molecule; it is used to find mutated genes by hybridisation. (3) Serum and urine analysis, the conventional methods, cannot detect a disease so early.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 10: Biotechnology and its Applications",
+      "language": "en"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-07",
+  "language": "en",
+  "title": "Daily Dose — 7 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270107_en_01",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "Water flows through a horizontal pipe. Its speed is 1 m s⁻¹ where the area of cross-section is 10 cm². The fall in pressure at a place where the area is 5 cm² is: (density of water = 1000 kg m⁻³)",
+      "options": [
+        "2000 Pa",
+        "1500 Pa",
+        "500 Pa",
+        "3000 Pa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By the equation of continuity A₁v₁ = A₂v₂, so v₂ = 10 × 1/5 = 2 m s⁻¹. By Bernoulli's theorem P₁ − P₂ = ½ρ(v₂² − v₁²) = ½ × 1000 × (4 − 1) = 1500 Pa. Also worth knowing: (1) 2000 Pa comes from using only ½ρv₂² and forgetting the first speed. (2) The pressure is LOWER where the water moves faster, which is the opposite of what many students feel. (3) If the pipe were not horizontal, a term ρgh would also be needed. (4) The same idea explains the venturi meter and the spray gun.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 9: Mechanical Properties of Fluids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_02",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "A wire has a resistance of 5 Ω at 20 °C. If its temperature coefficient of resistance is 0.004 °C⁻¹, its resistance becomes 6 Ω at:",
+      "options": [
+        "50 °C",
+        "30 °C",
+        "270 °C",
+        "70 °C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "R = R₀[1 + α(T − T₀)], so 6 = 5[1 + 0.004(T − 20)]. This gives 0.004(T − 20) = 0.2, T − 20 = 50, and T = 70 °C. Also worth knowing: (1) 50 °C is only the RISE in temperature, and the usual mistake is to stop there. (2) The resistance of a metal rises because the ions vibrate more and the electrons collide more often. (3) For a semiconductor α is negative, as more charge carriers are set free on heating. (4) Alloys such as manganin and nichrome have a very small α, so they are used in standard resistors.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_03",
+      "subject": "Physics",
+      "topic": "Atoms",
+      "question": "The total energy of the electron in an excited state of hydrogen is −1.51 eV. Its kinetic energy and potential energy in this state are respectively:",
+      "options": [
+        "−1.51 eV and 3.02 eV",
+        "1.51 eV and −3.02 eV",
+        "3.02 eV and −1.51 eV",
+        "1.51 eV and −1.51 eV"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the Bohr model K = −E and U = 2E. So K = 1.51 eV and U = −3.02 eV, and they add up to −1.51 eV as they should. Also worth knowing: (1) Kinetic energy can never be negative, which rules out one option at once. (2) Since −13.6/n² = −1.51, this is the n = 3 state, the second excited state. (3) As n increases the electron moves more slowly, so K falls, but U rises twice as fast, and the total energy increases towards zero. (4) The energy needed to remove the electron from this state is 1.51 eV.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 12: Atoms",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_04",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "The potential of a hydrogen electrode dipped in a solution of pH 5, with hydrogen gas at 1 bar and 298 K, is:",
+      "options": [
+        "+0.295 V",
+        "−0.59 V",
+        "−0.059 V",
+        "−0.295 V"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For the electrode H⁺ + e⁻ → ½H₂, E = 0 − 0.059 log(1/[H⁺]) = −0.059 × pH = −0.059 × 5 = −0.295 V. Also worth knowing: (1) The potential is zero only when [H⁺] = 1 M, that is at pH 0. (2) As the pH rises, the potential becomes more negative, so it is harder to reduce H⁺ in less acidic water. (3) −0.59 V is the value at pH 10. (4) This simple relation is the basis of the pH meter, which measures a voltage and shows it directly as a pH.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_05",
+      "subject": "Chemistry",
+      "topic": "p-Block Elements",
+      "question": "Among the hydrides of group 15, the lowest boiling point is shown by:",
+      "options": [
+        "NH₃",
+        "PH₃",
+        "AsH₃",
+        "SbH₃"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Boiling points normally rise down the group as the molecules become larger and the van der Waals forces stronger: PH₃ < AsH₃ < SbH₃. NH₃ is out of line because its molecules are held by hydrogen bonds, so it boils above AsH₃. That leaves PH₃ with the lowest value. Also worth knowing: (1) The full order is PH₃ < AsH₃ < NH₃ < SbH₃. (2) Basic strength falls down the group, NH₃ being the strongest base, because the lone pair spreads over a larger atom. (3) Thermal stability also falls down the group, while the reducing power rises.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NEET syllabus, Inorganic Chemistry: p-Block Elements (Groups 13 to 18)",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_06",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "The number of structural isomers of the monochloro product formed when 2-methylbutane reacts with chlorine in sunlight is:",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "2-Methylbutane, (CH₃)₂CHCH₂CH₃, has four different kinds of hydrogen: the two equivalent CH₃ groups on C-2, the CH, the CH₂ and the end CH₃. Replacing one of each kind gives 4 isomers. Also worth knowing: (1) 5 is the answer of a student who counts every carbon separately and misses that the two methyl groups on C-2 are equivalent. (2) Two of these products have a chiral carbon, so the number rises to 6 if optical isomers are also counted; always check whether the question says structural. (3) Chlorination is a free radical reaction. Bromine is far more selective and attacks mainly the tertiary C–H.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_07",
+      "subject": "Botany",
+      "topic": "Organisms and Populations",
+      "question": "A population has 1000 individuals. In one year there are 200 births, 120 deaths, 30 individuals come in and 10 leave. The size of the population at the end of the year is:",
+      "options": [
+        "1080",
+        "1060",
+        "1100",
+        "1360"
+      ],
+      "correctAnswer": 2,
+      "explanation": "N(t+1) = N(t) + [(B + I) − (D + E)] = 1000 + [(200 + 30) − (120 + 10)] = 1000 + 100 = 1100. Also worth knowing: (1) 1080 comes from leaving out immigration and emigration, and 1060 from interchanging them. (2) Natality and immigration add to a population; mortality and emigration take away from it. (3) Under normal conditions births and deaths are the most important, but in a newly colonised habitat immigration may matter more than births. (4) Per capita birth rate here is 200/1000 = 0.2 offspring per individual per year, the form in which such rates are usually stated.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 11: Organisms and Populations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_08",
+      "subject": "Botany",
+      "topic": "Microbes in Human Welfare",
+      "question": "The puffed-up appearance of the dough used for making dosa and idli is due to the production of:",
+      "options": [
+        "CO₂ gas",
+        "O₂ gas",
+        "Methane gas",
+        "Nitrogen gas"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Bacteria ferment the dough, and the CO₂ gas released during fermentation is trapped in it and makes it swell. Also worth knowing: (1) The dough used for making bread is fermented by a different microbe, baker's yeast, Saccharomyces cerevisiae. (2) The same yeast, called brewer's yeast, is used for fermenting malted cereals and fruit juices to make beverages. (3) The large holes in Swiss cheese are also due to a large amount of CO₂, made by the bacterium Propionibacterium sharmanii. (4) Toddy, a traditional drink of some parts of southern India, is made by fermenting the sap from palms.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 8: Microbes in Human Welfare",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_09",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "Which is the correct order of appearance in human evolution, from the earliest to the latest?",
+      "options": [
+        "Ramapithecus → Australopithecus → Homo habilis → Homo erectus",
+        "Australopithecus → Ramapithecus → Homo habilis → Homo erectus",
+        "Ramapithecus → Homo habilis → Australopithecus → Homo erectus",
+        "Homo habilis → Ramapithecus → Homo erectus → Australopithecus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ramapithecus, the more man-like of two early primates, lived about 15 million years ago. Australopithecines followed at about 2 million years ago, then Homo habilis, the first human-like being, and Homo erectus at about 1.5 million years ago. Also worth knowing: (1) Dryopithecus lived along with Ramapithecus and was more ape-like. (2) Neanderthal man came later, between 1,00,000 and 40,000 years ago, and modern Homo sapiens arose between 75,000 and 10,000 years ago, during the ice age. (3) Pre-historic cave art developed about 18,000 years ago and agriculture about 10,000 years ago.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270107_en_10",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "The glomeruli of a healthy adult filter about 180 litres in a day, but only about 1.5 litres of urine is passed out. The part of the filtrate reabsorbed by the renal tubules is nearly:",
+      "options": [
+        "1%",
+        "90%",
+        "99%",
+        "75%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reabsorbed = 180 − 1.5 = 178.5 litres, and 178.5/180 = 0.99, that is nearly 99 per cent. Also worth knowing: (1) The figure of 180 litres per day is the GFR of 125 mL per minute written for a whole day. (2) Nearly 70 to 80 per cent of the electrolytes and water are reabsorbed in the proximal convoluted tubule, whose brush border gives a large surface. (3) Glucose, amino acids and Na⁺ are reabsorbed actively, while nitrogenous wastes are absorbed passively. (4) The tubules also SECRETE H⁺, K⁺ and ammonia into the filtrate, which helps to keep the ionic and acid-base balance.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    }
+  ]
+}

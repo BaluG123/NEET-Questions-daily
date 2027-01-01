@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-04",
+  "language": "en",
+  "title": "Daily Dose — 4 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270104_en_01",
+      "subject": "Physics",
+      "topic": "Oscillations",
+      "question": "A particle in simple harmonic motion has an amplitude of 10 cm and a maximum speed of 50 cm s⁻¹. Its speed when it is 6 cm from the mean position is:",
+      "options": [
+        "40 cm s⁻¹",
+        "30 cm s⁻¹",
+        "20 cm s⁻¹",
+        "25 cm s⁻¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "From v_max = Aω, ω = 50/10 = 5 rad s⁻¹. At displacement x, v = ω√(A² − x²) = 5√(100 − 36) = 5 × 8 = 40 cm s⁻¹. Also worth knowing: (1) 30 comes from using v = ωx, which is wrong, and 20 from assuming that the speed falls evenly with distance. (2) The acceleration at the same point is ω²x = 25 × 6 = 150 cm s⁻², directed towards the mean position. (3) At the mean position speed is greatest and acceleration is zero; at the extreme position it is the other way round.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 13: Oscillations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_02",
+      "subject": "Physics",
+      "topic": "Electric Charges and Fields",
+      "question": "Two identical small metal spheres carry charges +6 μC and −2 μC and attract each other with a force F. They are touched together and put back in their old places. The force between them is now:",
+      "options": [
+        "F/3, attractive",
+        "F/3, repulsive",
+        "4F/3, repulsive",
+        "3F, repulsive"
+      ],
+      "correctAnswer": 1,
+      "explanation": "On touching, the total charge (+6 − 2) = +4 μC is shared equally, +2 μC each. The force depends on the product of the charges: it was 6 × 2 = 12 units and is now 2 × 2 = 4 units, so it is F/3. Both charges are positive, so the spheres repel. Also worth knowing: (1) 4F/3 is the result of ignoring the sign and sharing 8 μC. (2) Equal sharing happens only because the spheres are identical; spheres of different radii share charge in proportion to their radii. (3) The total charge is the same before and after, as conservation of charge demands.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 1: Electric Charges and Fields",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_03",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "The mass defect of a helium nucleus (⁴He) is 0.0304 u. Its binding energy per nucleon is about: (1 u = 931.5 MeV)",
+      "options": [
+        "28.3 MeV",
+        "14.2 MeV",
+        "3.5 MeV",
+        "7.1 MeV"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Total binding energy = 0.0304 × 931.5 = 28.3 MeV. Helium has 4 nucleons, so the binding energy per nucleon is 28.3/4 = 7.1 MeV. Also worth knowing: (1) 28.3 MeV is the TOTAL binding energy, and 14.2 MeV comes from dividing by the number of protons instead of nucleons. (2) The value per nucleon, not the total, tells how stable a nucleus is; it is highest, about 8.75 MeV, for A = 56. (3) Light nuclei gain binding energy by fusion and very heavy ones by fission, and this gain is the source of nuclear energy.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "When N₂ changes to N₂⁺ and O₂ changes to O₂⁺, the bond order:",
+      "options": [
+        "Increases in N₂ and decreases in O₂",
+        "Increases in both",
+        "Decreases in N₂ and increases in O₂",
+        "Decreases in both"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In N₂ the electron is removed from a bonding orbital, so the bond order falls from 3 to 2.5. In O₂ it is removed from an antibonding π* orbital, so the bond order rises from 2 to 2.5. Also worth knowing: (1) So the N–N bond becomes longer and weaker, while the O–O bond becomes shorter and stronger. (2) N₂ is diamagnetic but N₂⁺ has one unpaired electron; O₂ has two unpaired electrons and O₂⁺ has one, so its paramagnetism falls. (3) Bond order = ½(bonding electrons − antibonding electrons), so which orbital loses the electron decides everything.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_05",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "question": "The osmotic pressure at 300 K of a solution containing 6 g of urea (molar mass 60 g mol⁻¹) in 1 litre is: (R = 0.082 L atm K⁻¹ mol⁻¹)",
+      "options": [
+        "24.6 atm",
+        "2.46 atm",
+        "0.246 atm",
+        "1.23 atm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Moles of urea = 6/60 = 0.1, so the concentration is 0.1 mol L⁻¹. Osmotic pressure = CRT = 0.1 × 0.082 × 300 = 2.46 atm. Also worth knowing: (1) Urea does not dissociate, so i = 1. A 0.1 M NaCl solution would show nearly twice this pressure. (2) Solutions with equal osmotic pressure at the same temperature are isotonic; 18 g of glucose per litre is isotonic with this urea solution. (3) Osmotic pressure is the best colligative property for finding the molar mass of proteins and polymers, because it is measurable at room temperature even for very dilute solutions.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 1: Solutions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_06",
+      "subject": "Chemistry",
+      "topic": "Organic Chemistry: Some Basic Principles",
+      "question": "In Kjeldahl's method, the ammonia evolved from 0.70 g of an organic compound neutralised 10 mL of 0.50 M H₂SO₄. The percentage of nitrogen in the compound is:",
+      "options": [
+        "10%",
+        "40%",
+        "20%",
+        "14%"
+      ],
+      "correctAnswer": 2,
+      "explanation": "H₂SO₄ used = 10 × 0.50 = 5 mmol. One mole of it neutralises two moles of NH₃, so NH₃ = 10 mmol = 10 mmol of N = 0.14 g. Percentage of nitrogen = (0.14/0.70) × 100 = 20%. Also worth knowing: (1) 10% is the result of forgetting that sulphuric acid is dibasic. (2) The quick formula is %N = 1.4 × M × 2 × V/mass for a dibasic acid. (3) Kjeldahl's method does not work for nitrogen in nitro and azo groups or in a ring such as pyridine, because such nitrogen is not changed to ammonium sulphate. Dumas' method is used for those.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 8: Organic Chemistry: Some Basic Principles and Techniques",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_07",
+      "subject": "Botany",
+      "topic": "Plant Kingdom",
+      "question": "The endosperm of a gymnosperm and that of an angiosperm are normally, in that order:",
+      "options": [
+        "Triploid and haploid",
+        "Diploid and triploid",
+        "Haploid and triploid",
+        "Haploid and diploid"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In gymnosperms the endosperm is the female gametophyte tissue itself. It is formed before fertilisation and is haploid. In angiosperms it is formed after triple fusion of one male gamete with two polar nuclei, so it is triploid. Also worth knowing: (1) So gymnosperms show no double fertilisation, and their endosperm is ready even if fertilisation fails. (2) In angiosperms food is stored only when fertilisation has taken place, which avoids waste. (3) In gymnosperms the ovules are not enclosed by an ovary wall, so their seeds are naked. Examples are Pinus, Cycas and Ginkgo.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 3: Plant Kingdom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_08",
+      "subject": "Botany",
+      "topic": "Biodiversity and Conservation",
+      "question": "Which of the following is NOT one of the biodiversity hotspots that include parts of India?",
+      "options": [
+        "Western Ghats and Sri Lanka",
+        "Thar Desert",
+        "Himalaya",
+        "Indo-Burma"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Western Ghats and Sri Lanka, Indo-Burma and Himalaya are the three hotspots that NCERT names as covering our country's exceptionally rich biodiversity regions. The Thar Desert is not one of them. Also worth knowing: (1) A hotspot must have very high species richness, a high degree of endemism and heavy loss of habitat. (2) Endemic species are found only in that region and nowhere else. (3) All hotspots together cover less than 2 per cent of the Earth's land area, yet strict protection of them could reduce the ongoing mass extinctions by almost 30 per cent. There are 34 of them in the world according to NCERT.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 13: Biodiversity and Conservation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_09",
+      "subject": "Zoology",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "A man of blood group A and a woman of blood group B have a first child of blood group O. The probability that their next child will have blood group AB is:",
+      "options": [
+        "1/2",
+        "1/8",
+        "0",
+        "1/4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A child of group O has the genotype ii, so each parent must carry one i allele. The parents are IᴬI⁰ and IᴮI⁰ type, that is Iᴬi and Iᴮi. Their children can be IᴬIᴮ, Iᴬi, Iᴮi and ii in equal numbers, so the chance of AB is 1/4. Also worth knowing: (1) The same couple can therefore have children of all four blood groups. (2) The first child does not change the odds for the next one; every birth is a separate event. (3) Iᴬ and Iᴮ are codominant with each other, and both are completely dominant over i. Three alleles in the population make this a case of multiple allelism.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270104_en_10",
+      "subject": "Zoology",
+      "topic": "Reproductive Health",
+      "question": "Which of the following is a hormone releasing intrauterine device?",
+      "options": [
+        "LNG-20",
+        "Multiload 375",
+        "Lippes loop",
+        "CuT"
+      ],
+      "correctAnswer": 0,
+      "explanation": "LNG-20 releases the hormone levonorgestrel in the uterus. It makes the uterus unsuitable for implantation and the cervix hostile to the sperms. Progestasert is another device of this kind. Also worth knowing: (1) Lippes loop is a non-medicated IUD. (2) CuT, Cu7 and Multiload 375 are copper releasing IUDs; the Cu ions suppress the motility and the fertilising capacity of sperms. (3) All IUDs increase phagocytosis of sperms within the uterus. (4) They are ideal for women who want to delay pregnancy or space children, and must be inserted by a doctor or an expert nurse.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 3: Reproductive Health",
+      "language": "en"
+    }
+  ]
+}

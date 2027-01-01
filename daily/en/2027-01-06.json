@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-06",
+  "language": "en",
+  "title": "Daily Dose — 6 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270106_en_01",
+      "subject": "Physics",
+      "topic": "Electromagnetic Induction",
+      "question": "A coil of 100 turns, each of area 0.04 m², is held at right angles to a magnetic field that falls from 0.5 T to 0.1 T in 0.2 s. If the resistance of the coil is 4 Ω, the induced current is:",
+      "options": [
+        "8 A",
+        "2 A",
+        "0.02 A",
+        "4 A"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Induced emf = N A ΔB/Δt = 100 × 0.04 × 0.4/0.2 = 8 V. Current = 8/4 = 2 A. Also worth knowing: (1) 8 is the emf in volts, not the current, and 0.02 A comes from leaving out the 100 turns. (2) The charge that flows is I × t = 2 × 0.2 = 0.4 C. It equals NAΔB/R, so it does not depend on how fast the field changes. (3) As the field is falling, Lenz's law says that the induced current flows in the direction that supports the original field.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 6: Electromagnetic Induction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_02",
+      "subject": "Physics",
+      "topic": "Kinetic Theory",
+      "question": "At what temperature will oxygen molecules have the same rms speed as helium atoms have at 300 K? (molar masses: O₂ = 32 g mol⁻¹, He = 4 g mol⁻¹)",
+      "options": [
+        "849 K",
+        "37.5 K",
+        "2400 K",
+        "300 K"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rms speed is √(3RT/M), so equal speeds mean equal T/M. T/32 = 300/4, which gives T = 2400 K. Also worth knowing: (1) 849 K comes from using √8 in place of 8, and 37.5 K from turning the ratio upside down. (2) A heavier gas must always be hotter to keep pace with a lighter one. (3) At the same temperature the two gases have equal average translational kinetic energy per molecule, but helium moves √8 ≈ 2.8 times faster. (4) This is why the Earth's atmosphere has hardly any hydrogen or helium: their fastest molecules can escape into space.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 12: Kinetic Theory",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_03",
+      "subject": "Physics",
+      "topic": "Magnetism and Matter",
+      "question": "The magnetic susceptibility of a paramagnetic substance at 300 K is χ. At 200 K it becomes:",
+      "options": [
+        "1.5χ",
+        "0.67χ",
+        "χ",
+        "2.25χ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For a paramagnetic substance the susceptibility is inversely proportional to the absolute temperature. So at 200 K it is χ × 300/200 = 1.5χ. Also worth knowing: (1) At a lower temperature there is less thermal disturbance, so the field can line up the atomic magnets more easily. (2) χ unchanged would be the answer for a DIAMAGNETIC substance, whose susceptibility is small, negative and nearly independent of temperature. (3) A ferromagnetic substance loses its ferromagnetism above its Curie temperature and becomes paramagnetic. (4) Paramagnetic examples are aluminium, sodium, calcium and oxygen.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 5: Magnetism and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_04",
+      "subject": "Chemistry",
+      "topic": "Equilibrium",
+      "question": "The pH of a 0.01 M solution of a weak monobasic acid with Ka = 1.0 × 10⁻⁶ is:",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For a weak acid [H⁺] = √(Ka × C) = √(10⁻⁶ × 10⁻²) = √10⁻⁸ = 10⁻⁴ M, so pH = 4. Also worth knowing: (1) 2 would be the pH of a STRONG acid of the same concentration, and 6 is simply the pKa. (2) The degree of ionisation is 10⁻⁴/10⁻² = 0.01, or 1%, so neglecting it in comparison with 1 was justified. (3) A handy form is pH = ½(pKa − log C) = ½(6 + 2) = 4. (4) If the solution is diluted 100 times, the degree of ionisation becomes 10 times larger, yet the pH rises to about 5, because there is much less acid in each litre.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 6: Equilibrium",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_05",
+      "subject": "Chemistry",
+      "topic": "Redox Reactions",
+      "question": "What volume of 0.02 M KMnO₄ is needed to oxidise 20 mL of 0.1 M FeSO₄ completely in acidic medium?",
+      "options": [
+        "20 mL",
+        "100 mL",
+        "4 mL",
+        "10 mL"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In acid MnO₄⁻ gains 5 electrons (Mn goes from +7 to +2) and each Fe²⁺ loses 1, so 1 mol of KMnO₄ oxidises 5 mol of Fe²⁺. Fe²⁺ = 20 × 0.1 = 2 mmol, so KMnO₄ needed = 0.4 mmol, which is 0.4/0.02 = 20 mL. Also worth knowing: (1) 100 mL is the result of a wrong 1 : 1 ratio. (2) No indicator is needed, because the first extra drop of KMnO₄ turns the solution pink. (3) Dilute H₂SO₄ is used to make the medium acidic; HCl is avoided because KMnO₄ would oxidise it to chlorine.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Redox Reactions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_06",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "A mixture of benzaldehyde and formaldehyde is heated with concentrated NaOH solution. The main products are:",
+      "options": [
+        "Benzyl alcohol and sodium formate",
+        "Sodium benzoate and methanol",
+        "Benzyl alcohol and methanol",
+        "Sodium benzoate and sodium formate"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Neither aldehyde has an α-hydrogen, so they undergo the Cannizzaro reaction. In such a crossed reaction formaldehyde, the more reactive of the two, is attacked by OH⁻ first and is oxidised to formate, while benzaldehyde is reduced to benzyl alcohol. Also worth knowing: (1) Formaldehyde always ends up as the oxidised partner in a crossed Cannizzaro reaction, so this method is a good way to make benzyl alcohol. (2) The key step is the transfer of a hydride ion from one aldehyde to the other. (3) An aldehyde WITH an α-hydrogen, such as ethanal, would give an aldol reaction with a base instead.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_07",
+      "subject": "Botany",
+      "topic": "Respiration in Plants",
+      "question": "How many molecules of CO₂ are released when one molecule of pyruvate is completely oxidised inside the mitochondrion?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pyruvate has three carbon atoms. One CO₂ is released when pyruvate is changed to acetyl CoA (the link reaction), and two more are released in one turn of the Krebs cycle, making 3. Also worth knowing: (1) 2 is the number from the Krebs cycle alone, and 6 is the number for a whole GLUCOSE molecule, which gives two pyruvates. (2) No CO₂ is released in glycolysis. (3) The link reaction is catalysed by pyruvate dehydrogenase in the matrix; it needs NAD⁺ and coenzyme A and gives one NADH per pyruvate. (4) Oxygen is not used directly here, but without it the supply of NAD⁺ would run out.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 12: Respiration in Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_08",
+      "subject": "Botany",
+      "topic": "Anatomy of Flowering Plants",
+      "question": "In grasses, the guard cells of the stomata are:",
+      "options": [
+        "Bean shaped",
+        "Spindle shaped",
+        "Star shaped",
+        "Dumb-bell shaped"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In grasses the guard cells are dumb-bell shaped, while in dicots they are bean shaped. Also worth knowing: (1) In both, the outer walls of the guard cells, those away from the pore, are thin and the inner walls are highly thickened. This is why the pore opens when the cells swell. (2) Guard cells have chloroplasts, unlike the other epidermal cells. (3) The special epidermal cells beside them are called subsidiary cells, and the pore, the guard cells and the subsidiary cells together form the stomatal apparatus. (4) Grasses have nearly equal numbers of stomata on both surfaces of the leaf.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 6: Anatomy of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_09",
+      "subject": "Zoology",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "A circular plasmid and a linear piece of DNA each have three recognition sites for EcoRI. After complete digestion, the numbers of fragments obtained from them are respectively:",
+      "options": [
+        "4 and 3",
+        "3 and 4",
+        "3 and 3",
+        "4 and 4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A circle cut at n places gives n pieces, while a straight piece cut at n places gives n + 1. So the plasmid gives 3 fragments and the linear DNA gives 4. Also worth knowing: (1) Think of a rubber band and a string: one cut only opens the band but makes two pieces of the string. (2) EcoRI cuts between G and A in the palindrome 5′–GAATTC–3′, leaving single stranded sticky ends. (3) Pieces cut by the same enzyme have the same sticky ends and can be joined by DNA ligase. (4) The fragments are separated by gel electrophoresis, in which the smallest ones move farthest.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 9: Biotechnology: Principles and Processes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270106_en_10",
+      "subject": "Zoology",
+      "topic": "Body Fluids and Circulation",
+      "question": "During joint diastole, when all four chambers of the human heart are relaxed:",
+      "options": [
+        "The semilunar valves are open and the bicuspid and tricuspid valves are closed",
+        "All the valves of the heart are open",
+        "The bicuspid and tricuspid valves are open and the semilunar valves are closed",
+        "All the valves of the heart are closed"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In joint diastole blood from the pulmonary veins and the vena cava flows through the atria into the ventricles, so the bicuspid and tricuspid valves are open. The semilunar valves stay closed, which stops blood from falling back from the arteries. Also worth knowing: (1) About 70 per cent of the filling of the ventricles happens in this way, before the atria contract; atrial systole adds about 30 per cent more. (2) When the ventricles contract, the bicuspid and tricuspid valves shut first (lub) and then the semilunar valves open. (3) The semilunar valves closing at the start of ventricular diastole make the second sound (dub).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 15: Body Fluids and Circulation",
+      "language": "en"
+    }
+  ]
+}

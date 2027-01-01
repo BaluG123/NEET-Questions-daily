@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-16",
+  "language": "en",
+  "title": "Daily Dose — 16 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270116_en_01",
+      "subject": "Physics",
+      "topic": "Motion in a Plane",
+      "question": "A stone is thrown horizontally at 20 m s⁻¹ from the top of a cliff 45 m high. Its speed when it hits the ground is about: (g = 10 m s⁻²)",
+      "options": [
+        "36 m s⁻¹",
+        "50 m s⁻¹",
+        "30 m s⁻¹",
+        "20 m s⁻¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The horizontal velocity stays 20 m s⁻¹. The vertical velocity at the ground is √(2gh) = √(2 × 10 × 45) = 30 m s⁻¹. The speed is √(20² + 30²) = √1300 ≈ 36 m s⁻¹. Also worth knowing: (1) 50 comes from adding 20 and 30 as plain numbers, although they are at right angles. (2) The time of fall is 30/10 = 3 s, the same as for a stone simply dropped from there, and the stone lands 20 × 3 = 60 m from the foot of the cliff. (3) Energy gives the same answer: v² = u² + 2gh = 400 + 900. This is true for any direction of throw.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 3: Motion in a Plane",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_02",
+      "subject": "Physics",
+      "topic": "Thermodynamics",
+      "question": "A gas absorbs 100 J of heat and does 40 J of work on its surroundings. The change in its internal energy is:",
+      "options": [
+        "+140 J",
+        "−60 J",
+        "+60 J",
+        "+40 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By the first law ΔU = ΔQ − ΔW = 100 − 40 = +60 J. Also worth knowing: (1) +140 J would be the answer if the surroundings did 40 J of work ON the gas, so read carefully who does the work. (2) Physics books usually take work done BY the gas as positive, while chemistry books write ΔU = q + w with w as work done ON the gas. Both lead to the same +60 J. (3) ΔU depends only on the first and the last states, while heat and work depend on the path. (4) Since ΔU is positive, an ideal gas would be warmer at the end.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 11: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_03",
+      "subject": "Physics",
+      "topic": "Atoms",
+      "question": "In a head-on collision with a gold nucleus, an alpha particle of kinetic energy K comes as close as r₀ to the nucleus. If its kinetic energy is doubled, the distance of closest approach becomes:",
+      "options": [
+        "r₀/4",
+        "2r₀",
+        "r₀/2",
+        "r₀"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the closest point all the kinetic energy has changed into electrostatic potential energy, so K = (1/4πε₀)(2e)(Ze)/r₀. Hence r₀ is inversely proportional to K, and doubling K makes it r₀/2. Also worth knowing: (1) r₀/4 is the result if the SPEED is doubled, since K then becomes 4 times. (2) The distance of closest approach gives an upper limit for the size of the nucleus, which Rutherford used. For a 5.5 MeV alpha particle and gold it is about 4 × 10⁻¹⁴ m. (3) A proton with the same energy would come twice as close, because it has half the charge.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 12: Atoms",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "A zero order reaction has a rate constant of 0.02 mol L⁻¹ min⁻¹ and starts with a concentration of 0.6 mol L⁻¹. The time needed for it to be completed is:",
+      "options": [
+        "30 minutes",
+        "15 minutes",
+        "34.65 minutes",
+        "12 minutes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For zero order [R] = [R]₀ − kt. At completion [R] = 0, so t = [R]₀/k = 0.6/0.02 = 30 minutes. Also worth knowing: (1) 15 minutes is the HALF-LIFE, [R]₀/2k. (2) 34.65 minutes is 0.693/k, the half-life formula of a first order reaction, which must not be used here. (3) Unlike a first order reaction, a zero order reaction really does come to an end in a definite time, and its half-life grows with the starting concentration. (4) The decomposition of ammonia on a hot platinum surface at high pressure is an example; the surface is full, so the rate stays constant.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_05",
+      "subject": "Chemistry",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "question": "The total number of lone pairs of electrons present in one molecule of XeF₄, counting all the atoms, is:",
+      "options": [
+        "2",
+        "14",
+        "12",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Xenon has 8 valence electrons. Four are used in the Xe–F bonds and the other 4 make 2 lone pairs. Each fluorine has 3 lone pairs, so the four of them have 12. The total is 2 + 12 = 14. Also worth knowing: (1) 2 is the number on the XENON atom alone, so read carefully whether the question says on the central atom or in the molecule. (2) The 2 lone pairs on xenon lie opposite to each other, above and below, which makes XeF₄ square planar with sp³d² hybridisation. (3) Because of this symmetry the molecule has no dipole moment, although each Xe–F bond is polar.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 4: Chemical Bonding and Molecular Structure",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_06",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "Toluene is oxidised with alkaline KMnO₄ and acidified to give X. X with SOCl₂ gives Y, and Y with ammonia gives Z. Z is:",
+      "options": [
+        "Aniline",
+        "Benzylamine",
+        "Benzonitrile",
+        "Benzamide"
+      ],
+      "correctAnswer": 3,
+      "explanation": "KMnO₄ oxidises the –CH₃ group on the ring to –COOH, so X is benzoic acid. SOCl₂ turns it into benzoyl chloride (Y), and ammonia then gives benzamide, C₆H₅CONH₂ (Z). Also worth knowing: (1) Aniline would need one more step, the Hofmann bromamide reaction of Z with Br₂ and NaOH. (2) Any alkyl group with at least one hydrogen on the carbon next to the ring is oxidised to –COOH, however long it is; tert-butylbenzene is not. (3) SOCl₂ is the preferred reagent because the other products, SO₂ and HCl, are gases and escape. (4) Dehydrating Z with P₂O₅ would give benzonitrile.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_07",
+      "subject": "Botany",
+      "topic": "Organisms and Populations",
+      "question": "A population shows logistic growth with r = 0.2 per year and carrying capacity K = 1000. When its size is N = 500, the rate of growth dN/dt is:",
+      "options": [
+        "100 per year",
+        "50 per year",
+        "500 per year",
+        "25 per year"
+      ],
+      "correctAnswer": 1,
+      "explanation": "dN/dt = rN(K − N)/K = 0.2 × 500 × (1000 − 500)/1000 = 100 × 0.5 = 50 individuals per year. Also worth knowing: (1) 100 is the value for EXPONENTIAL growth, rN, where no limit is placed on resources. (2) The growth rate is greatest when N = K/2, so 50 per year is the highest this population can reach. (3) When N = K the term (K − N)/K is zero and growth stops. If N is larger than K, the growth becomes negative. (4) Since resources are limited for most animal populations sooner or later, the logistic model is considered the more realistic one. Its graph is a sigmoid curve.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 11: Organisms and Populations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_08",
+      "subject": "Botany",
+      "topic": "Microbes in Human Welfare",
+      "question": "Toddy, a traditional drink of some parts of southern India, is made by the fermentation of:",
+      "options": [
+        "Juice of grapes",
+        "Malted barley",
+        "Molasses",
+        "Sap from palms"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Toddy is made by fermenting the sap that is collected from palms. Also worth knowing: (1) Microbes are also used to ferment fish, soyabean and bamboo shoots to make foods. (2) Wine and beer are made WITHOUT distillation, while whisky, brandy and rum are made by distilling the fermented broth. Grapes give wine and brandy, and malted cereals give beer and whisky. (3) Yeast, Saccharomyces cerevisiae, is used in all of these. (4) Cheese is one of the oldest foods in which microbes were used. Roquefort cheese is ripened by growing a specific fungus on it, which gives it a particular flavour.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 8: Microbes in Human Welfare",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_09",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "Which set of hormones is produced in women ONLY during pregnancy?",
+      "options": [
+        "FSH, LH and prolactin",
+        "hCG, hPL and relaxin",
+        "Estrogen, progesterone and cortisol",
+        "Oxytocin, hCG and LH"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Human chorionic gonadotropin (hCG) and human placental lactogen (hPL) come from the placenta, and relaxin is secreted by the ovary in the later phase of pregnancy. All three are found only in pregnancy. Also worth knowing: (1) The placenta also makes estrogens and progestogens, but these are present in the normal menstrual cycle too; during pregnancy their levels rise several fold. (2) Pregnancy test kits detect hCG in the urine. (3) Cortisol, prolactin and thyroxine also rise in the mother's blood and support the growth of the foetus. (4) Oxytocin from the maternal pituitary causes the strong uterine contractions at childbirth.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 2: Human Reproduction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270116_en_10",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "Out of the total oxygen carried by human blood, the part carried in a dissolved state in the plasma is about:",
+      "options": [
+        "97%",
+        "7%",
+        "20–25%",
+        "3%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "About 97 per cent of O₂ is transported by the RBCs as oxyhaemoglobin, and the remaining 3 per cent is carried dissolved in the plasma. Also worth knowing: (1) The other numbers belong to CO₂: about 7 per cent is carried dissolved, 20 to 25 per cent is bound to haemoglobin as carbamino-haemoglobin, and about 70 per cent travels as bicarbonate. (2) CO₂ is 20 to 25 times more soluble than O₂, which is why more of it can travel in the dissolved state. (3) Each haemoglobin molecule can carry four molecules of O₂. (4) In the alveoli, high pO₂, low pCO₂, lower H⁺ concentration and lower temperature favour the formation of oxyhaemoglobin.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    }
+  ]
+}

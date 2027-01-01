@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-10",
+  "language": "en",
+  "title": "Daily Dose — 10 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270110_en_01",
+      "subject": "Physics",
+      "topic": "Rotational Motion",
+      "question": "A 50 kg man stands at the edge of a horizontal disc of mass 100 kg and radius 2 m that is rotating freely at 10 revolutions per minute. When he walks to the centre, the disc rotates at:",
+      "options": [
+        "10 rev per minute",
+        "20 rev per minute",
+        "15 rev per minute",
+        "5 rev per minute"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No external torque acts about the axis, so Iω is conserved. At first I₁ = ½ × 100 × 2² + 50 × 2² = 200 + 200 = 400 kg m². With the man at the centre I₂ = 200 kg m². So ω₂ = 400 × 10/200 = 20 rev per minute. Also worth knowing: (1) The man is treated as a point mass, so at the centre he adds nothing to I. (2) Kinetic energy is NOT conserved; here it doubles, and the extra energy comes from the work the man does while walking inwards. (3) A diver who pulls in his arms and a planet that speeds up when nearer the Sun are examples of the same law.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 6: System of Particles and Rotational Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_02",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "Three capacitors, each of 6 μF, are joined so that two of them are in series and the third is in parallel with this pair. The total capacitance is:",
+      "options": [
+        "4 μF",
+        "18 μF",
+        "2 μF",
+        "9 μF"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Two 6 μF capacitors in series give 6 × 6/12 = 3 μF. In parallel with the third, the total is 3 + 6 = 9 μF. Also worth knowing: (1) 4 μF is the result for the other mixed arrangement, two in parallel and the third in series: 12 × 6/18 = 4. (2) All in series gives 2 μF and all in parallel gives 18 μF, so these four values are everything three equal capacitors can give. (3) Capacitors combine in the opposite way to resistors. (4) In series the CHARGE on each capacitor is the same, and in parallel the potential difference is the same.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 2: Electrostatic Potential and Capacitance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_03",
+      "subject": "Physics",
+      "topic": "Dual Nature of Radiation and Matter",
+      "question": "The de Broglie wavelength of an electron accelerated from rest through 100 V is λ. If the accelerating voltage is raised to 400 V, the wavelength becomes:",
+      "options": [
+        "λ/4",
+        "2λ",
+        "λ/2",
+        "4λ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Since ½mv² = eV, the momentum is √(2meV) and λ = h/√(2meV). So λ varies as 1/√V. When V becomes 4 times, λ becomes λ/2. Also worth knowing: (1) λ/4 comes from forgetting the square root. (2) For an electron λ = 12.27/√V Å, which gives 1.227 Å at 100 V, about the spacing of atoms in a crystal; this is why crystals can diffract electrons. (3) The kinetic energy becomes 4 times and the momentum 2 times as large. (4) At the same voltage a proton has a much shorter wavelength, because its mass is about 1836 times greater.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 11: Dual Nature of Radiation and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "A first order reaction is 75% complete in 60 minutes. The time needed for it to be 87.5% complete is:",
+      "options": [
+        "70 minutes",
+        "90 minutes",
+        "120 minutes",
+        "75 minutes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "75% complete means that one fourth is left, which takes two half-lives. So the half-life is 30 minutes. 87.5% complete means that one eighth is left, which takes three half-lives, 90 minutes. Also worth knowing: (1) 70 minutes comes from assuming that the amount used up is proportional to the time, which is true only for a zero order reaction. (2) For first order the half-life does not depend on the starting concentration, and this is what makes the short method possible. (3) Here k = 0.693/30 = 0.0231 min⁻¹. (4) In theory such a reaction is never 100% complete.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_05",
+      "subject": "Chemistry",
+      "topic": "Classification of Elements and Periodicity",
+      "question": "The element with atomic number 34 belongs to:",
+      "options": [
+        "Period 4, group 16",
+        "Period 4, group 14",
+        "Period 3, group 16",
+        "Period 5, group 16"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The configuration of Z = 34 is [Ar] 3d¹⁰ 4s² 4p⁴. The highest shell is n = 4, so it is in period 4. It has 2 + 4 = 6 electrons in the outer shell, and for a p-block element the group is 10 + 6 = 16. The element is selenium. Also worth knowing: (1) A quick way is to count back from the noble gas krypton, Z = 36 and group 18: two places before it is group 16. (2) For d-block elements the group number is the number of (n − 1)d and ns electrons together. (3) Selenium is a member of the chalcogens and behaves mainly as a non-metal.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 3: Classification of Elements and Periodicity in Properties",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_06",
+      "subject": "Chemistry",
+      "topic": "Alcohols, Phenols and Ethers",
+      "question": "Which carbonyl compound reacts with methylmagnesium bromide, followed by hydrolysis, to give 2-methylpropan-2-ol?",
+      "options": [
+        "Ethanal",
+        "Methanal",
+        "Propanone",
+        "Propanal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "CH₃MgBr adds its methyl group to the carbonyl carbon. For the product (CH₃)₃COH, the carbonyl carbon must already hold two methyl groups, so the starting compound is propanone, CH₃COCH₃. Also worth knowing: (1) Methanal gives a primary alcohol with any Grignard reagent, other aldehydes give secondary alcohols and ketones give tertiary alcohols. (2) Ethanal with this reagent would give propan-2-ol, and propanal would give butan-2-ol. (3) The reaction must be done in dry ether, because water or any compound with an acidic hydrogen destroys the Grignard reagent and gives an alkane.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 7: Alcohols, Phenols and Ethers",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_07",
+      "subject": "Botany",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "Two pink flowered snapdragon plants are crossed and 80 offspring are obtained. The expected number of pink flowered plants among them is:",
+      "options": [
+        "20",
+        "40",
+        "60",
+        "80"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Flower colour in snapdragon shows incomplete dominance. A pink plant is Rr, so Rr × Rr gives 1 RR (red) : 2 Rr (pink) : 1 rr (white). Half of 80 is 40. Also worth knowing: (1) 60 is the answer of a student who applies the 3 : 1 ratio of complete dominance. (2) Here the phenotypic ratio and the genotypic ratio are the same, 1 : 2 : 1, because the heterozygote can be recognised by its colour. (3) Blending has not taken place: red and white appear again in the offspring, so the alleles stayed separate, as Mendel's law of segregation says.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_08",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "The \"foolish seedling\" (bakanae) disease of rice, caused by a fungus, led to the discovery of which plant hormone?",
+      "options": [
+        "Auxin",
+        "Cytokinin",
+        "Gibberellin",
+        "Ethylene"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The disease is caused by the fungus Gibberella fujikuroi. E. Kurosawa found in 1926 that even the sterile filtrate of this fungus made rice seedlings grow abnormally tall, and the active substance was later identified as gibberellic acid. Also worth knowing: (1) Auxin was first isolated from human urine, and cytokinin was found as a breakdown product of herring sperm DNA. (2) Gibberellins increase the length of grape stalks and make apples elongate and improve in shape. (3) Spraying sugarcane with gibberellin lengthens the stem and raises the yield by as much as 20 tonnes per acre.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 13: Plant Growth and Development",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_09",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Acute weakness and fatigue caused by underproduction of hormones by the adrenal cortex, which alters carbohydrate metabolism, is called:",
+      "options": [
+        "Graves' disease",
+        "Cretinism",
+        "Acromegaly",
+        "Addison's disease"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When the adrenal cortex makes too little of its hormones, mainly cortisol and aldosterone, carbohydrate metabolism is disturbed and the person becomes weak and tired. This is Addison's disease. Also worth knowing: (1) Graves' disease is a form of HYPERthyroidism with enlargement of the thyroid and protruding eyeballs. (2) Cretinism is caused by lack of thyroid hormone during pregnancy, which leads to stunted growth and mental retardation in the baby. (3) Acromegaly is caused by excess growth hormone in adults, especially in middle age, with severe disfigurement of the face.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270110_en_10",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "Ringworm, which produces dry, scaly and itchy lesions on the skin, is caused by:",
+      "options": [
+        "Fungi such as Microsporum and Trichophyton",
+        "Roundworms such as Ascaris",
+        "Protozoans such as Entamoeba",
+        "Bacteria such as Salmonella"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In spite of its name, ringworm is not caused by a worm. Fungi of the genera Microsporum, Trichophyton and Epidermophyton are responsible. Also worth knowing: (1) Heat and moisture help these fungi to grow, so they thrive in skin folds such as the groin and between the toes. (2) The infection spreads through soil and by using the towels, clothes or comb of an infected person. (3) Ascaris causes ascariasis, Entamoeba histolytica causes amoebic dysentery, and Salmonella typhi causes typhoid. (4) Filariasis, a true worm disease, is caused by Wuchereria and is spread by the bite of a female mosquito.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    }
+  ]
+}

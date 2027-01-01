@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-15",
+  "language": "en",
+  "title": "Daily Dose — 15 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270115_en_01",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "A storage battery of emf 12 V and internal resistance 0.5 Ω is being CHARGED with a current of 4 A. The potential difference across its terminals is:",
+      "options": [
+        "14 V",
+        "10 V",
+        "12 V",
+        "8 V"
+      ],
+      "correctAnswer": 0,
+      "explanation": "While charging, the current is pushed through the battery against its emf, so the terminal voltage is V = E + Ir = 12 + 4 × 0.5 = 14 V. Also worth knowing: (1) 10 V is the value while DISCHARGING at the same current, where V = E − Ir. (2) 12 V is seen only when no current flows, that is on open circuit. (3) So a charger must supply more than the emf of the battery. (4) Of the power supplied, 14 × 4 = 56 W, the battery stores 12 × 4 = 48 W as chemical energy and loses 8 W as heat in the internal resistance.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_02",
+      "subject": "Physics",
+      "topic": "Kinetic Theory",
+      "question": "Hydrogen and oxygen are kept at the same temperature. The ratio of the average translational kinetic energy of a hydrogen molecule to that of an oxygen molecule is:",
+      "options": [
+        "1 : 16",
+        "1 : 1",
+        "16 : 1",
+        "4 : 1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The average translational kinetic energy of a molecule is (3/2)k_BT. It depends only on the temperature and not on the kind of gas, so the ratio is 1 : 1. Also worth knowing: (1) 4 : 1 is the ratio of their rms SPEEDS, since v varies as 1/√M and the molar masses are 2 and 32. (2) The lighter molecule moves faster by just enough to have the same kinetic energy. (3) Both gases are diatomic, so even their total energies per molecule, including rotation, are equal, (5/2)k_BT at ordinary temperatures. (4) Equal average kinetic energy is what equal temperature means for molecules.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 12: Kinetic Theory",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_03",
+      "subject": "Physics",
+      "topic": "Oscillations",
+      "question": "A seconds pendulum has a time period of 2 s and its length on the Earth is about 1 m. On the Moon, where g is one sixth as large, the length of a seconds pendulum would be about:",
+      "options": [
+        "1 m",
+        "6 m",
+        "0.41 m",
+        "0.17 m"
+      ],
+      "correctAnswer": 3,
+      "explanation": "T = 2π√(L/g). To keep T at 2 s, L/g must stay the same, so L must fall in the same ratio as g: L = 1/6 = 0.17 m. Also worth knowing: (1) 6 m comes from turning the ratio upside down, and 0.41 m from taking the square root of 1/6. (2) If the SAME 1 m pendulum is taken to the Moon, its period becomes 2√6 ≈ 4.9 s, so a pendulum clock would run slow there. (3) The period does not depend on the mass of the bob, nor on the amplitude as long as it is small. (4) A spring-mass system would keep the same period on the Moon, because g does not appear in T = 2π√(m/k).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 13: Oscillations",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_04",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "The maximum number of electrons in an atom that can have n = 3 and mₛ = +½ is:",
+      "options": [
+        "18",
+        "6",
+        "9",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The shell n = 3 has n² = 9 orbitals: one 3s, three 3p and five 3d. Each orbital can hold only one electron with mₛ = +½, so the answer is 9. Also worth knowing: (1) 18 is the total number of electrons in the shell, 2n², with both spins counted. (2) If l is also given, the number is smaller: for n = 3, l = 1 and mₛ = +½ it is 3, one for each 3p orbital. (3) With n = 3 and mₗ = 0 there are 3 orbitals (3s, one 3p and one 3d), so up to 6 electrons. (4) Such questions are easy if you count the ORBITALS first and the spins afterwards.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_05",
+      "subject": "Chemistry",
+      "topic": "p-Block Elements",
+      "question": "White phosphorus is much more reactive than red phosphorus. The main reason is that white phosphorus has:",
+      "options": [
+        "A network of P₄ units joined together in chains",
+        "A layer structure like that of graphite",
+        "A much higher melting point than red phosphorus",
+        "Strained P₄ molecules with bond angles of only 60°"
+      ],
+      "correctAnswer": 3,
+      "explanation": "White phosphorus is made of separate tetrahedral P₄ molecules. The angle of 60° in them causes great strain, so the bonds break easily. Also worth knowing: (1) Red phosphorus is the one in which P₄ tetrahedra are joined in chains; it has a polymeric structure, less strain and a higher melting point. (2) White phosphorus catches fire in air by itself and is therefore kept under water; it also glows in the dark. (3) It is poisonous and dissolves in CS₂, while red phosphorus is non-poisonous and does not. (4) Red phosphorus is obtained by heating the white form at 573 K in an inert atmosphere for several days.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "NEET syllabus, Inorganic Chemistry: p-Block Elements (Groups 13 to 18)",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_06",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "Bromoethane is heated with alcoholic KCN to give X, and X is then completely hydrolysed with dilute acid to give Y. Y is:",
+      "options": [
+        "Ethanoic acid",
+        "Propan-1-amine",
+        "Propanoic acid",
+        "Propan-1-ol"
+      ],
+      "correctAnswer": 2,
+      "explanation": "KCN is ionic and its cyanide ion attacks through carbon, so X is propanenitrile, C₂H₅CN. Acid hydrolysis changes –CN into –COOH, so Y is propanoic acid, C₂H₅COOH. Also worth knowing: (1) The carbon chain grows by one, which is the chief use of this reaction; ethanoic acid would mean that this extra carbon was forgotten. (2) With AgCN, which is mainly covalent, the attack is through nitrogen and an ISOCYANIDE, C₂H₅NC, is formed. Cyanide is therefore an ambident nucleophile. (3) Reducing X with LiAlH₄ would give propan-1-amine.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_07",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "In the non-cyclic flow of electrons in photosynthesis, the electrons lost by photosystem I are replaced by electrons coming from:",
+      "options": [
+        "Photosystem II",
+        "Water directly",
+        "NADPH",
+        "Carbon dioxide"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Electrons excited in PS II (P680) are picked up by an acceptor and passed down a chain of cytochromes to PS I, where they fill the gap left by the electrons that PS I sent on to NADP⁺. Also worth knowing: (1) It is PS II, not PS I, that gets its electrons from WATER; the splitting of water is linked to PS II and releases O₂. (2) The whole path from PS II to NADP⁺ is called the Z scheme, from its shape on a redox scale. (3) Both ATP and NADPH + H⁺ are formed in this way. (4) In cyclic flow only PS I works, and only ATP is made. It happens in the stroma lamellae, which lack PS II and NADP reductase.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_08",
+      "subject": "Botany",
+      "topic": "Biological Classification",
+      "question": "Euglena makes its own food in sunlight, but when it is kept in darkness it:",
+      "options": [
+        "Behaves like a heterotroph and eats smaller organisms",
+        "Changes permanently into a fungus",
+        "Dies at once, as it has no other source of food",
+        "Goes on making food by chemosynthesis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Euglena is photosynthetic in the presence of sunlight. When deprived of sunlight it behaves like a heterotroph and preys on other smaller organisms. This is why euglenoids are seen as a link between plants and animals. Also worth knowing: (1) In place of a cell wall it has a protein-rich layer called the pellicle, which makes its body flexible. (2) It has two flagella, a short one and a long one, and lives mostly in stagnant fresh water. (3) Its pigments are identical to those of higher plants. (4) It belongs to the kingdom Protista, along with diatoms, dinoflagellates, slime moulds and protozoans.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 2: Biological Classification",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_09",
+      "subject": "Zoology",
+      "topic": "Principles of Inheritance and Variation",
+      "question": "A plant of genotype RrYy (round, yellow) is self-pollinated and 160 seeds are obtained. The number of wrinkled green seeds expected is:",
+      "options": [
+        "30",
+        "10",
+        "90",
+        "40"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cross RrYy × RrYy gives round yellow, round green, wrinkled yellow and wrinkled green in the ratio 9 : 3 : 3 : 1. The wrinkled green seeds are 1/16 of 160 = 10. Also worth knowing: (1) 90 is the number of round yellow seeds, and 30 is the number of each of the two new combinations. (2) 40 comes from thinking of only one character, where the recessive share is 1/4. For two characters multiply: 1/4 × 1/4 = 1/16. (3) The ratio holds only if the two genes assort independently, that is if they are on different chromosomes or far apart on the same one. (4) Linked genes, as Morgan found in Drosophila, give many more parental types.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 4: Principles of Inheritance and Variation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270115_en_10",
+      "subject": "Zoology",
+      "topic": "Biotechnology: Principles and Processes",
+      "question": "After gel electrophoresis the pure DNA fragments cannot be seen in visible light. They are made visible by:",
+      "options": [
+        "Staining with iodine and viewing in sunlight",
+        "Heating the gel to 94 °C and cooling it",
+        "Staining with ethidium bromide and viewing in UV light",
+        "Adding the enzyme DNA ligase to the gel"
+      ],
+      "correctAnswer": 2,
+      "explanation": "DNA has no colour. Ethidium bromide binds to it, and under UV radiation the DNA is then seen as bright orange coloured bands. Also worth knowing: (1) The separated bands are cut out of the gel and the DNA is extracted from the pieces, a step called elution. (2) DNA is negatively charged, so the fragments move towards the anode, and the smaller ones move farther because the agarose gel acts as a sieve. (3) Agarose is a natural polymer obtained from sea weeds. (4) Chilled ethanol is used for a different purpose: to precipitate purified DNA as fine threads, which can be taken out by spooling.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 9: Biotechnology: Principles and Processes",
+      "language": "en"
+    }
+  ]
+}

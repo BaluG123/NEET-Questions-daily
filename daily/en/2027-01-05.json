@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-05",
+  "language": "en",
+  "title": "Daily Dose — 5 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270105_en_01",
+      "subject": "Physics",
+      "topic": "Thermodynamics",
+      "question": "A monoatomic ideal gas (γ = 5/3) is compressed adiabatically to one eighth of its original volume. Its pressure becomes:",
+      "options": [
+        "8 times",
+        "16 times",
+        "4 times",
+        "32 times"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For an adiabatic change PVᵞ is constant, so P₂/P₁ = (V₁/V₂)ᵞ = 8^(5/3) = (2³)^(5/3) = 2⁵ = 32. Also worth knowing: (1) 8 times would be the answer for an ISOTHERMAL compression, where PV is constant. (2) The temperature rises by the factor 8^(γ − 1) = 8^(2/3) = 4, because no heat can escape and all the work done on the gas becomes internal energy. (3) The adiabatic curve on a P–V diagram is steeper than the isothermal one by the factor γ, which is why the pressure rises so much more here.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 11: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_02",
+      "subject": "Physics",
+      "topic": "Motion in a Plane",
+      "question": "Two balls are thrown with the same speed, one at 30° and the other at 60° to the horizontal. The ratio of the maximum heights they reach is:",
+      "options": [
+        "1 : 3",
+        "1 : √3",
+        "3 : 1",
+        "1 : 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Maximum height H = u² sin²θ/2g. So the ratio is sin²30° : sin²60° = 1/4 : 3/4 = 1 : 3. Also worth knowing: (1) 1 : √3 comes from forgetting to square the sine; it is the ratio of their times of flight, T = 2u sin θ/g. (2) Their horizontal ranges are EQUAL, because 30° and 60° add up to 90° and sin 2θ is the same for both. (3) For a given speed the range is greatest at 45°, and there the maximum height is one fourth of the range.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 3: Motion in a Plane",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_03",
+      "subject": "Physics",
+      "topic": "Ray Optics and Optical Instruments",
+      "question": "An object is placed 10 cm in front of a concave mirror of focal length 15 cm. The image is formed:",
+      "options": [
+        "30 cm in front of the mirror, 3 times as large",
+        "6 cm behind the mirror, 0.6 times as large",
+        "10 cm behind the mirror, of the same size",
+        "30 cm behind the mirror, 3 times as large"
+      ],
+      "correctAnswer": 3,
+      "explanation": "With f = −15 cm and u = −10 cm, 1/v = 1/f − 1/u = −1/15 + 1/10 = 1/30, so v = +30 cm. The image is virtual, behind the mirror. Magnification m = −v/u = +3, so it is erect and three times as large. Also worth knowing: (1) This is how a shaving or make-up mirror works: the object lies between the pole and the focus. (2) 6 cm and 0.6 times is the result for a CONVEX mirror of the same focal length. (3) If the object is moved beyond the focus, the image becomes real and inverted.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 9: Ray Optics and Optical Instruments",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_04",
+      "subject": "Chemistry",
+      "topic": "Some Basic Concepts of Chemistry",
+      "question": "What volume of CO₂ at STP is obtained by heating 12.5 g of limestone that is 80% pure CaCO₃? (molar mass of CaCO₃ = 100 g mol⁻¹, molar volume = 22.4 L)",
+      "options": [
+        "2.80 L",
+        "1.12 L",
+        "2.24 L",
+        "22.4 L"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pure CaCO₃ = 80% of 12.5 g = 10 g = 0.1 mol. CaCO₃ → CaO + CO₂, so 0.1 mol of CO₂ is formed, which is 0.1 × 22.4 = 2.24 L. Also worth knowing: (1) 2.80 L is the answer if the purity is ignored. (2) The mass of CaO left from the carbonate is 0.1 × 56 = 5.6 g, and the 2.5 g of impurity also stays behind, so the solid residue weighs 8.1 g. (3) With the newer definition of STP (1 bar, 273.15 K) the molar volume is 22.7 L, so always use the value given in the question.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 1: Some Basic Concepts of Chemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_05",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "One mole of the complex [Co(NH₃)₄Cl₂]Cl is treated with excess silver nitrate solution. The number of moles of AgCl precipitated is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only the chloride ions outside the square brackets are free as ions in solution. There is one such Cl⁻ per formula unit, so 1 mole of AgCl forms. The two chlorides inside are bound to cobalt and do not react. Also worth knowing: (1) Werner used exactly this test on CoCl₃·6NH₃, CoCl₃·5NH₃ and CoCl₃·4NH₃, which give 3, 2 and 1 moles of AgCl. (2) The complex has 2 ions per formula unit, so it conducts like a 1 : 1 electrolyte. (3) CoCl₃·4NH₃ exists in two forms, green (trans) and violet (cis), a case of geometrical isomerism.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_06",
+      "subject": "Chemistry",
+      "topic": "Alcohols, Phenols and Ethers",
+      "question": "When anisole (C₆H₅OCH₃) is heated with hydrogen iodide, the products are:",
+      "options": [
+        "Iodobenzene and methanol",
+        "Iodobenzene and iodomethane",
+        "Phenol and methanol",
+        "Phenol and iodomethane"
+      ],
+      "correctAnswer": 3,
+      "explanation": "HI first protonates the oxygen. Iodide then attacks the methyl carbon and breaks the O–CH₃ bond, giving iodomethane and phenol. The bond between oxygen and the ring is not broken, because it has partial double bond character and the ring carbon is sp² hybridised. Also worth knowing: (1) For the same reason phenol does not react further with HI, so iodobenzene is never formed here. (2) In an ether with two alkyl groups, excess hot HI would turn both of them into iodides. (3) The order of reactivity of the acids is HI > HBr > HCl, which follows the ease of breaking the H–X bond.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 7: Alcohols, Phenols and Ethers",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_07",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "A leaf cell of a flowering plant has 24 chromosomes. The number of chromosomes in its primary endosperm nucleus is:",
+      "options": [
+        "24",
+        "36",
+        "12",
+        "48"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A leaf cell is diploid, so 2n = 24 and n = 12. The primary endosperm nucleus is formed by the fusion of one male gamete (n) with two polar nuclei (n + n), so it has 3n = 36 chromosomes. Also worth knowing: (1) The zygote has 24, and the egg, the synergids, the antipodals and the male gametes have 12 each. (2) The fusion of three haploid nuclei is called triple fusion; together with syngamy it makes up double fertilisation, an event unique to flowering plants. (3) Endosperm usually develops before the embryo, so that the growing embryo has an assured food supply.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_08",
+      "subject": "Botany",
+      "topic": "Biological Classification",
+      "question": "An infectious agent that consists only of free RNA of low molecular weight, without any protein coat, is called a:",
+      "options": [
+        "Virus",
+        "Prion",
+        "Viroid",
+        "Lichen"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Viroids were discovered by T.O. Diener in 1971. They are smaller than viruses and lack the protein coat found in viruses, hence the name. One of them causes the potato spindle tuber disease. Also worth knowing: (1) A virus has its genetic material, RNA or DNA but never both, inside a protein coat called the capsid. (2) Prions are the opposite case: abnormally folded PROTEIN with no nucleic acid. They cause mad cow disease in cattle and CJD in humans. (3) Lichens are not infectious at all; they are a mutually useful association of an alga and a fungus.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 2: Biological Classification",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_09",
+      "subject": "Zoology",
+      "topic": "Human Health and Disease",
+      "question": "After HIV enters the human body, in which cells does it first multiply, so that they act like an HIV factory?",
+      "options": [
+        "B-lymphocytes",
+        "Macrophages",
+        "Red blood cells",
+        "Platelets"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The virus enters macrophages, where its RNA is copied into DNA by reverse transcriptase. This DNA joins the host DNA and directs the cell to produce new virus particles, so the macrophage goes on working like an HIV factory. Also worth knowing: (1) At the same time HIV enters helper T-lymphocytes, multiplies there and attacks more of them, so their number falls steadily. (2) It is this loss of helper T-cells that leaves the person open to infections by Mycobacterium, viruses, fungi and Toxoplasma. (3) ELISA is the widely used diagnostic test. (4) Anti-retroviral drugs only prolong life; they do not cure AIDS.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 7: Human Health and Disease",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270105_en_10",
+      "subject": "Zoology",
+      "topic": "Structural Organisation in Animals",
+      "question": "In a frog, the triangular chamber called the sinus venosus opens into the:",
+      "options": [
+        "Left atrium",
+        "Ventricle",
+        "Right atrium",
+        "Conus arteriosus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sinus venosus joins the right atrium and receives blood from the body through the major veins called vena cava. Also worth knowing: (1) The frog's heart has three chambers, two atria and one ventricle, covered by a membrane called the pericardium. (2) The ventricle opens into a sac-like conus arteriosus on the ventral side of the heart. (3) With only one ventricle, oxygenated and deoxygenated blood mix there, so the circulation is called incomplete double circulation. (4) Special venous connections exist between liver and intestine (hepatic portal system) and between kidney and lower parts of the body (renal portal system).",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 7: Structural Organisation in Animals",
+      "language": "en"
+    }
+  ]
+}

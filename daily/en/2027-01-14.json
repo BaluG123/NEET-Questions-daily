@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-14",
+  "language": "en",
+  "title": "Daily Dose — 14 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270114_en_01",
+      "subject": "Physics",
+      "topic": "Wave Optics",
+      "question": "Two coherent sources of light have intensities I and 4I. The ratio of the maximum to the minimum intensity in their interference pattern is:",
+      "options": [
+        "4 : 1",
+        "5 : 3",
+        "9 : 1",
+        "2 : 1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Amplitude varies as the square root of intensity, so the amplitudes are in the ratio 1 : 2. Maximum intensity varies as (1 + 2)² = 9 and minimum as (2 − 1)² = 1, giving 9 : 1. Also worth knowing: (1) Intensities cannot simply be added and subtracted, which would give 5 : 3; it is the amplitudes that add. (2) Here the maximum is 9I and the minimum is I, so the dark fringes are not fully dark. They are perfectly dark only when the two sources are equally bright. (3) The average intensity is still 5I. Energy is only redistributed in interference, never created or destroyed.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 10: Wave Optics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_02",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Fluids",
+      "question": "A wooden block floats in water with one fourth of its volume above the surface. The density of the wood is: (density of water = 1000 kg m⁻³)",
+      "options": [
+        "750 kg m⁻³",
+        "250 kg m⁻³",
+        "1000 kg m⁻³",
+        "1333 kg m⁻³"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For a floating body, weight = weight of the liquid displaced. Three fourths of the volume is under water, so ρ_wood × V = 1000 × (3/4)V, and ρ_wood = 750 kg m⁻³. Also worth knowing: (1) 250 comes from using the part ABOVE the water. (2) The fraction of a floating body that is submerged equals its density divided by that of the liquid. (3) Ice, with density about 917, floats with nearly 92 per cent of its volume below the surface, so only the tip of an iceberg is seen. (4) The fraction does not change if the block is taken to the Moon, because g cancels out.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 9: Mechanical Properties of Fluids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_03",
+      "subject": "Physics",
+      "topic": "Electromagnetic Induction",
+      "question": "A coil of self-inductance 2 H carries a steady current of 3 A. The magnetic energy stored in it is:",
+      "options": [
+        "18 J",
+        "6 J",
+        "3 J",
+        "9 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Energy U = ½LI² = ½ × 2 × 3² = 9 J. Also worth knowing: (1) 18 J comes from leaving out the ½, and 6 J is the magnetic flux linkage LI in weber, not an energy. (2) Doubling the current makes the stored energy 4 times as large, while doubling the inductance only doubles it. (3) While the current is steady there is no induced emf; it appears only when the current changes. (4) If the circuit is broken suddenly the energy has to go somewhere, and this causes the spark seen at a switch. (5) This formula is the twin of ½CV² for a capacitor.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 6: Electromagnetic Induction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_04",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "The quantity of electricity needed to reduce one mole of Cr₂O₇²⁻ to Cr³⁺ in acidic solution is:",
+      "options": [
+        "6 F",
+        "3 F",
+        "2 F",
+        "1 F"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In Cr₂O₇²⁻ chromium is in the +6 state. Each Cr gains 3 electrons to become Cr³⁺, and one ion holds two Cr atoms, so 6 electrons are needed: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. One mole needs 6 F. Also worth knowing: (1) 3 F is the charge for ONE mole of chromium atoms; the trap is to overlook the 2 in the formula. (2) 6 F = 6 × 96,500 = 5.79 × 10⁵ C. (3) One mole of MnO₄⁻ needs 5 F in acid, so dichromate takes up more electrons per mole. (4) The equivalent mass of K₂Cr₂O₇ in acid is therefore its molar mass divided by 6.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_05",
+      "subject": "Chemistry",
+      "topic": "Redox Reactions",
+      "question": "Which of the following can act only as an oxidising agent and never as a reducing agent?",
+      "options": [
+        "HNO₂",
+        "SO₂",
+        "HNO₃",
+        "H₂O₂"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In HNO₃ nitrogen is in its highest oxidation state, +5. It cannot lose any more electrons, so it can only be reduced and can act only as an oxidising agent. Also worth knowing: (1) In HNO₂ nitrogen is +3, in SO₂ sulphur is +4 and in H₂O₂ oxygen is −1. These are middle values, so each can go up or down, and the substance can act either way. (2) In the same way an element in its LOWEST state, such as sulphur in H₂S or nitrogen in NH₃, can act only as a reducing agent. (3) So to answer such questions just find the oxidation number and compare it with the limits for that element.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 7: Redox Reactions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_06",
+      "subject": "Chemistry",
+      "topic": "Amines",
+      "question": "Butanamide is warmed with bromine and aqueous NaOH. The organic product is:",
+      "options": [
+        "Butan-1-amine",
+        "Propan-1-amine",
+        "Butanenitrile",
+        "Propanamide"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This is the Hofmann bromamide reaction. An amide loses its carbonyl carbon as carbonate and gives a primary amine with one carbon LESS. Butanamide has four carbons, so the product is propan-1-amine. Also worth knowing: (1) Butan-1-amine, with the same number of carbons, would be formed by reducing the amide with LiAlH₄. (2) Butanenitrile forms when the amide is dehydrated with P₂O₅. (3) One mole of the amide uses 1 mole of Br₂ and 4 moles of NaOH. (4) The alkyl group moves from carbon to nitrogen during the reaction. It is a useful way to go down a series, while the nitrile route goes up.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 9: Amines",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_07",
+      "subject": "Botany",
+      "topic": "Respiration in Plants",
+      "question": "In yeast growing without oxygen, pyruvate is changed into ethanol. The main benefit of this step to the cell is that it:",
+      "options": [
+        "Produces extra ATP directly from pyruvate",
+        "Regenerates NAD⁺ so that glycolysis can go on",
+        "Releases oxygen for aerobic respiration",
+        "Stores energy in the form of glucose"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Glycolysis needs NAD⁺. Without oxygen the NADH formed cannot pass its electrons to the electron transport system, so NAD⁺ would run out. Changing pyruvate to ethanol uses up NADH and gives NAD⁺ back. Also worth knowing: (1) No ATP is made in this step; the cell gets only the net 2 ATP of glycolysis per glucose. (2) Less than 7 per cent of the energy of glucose is released in fermentation. (3) In some bacteria and in our muscles during hard exercise, lactic acid is formed for the same purpose. (4) Yeasts poison themselves to death when the alcohol reaches about 13 per cent.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 12: Respiration in Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_08",
+      "subject": "Botany",
+      "topic": "Anatomy of Flowering Plants",
+      "question": "The central dark coloured wood of an old tree trunk, which no longer conducts water but gives support, is called:",
+      "options": [
+        "Heartwood",
+        "Sapwood",
+        "Spring wood",
+        "Periderm"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Heartwood is the dead inner secondary xylem. Its vessels are blocked by tannins, resins, oils, gums and aromatic substances, which make it dark, hard and resistant to attack by microbes and insects. Also worth knowing: (1) Sapwood is the lighter outer part of the secondary xylem, and it conducts water and minerals. (2) Spring wood, or early wood, has wide vessels because the cambium is very active in spring. Autumn wood has narrow vessels and is denser. (3) One ring of spring wood and one of autumn wood make an annual ring, from which the age of a tree can be estimated. (4) Periderm is phellogen, phellem and phelloderm together.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 6: Anatomy of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_09",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "In the human kidney the osmolarity of the interstitial fluid increases from the cortex to the inner medulla. This change is from about:",
+      "options": [
+        "100 to 300 mOsm L⁻¹",
+        "1200 to 300 mOsm L⁻¹",
+        "300 to 600 mOsm L⁻¹",
+        "300 to 1200 mOsm L⁻¹"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The gradient rises from 300 mOsm L⁻¹ in the cortex to about 1200 mOsm L⁻¹ in the inner medulla, and it is caused mainly by NaCl and urea. Also worth knowing: (1) It is kept up by the counter current flow in the two limbs of Henle's loop and of the vasa recta. (2) As the filtrate passes down the collecting duct through this region, water moves out easily, so human urine can be nearly four times as concentrated as the first filtrate, and 1200/300 = 4 shows why. (3) NaCl is moved out by the ascending limb, and small amounts of urea enter the thin part of it and come back to the medulla by the collecting tubule.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270114_en_10",
+      "subject": "Zoology",
+      "topic": "Locomotion and Movement",
+      "question": "The glenoid cavity of the shoulder blade (scapula) articulates with the head of the:",
+      "options": [
+        "Femur",
+        "Humerus",
+        "Clavicle",
+        "Ulna"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Below the acromion of the scapula is a depression called the glenoid cavity. The head of the humerus fits into it to form the shoulder joint, a ball and socket joint. Also worth knowing: (1) The FEMUR fits into the acetabulum of the hip girdle, so remember the two pairs: glenoid-humerus and acetabulum-femur. (2) The clavicle, or collar bone, articulates with the acromion process, not with the glenoid cavity. (3) The scapula is a large flat triangular bone on the back of the thorax, between the second and the seventh ribs. (4) Each half of the pectoral girdle has one clavicle and one scapula.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 17: Locomotion and Movement",
+      "language": "en"
+    }
+  ]
+}

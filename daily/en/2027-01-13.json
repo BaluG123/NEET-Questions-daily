@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-13",
+  "language": "en",
+  "title": "Daily Dose — 13 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270113_en_01",
+      "subject": "Physics",
+      "topic": "Electric Charges and Fields",
+      "question": "An electric dipole of moment 2 × 10⁻⁸ C m is held at 30° to a uniform electric field of 3 × 10⁴ N C⁻¹. The torque acting on it is:",
+      "options": [
+        "6 × 10⁻⁴ N m",
+        "3 × 10⁻⁴ N m",
+        "5.2 × 10⁻⁴ N m",
+        "1.5 × 10⁻⁴ N m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Torque = pE sin θ = 2 × 10⁻⁸ × 3 × 10⁴ × sin 30° = 6 × 10⁻⁴ × 0.5 = 3 × 10⁻⁴ N m. Also worth knowing: (1) 5.2 × 10⁻⁴ comes from using cos 30° in place of sin 30°, and 6 × 10⁻⁴ is the greatest torque, which acts at 90°. (2) The net FORCE on the dipole is zero in a uniform field, because the forces on the two charges are equal and opposite. (3) The torque turns the dipole towards the field. It is in stable equilibrium at 0° and in unstable equilibrium at 180°. (4) In a non-uniform field there is both a force and a torque.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 1: Electric Charges and Fields",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_02",
+      "subject": "Physics",
+      "topic": "Laws of Motion",
+      "question": "Two bodies of masses 3 kg and 2 kg are tied to the ends of a light string that passes over a smooth pulley. When released, their acceleration is: (g = 10 m s⁻²)",
+      "options": [
+        "10 m s⁻²",
+        "5 m s⁻²",
+        "2 m s⁻²",
+        "4 m s⁻²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The net force is the difference of the two weights, (3 − 2)g = 10 N, and it moves the total mass of 5 kg. So a = 10/5 = 2 m s⁻². Also worth knowing: (1) The tension follows from the 2 kg body: T − 20 = 2 × 2, so T = 24 N, which lies between the two weights of 20 N and 30 N, a useful check. (2) General results: a = (m₁ − m₂)g/(m₁ + m₂) and T = 2m₁m₂g/(m₁ + m₂). (3) The force on the pulley is 2T = 48 N, not 50 N, because the bodies are accelerating. (4) A heavy pulley or friction would make the acceleration smaller.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 4: Laws of Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_03",
+      "subject": "Physics",
+      "topic": "Nuclei",
+      "question": "The radius of a nucleus of mass number 27 is 3.6 fm. The radius of a nucleus of mass number 64 is about:",
+      "options": [
+        "4.8 fm",
+        "8.5 fm",
+        "3.6 fm",
+        "5.5 fm"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nuclear radius R = R₀A^(1/3). So R₂/R₁ = (64/27)^(1/3) = 4/3, and R₂ = 3.6 × 4/3 = 4.8 fm. Also worth knowing: (1) 8.5 fm comes from taking R proportional to A, and 5.5 fm from using the square root. (2) Since the volume is proportional to A, the DENSITY is the same for all nuclei, about 2.3 × 10¹⁷ kg m⁻³. This is a favourite question. (3) R₀ is 1.2 fm, which agrees with the data here: 1.2 × 3 = 3.6. (4) An atom is about 10,000 times larger than its nucleus, so most of an atom is empty space.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 13: Nuclei",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_04",
+      "subject": "Chemistry",
+      "topic": "Some Basic Concepts of Chemistry",
+      "question": "Commercial sulphuric acid is 98% H₂SO₄ by mass and has a density of 1.84 g mL⁻¹. Its molarity is: (molar mass of H₂SO₄ = 98 g mol⁻¹)",
+      "options": [
+        "1.84 M",
+        "36.8 M",
+        "9.2 M",
+        "18.4 M"
+      ],
+      "correctAnswer": 3,
+      "explanation": "One litre of the acid weighs 1840 g. It contains 98% of this, 1803 g of H₂SO₄, which is 1803/98 = 18.4 mol. So the molarity is 18.4 M. Also worth knowing: (1) The short formula is M = (% by mass × density × 10)/molar mass. (2) 36.8 is the NORMALITY, since sulphuric acid gives two H⁺ ions. (3) To make 1 L of 0.5 M acid from it, V = 0.5 × 1000/18.4 = 27 mL is needed, and the acid must be added slowly to water, never water to acid. (4) Molarity changes with temperature because volume does; molality does not.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 1: Some Basic Concepts of Chemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_05",
+      "subject": "Chemistry",
+      "topic": "Biomolecules",
+      "question": "Which of these vitamins must be supplied regularly in the diet, because it is soluble in water and is readily passed out in urine?",
+      "options": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Vitamin C and the B group vitamins are soluble in water. They are readily excreted in urine and cannot be stored in the body, so they have to be taken regularly. Also worth knowing: (1) Vitamins A, D, E and K are soluble in fat and are stored in the liver and in fatty tissue. (2) Vitamin B₁₂ is the exception: it is water soluble and yet can be stored. (3) Lack of vitamin C causes scurvy, with bleeding gums. (4) Its chemical name is ascorbic acid, and citrus fruits, amla and green leafy vegetables are good sources. Because it is destroyed by heat, long cooking reduces it.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 10: Biomolecules",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_06",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "Benzene is first nitrated and the product is then treated with Cl₂ and anhydrous FeCl₃. The main product is:",
+      "options": [
+        "p-Chloronitrobenzene",
+        "m-Chloronitrobenzene",
+        "o-Chloronitrobenzene",
+        "Chlorobenzene"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nitration gives nitrobenzene. The –NO₂ group withdraws electrons and directs the next group to the meta position, so chlorination gives m-chloronitrobenzene. Also worth knowing: (1) If the order of the two steps is REVERSED, chlorobenzene forms first. Chlorine directs to ortho and para, and the products are o- and p-chloronitrobenzene, so the order of steps matters. (2) The –NO₂ group lowers the electron density mostly at the ortho and para positions, which leaves meta as the least unfavourable place. (3) Halogens are unusual: they deactivate the ring and yet are ortho-para directing. (4) Nitrobenzene is so deactivated that it does not undergo the Friedel-Crafts reaction.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_07",
+      "subject": "Botany",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "question": "Transfer of pollen from the anther of one flower to the stigma of another flower of the SAME plant is:",
+      "options": [
+        "Functionally self-pollination but genetically similar to cross-pollination",
+        "Both functionally and genetically cross-pollination",
+        "Possible only in flowers that never open",
+        "Functionally cross-pollination but genetically similar to self-pollination"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is geitonogamy. It needs a pollinating agent, as cross-pollination does, but the pollen comes from the same plant, so genetically it is like autogamy. Also worth knowing: (1) Only xenogamy, transfer between two DIFFERENT plants, brings genetically different pollen to the stigma. (2) Flowers that never open are called cleistogamous, as in Viola, Oxalis and Commelina. They are always self-pollinated and give an assured seed set even without pollinators. (3) Dioecy, as in papaya, prevents both autogamy and geitonogamy, while monoecy, as in maize and castor, prevents autogamy but not geitonogamy.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 1: Sexual Reproduction in Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_08",
+      "subject": "Botany",
+      "topic": "Cell: The Unit of Life",
+      "question": "The cell organelle that is the major site for the synthesis of lipids and of steroid hormones in animal cells is the:",
+      "options": [
+        "Rough endoplasmic reticulum",
+        "Golgi apparatus",
+        "Lysosome",
+        "Smooth endoplasmic reticulum"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Smooth endoplasmic reticulum has no ribosomes on its surface. It is the major site for synthesis of lipids, and in animal cells lipid-like steroid hormones are made there. Also worth knowing: (1) Rough endoplasmic reticulum carries ribosomes and is abundant in cells that actively make and secrete proteins. (2) The Golgi apparatus packs materials and is the important site for the formation of glycoproteins and glycolipids. (3) Lysosomes hold hydrolytic enzymes that work best at acidic pH. (4) ER, Golgi complex, lysosomes and vacuoles together make up the endomembrane system; mitochondria, chloroplasts and peroxisomes are not part of it.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 8: Cell: The Unit of Life",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_09",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "Which of the following does NOT disturb the Hardy-Weinberg equilibrium of a population?",
+      "options": [
+        "Gene migration between two populations",
+        "Genetic drift in a small population",
+        "Random mating in a large population",
+        "Natural selection for one phenotype"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hardy-Weinberg equilibrium says that allele frequencies stay constant from generation to generation when mating is random, the population is large and no outside factor acts. So random mating in a large population keeps the equilibrium. Also worth knowing: (1) The five factors that disturb it are gene migration or gene flow, genetic drift, mutation, genetic recombination and natural selection. (2) A change in allele frequencies means that evolution is taking place, so equilibrium and evolution are opposites. (3) When drift in a small group gives rise to a new population, the original drifted group are the founders, and this is called the founder effect.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270113_en_10",
+      "subject": "Zoology",
+      "topic": "Structural Organisation in Animals",
+      "question": "The air sacs (alveoli) of the lungs are lined by:",
+      "options": [
+        "Squamous epithelium",
+        "Cuboidal epithelium",
+        "Ciliated columnar epithelium",
+        "Compound epithelium"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Squamous epithelium is a single thin layer of flattened cells with irregular boundaries. Being so thin, it allows gases to diffuse quickly, so it lines the air sacs of the lungs and the walls of blood vessels. Also worth knowing: (1) Cuboidal epithelium is found in the ducts of glands and in the tubular parts of nephrons; its main functions are secretion and absorption. (2) Ciliated epithelium moves particles or mucus in one direction, as in the bronchioles and fallopian tubes. (3) Compound epithelium has many layers and gives protection against chemical and mechanical stress, as in the dry surface of the skin and the moist surface of the mouth.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 7: Structural Organisation in Animals",
+      "language": "en"
+    }
+  ]
+}

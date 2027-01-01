@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-11",
+  "language": "en",
+  "title": "Daily Dose — 11 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270111_en_01",
+      "subject": "Physics",
+      "topic": "Ray Optics and Optical Instruments",
+      "question": "The speed of light in a transparent medium is 1.5 × 10⁸ m s⁻¹. The critical angle for light going from this medium into air is: (c = 3 × 10⁸ m s⁻¹)",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "42°"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Refractive index n = c/v = 3 × 10⁸/1.5 × 10⁸ = 2. For the critical angle sin C = 1/n = 1/2, so C = 30°. Also worth knowing: (1) 42° is the critical angle for ordinary glass (n = 1.5), often chosen from memory without reading the question. (2) Total internal reflection needs two conditions: light must go from a denser to a rarer medium, and the angle of incidence must be greater than C. (3) Diamond, with n = 2.42, has a critical angle of only about 24°, which is why it sparkles. (4) Optical fibres and right-angled prisms use the same effect.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 9: Ray Optics and Optical Instruments",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_02",
+      "subject": "Physics",
+      "topic": "Mechanical Properties of Solids",
+      "question": "Two wires of the same material carry the same load. The second wire has twice the length and twice the radius of the first. If the first stretches by x, the second stretches by:",
+      "options": [
+        "x/2",
+        "x",
+        "2x",
+        "x/4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ΔL = FL/(AY). With the same F and Y, ΔL varies as L/r². For the second wire this is 2/(2²) = 1/2, so it stretches by x/2. Also worth knowing: (1) x comes from treating the area as proportional to the radius instead of its square. (2) The stress in the second wire is one fourth of that in the first, because its area is 4 times larger. (3) Its strain is also one fourth, but since it is twice as long the extension is one half; keep strain and extension apart. (4) Young's modulus is the same for both wires, as it depends only on the material.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 8: Mechanical Properties of Solids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_03",
+      "subject": "Physics",
+      "topic": "Motion in a Straight Line",
+      "question": "A car moving at 20 m s⁻¹ can be stopped by its brakes in a distance of 20 m. With the same braking force, if it moves at 40 m s⁻¹ it will stop in:",
+      "options": [
+        "40 m",
+        "160 m",
+        "80 m",
+        "60 m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "From v² = u² − 2as with v = 0, the stopping distance s = u²/2a. For the same retardation, s varies as the square of the speed. Doubling the speed makes the distance 4 times as long: 4 × 20 = 80 m. Also worth knowing: (1) 40 m is the intuitive but wrong answer, and it is why speeding is so dangerous. (2) The retardation is 20²/(2 × 20) = 10 m s⁻². (3) The TIME taken to stop only doubles, from 2 s to 4 s, since t = u/a. (4) In real driving the distance covered during the driver's reaction time must be added to this.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 2: Motion in a Straight Line",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_04",
+      "subject": "Chemistry",
+      "topic": "Thermodynamics",
+      "question": "The bond enthalpies of H–H, Cl–Cl and H–Cl are 436, 242 and 431 kJ mol⁻¹. The enthalpy change for the reaction H₂(g) + Cl₂(g) → 2HCl(g) is:",
+      "options": [
+        "+184 kJ",
+        "+247 kJ",
+        "−92 kJ",
+        "−184 kJ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ΔH = energy needed to break bonds − energy released on forming bonds = (436 + 242) − 2 × 431 = 678 − 862 = −184 kJ. Also worth knowing: (1) +247 kJ comes from forming only one H–Cl bond instead of two. (2) −92 kJ is the enthalpy of FORMATION of HCl, which is for one mole, half of the value asked here. (3) With bond enthalpies it is broken minus formed, while with enthalpies of formation it is products minus reactants; mixing up the two gives the wrong sign. (4) Bond enthalpy data can be used only when all the substances are gases.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 5: Thermodynamics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_05",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "The number of geometrical isomers possible for the square planar complex [Pt(NH₃)(Br)(Cl)(py)] is:",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The complex is of the type [Mabcd]. Fix one ligand, say NH₃; any one of the other three can lie opposite to it. So there are 3 geometrical isomers. Also worth knowing: (1) 2 is the answer for the simpler type [Ma₂b₂], such as [Pt(NH₃)₂Cl₂], with one cis and one trans form. (2) None of these three is optically active, because a square planar molecule has a plane of symmetry in its own plane. (3) A TETRAHEDRAL complex of the type [Mabcd] shows no geometrical isomerism, as all four positions are next to one another, but it can be optically active.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_06",
+      "subject": "Chemistry",
+      "topic": "Organic Chemistry: Some Basic Principles",
+      "question": "The numbers of sigma (σ) and pi (π) bonds in a molecule of CH₂=CH–C≡N are respectively:",
+      "options": [
+        "7 and 2",
+        "5 and 4",
+        "6 and 2",
+        "6 and 3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Count each link once as σ: three C–H, one C=C, one C–C and one C≡N make 6 σ bonds. The double bond adds 1 π and the triple bond adds 2 π, so there are 3 π bonds. Also worth knowing: (1) Every bond, whether single, double or triple, has exactly ONE σ bond; the rest are π. (2) So the number of σ bonds is the number of pairs of atoms joined together. (3) The first two carbons are sp² hybridised and the nitrile carbon is sp, so the C–C≡N part is a straight line. (4) This compound, propenenitrile or acrylonitrile, is the starting material for the synthetic fibre Orlon.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 8: Organic Chemistry: Some Basic Principles and Techniques",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_07",
+      "subject": "Botany",
+      "topic": "Ecosystem",
+      "question": "In a pond the producers fix 20,000 kJ of energy. According to the ten per cent law, the energy available to the secondary consumers is:",
+      "options": [
+        "2000 kJ",
+        "20 kJ",
+        "200 kJ",
+        "400 kJ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Only about 10 per cent of the energy is passed on at each step. Primary consumers receive 2000 kJ, and secondary consumers receive 10 per cent of that, 200 kJ. Also worth knowing: (1) 2000 kJ is the share of the PRIMARY consumers, so count the steps with care: secondary consumers are at the third trophic level. (2) The rest is lost as heat in respiration or left uneaten, which is why food chains rarely have more than four or five levels. (3) For the same reason the pyramid of energy is always upright and can never be inverted. (4) The flow of energy is one-way, while nutrients are cycled.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 12: Ecosystem",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_08",
+      "subject": "Botany",
+      "topic": "Plant Kingdom",
+      "question": "Agar, used to grow microbes and in making ice creams and jellies, is obtained from:",
+      "options": [
+        "Chlorella and Spirulina",
+        "Gelidium and Gracilaria",
+        "Laminaria and Fucus",
+        "Volvox and Ulothrix"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gelidium and Gracilaria are red algae (Rhodophyceae), and agar is one of their commercial products. Also worth knowing: (1) Algin comes from brown algae such as Laminaria, and carrageen from red algae; both are hydrocolloids, substances that hold a lot of water. (2) Chlorella, a unicellular alga rich in proteins, is used as a food supplement, even by space travellers. (3) Red algae owe their colour to the pigment r-phycoerythrin and can live at great depths in the sea. (4) At least half of the total carbon dioxide fixation on Earth is carried out by algae.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 3: Plant Kingdom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_09",
+      "subject": "Zoology",
+      "topic": "Neural Control and Coordination",
+      "question": "After a head injury a person can think, speak and breathe normally, but cannot walk steadily or keep his balance. The part of the brain most likely to be damaged is the:",
+      "options": [
+        "Cerebrum",
+        "Medulla oblongata",
+        "Hypothalamus",
+        "Cerebellum"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The cerebellum has a very folded surface that gives room for many neurons, and it controls balance, posture and the coordination of movements. Damage to it makes walking unsteady while thinking and breathing stay normal. Also worth knowing: (1) Thinking and speech depend on the cerebrum, and breathing on centres in the medulla, so both of these are working. (2) The hypothalamus controls body temperature, hunger and thirst. (3) The cerebellum and the pons and medulla make up the hindbrain. (4) Alcohol affects the cerebellum quickly, which is why a drunk person staggers.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 18: Neural Control and Coordination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270111_en_10",
+      "subject": "Zoology",
+      "topic": "Animal Kingdom",
+      "question": "Which of the following is NOT a cartilaginous fish?",
+      "options": [
+        "Scoliodon (dogfish)",
+        "Pristis (saw fish)",
+        "Exocoetus (flying fish)",
+        "Trygon (sting ray)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Exocoetus is a bony fish of the class Osteichthyes. The other three belong to Chondrichthyes, whose skeleton is made of cartilage. Also worth knowing: (1) Bony fishes have gills covered by an operculum and an air bladder that helps them to float. Cartilaginous fishes have neither, so they must swim all the time to avoid sinking. (2) In cartilaginous fishes the mouth lies on the under side, and the skin has tiny placoid scales; the teeth are modified placoid scales pointing backwards. (3) Trygon has a poison sting and Torpedo has electric organs. (4) Other bony fishes are Hippocampus, Labeo, Catla and Clarias.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 4: Animal Kingdom",
+      "language": "en"
+    }
+  ]
+}

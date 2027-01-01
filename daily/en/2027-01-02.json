@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-02",
+  "language": "en",
+  "title": "Daily Dose — 2 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270102_en_01",
+      "subject": "Physics",
+      "topic": "Electrostatic Potential and Capacitance",
+      "question": "A 4 μF capacitor is charged to 100 V, disconnected from the battery and then joined to an uncharged 1 μF capacitor. The electrical energy lost in the process is:",
+      "options": [
+        "4 mJ",
+        "16 mJ",
+        "20 mJ",
+        "10 mJ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The charge 400 μC is shared by a total of 5 μF, so the common potential is 80 V. Energy before = ½ × 4 × 10⁻⁶ × 100² = 20 mJ; energy after = ½ × 5 × 10⁻⁶ × 80² = 16 mJ. The loss is 4 mJ. Also worth knowing: (1) Charge is conserved here but energy is not; the missing part appears as heat in the wires and as radiation. (2) The direct formula is ½[C₁C₂/(C₁ + C₂)]V², which also gives 4 mJ. (3) 16 mJ is the energy that REMAINS, a common careless answer.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 2: Electrostatic Potential and Capacitance",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_02",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "question": "A body weighs 45 N on the surface of the Earth. Its weight at a height equal to half the radius of the Earth is:",
+      "options": [
+        "30 N",
+        "22.5 N",
+        "20 N",
+        "11.25 N"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At height h the weight varies as 1/(R + h)². Here R + h = 3R/2, so the weight = 45 × (2/3)² = 45 × 4/9 = 20 N. Also worth knowing: (1) 30 N comes from using 2/3 without squaring it. (2) The short formula g(1 − 2h/R) holds only when h is very small compared with R; here it would give zero, which is absurd. (3) 22.5 N is the weight at a DEPTH of R/2, because inside the Earth g falls in simple proportion to the distance from the centre.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 7: Gravitation",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_03",
+      "subject": "Physics",
+      "topic": "Semiconductor Electronics",
+      "question": "A photodiode is made from a semiconductor with a band gap of 2.5 eV. Which of these wavelengths can it detect? (hc = 1240 eV nm)",
+      "options": [
+        "550 nm",
+        "450 nm",
+        "650 nm",
+        "750 nm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A photon is detected only if its energy is at least equal to the band gap. The longest wavelength that works is 1240/2.5 = 496 nm, so only 450 nm light (about 2.76 eV) is detected. Also worth knowing: (1) The trap is to think that a longer wavelength means more energy; energy and wavelength are inversely related. (2) A photodiode is worked in reverse bias, because the change in the small reverse current with light is easy to notice. (3) An LED does the opposite job in forward bias: it turns electrical energy into light whose colour depends on the band gap.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 14: Semiconductor Electronics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_04",
+      "subject": "Chemistry",
+      "topic": "Chemical Kinetics",
+      "question": "The rate constant of a reaction becomes 3 times as large when the temperature rises from 300 K to 320 K. Its activation energy is close to: (R = 8.314 J K⁻¹ mol⁻¹, log 3 = 0.477)",
+      "options": [
+        "21.9 kJ mol⁻¹",
+        "87.7 kJ mol⁻¹",
+        "43.8 kJ mol⁻¹",
+        "4.4 kJ mol⁻¹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "From log(k₂/k₁) = (Ea/2.303R)(T₂ − T₁)/(T₁T₂), Ea = 2.303 × 8.314 × 0.477 × (300 × 320)/20 = 43,800 J mol⁻¹, that is 43.8 kJ mol⁻¹. Also worth knowing: (1) Temperatures must be in kelvin, and R in joules gives Ea in joules, so the last step is to divide by 1000. (2) The rough rule that the rate doubles for every 10 K would predict 4 times for a rise of 20 K; the smaller factor here tells you that Ea is below about 55 kJ mol⁻¹. (3) A catalyst lowers Ea but does not change ΔH or the equilibrium constant.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 3: Chemical Kinetics",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_05",
+      "subject": "Chemistry",
+      "topic": "Classification of Elements and Periodicity",
+      "question": "The first four ionisation enthalpies of an element are 578, 1817, 2745 and 11577 kJ mol⁻¹. The element is:",
+      "options": [
+        "Magnesium",
+        "Sodium",
+        "Silicon",
+        "Aluminium"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The big jump comes after the third electron is removed, so the atom has three valence electrons. Removing the fourth would break into a stable noble gas core. The element belongs to group 13 and is aluminium. Also worth knowing: (1) For sodium the jump comes after the first value, for magnesium after the second and for silicon after the fourth, so the position of the jump gives the group directly. (2) Each ionisation enthalpy is larger than the one before, because the electron is pulled from an ion of higher positive charge. (3) This is also why the common ion of this element is Al³⁺ and never Al⁴⁺.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 3: Classification of Elements and Periodicity in Properties",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_06",
+      "subject": "Chemistry",
+      "topic": "Haloalkanes and Haloarenes",
+      "question": "The major organic product formed when 2-bromo-2-methylpropane is treated with sodium methoxide is:",
+      "options": [
+        "2-Methylpropene",
+        "2-Methoxy-2-methylpropane",
+        "2-Methylpropan-2-ol",
+        "Methoxymethane"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The halide is tertiary, so the crowded carbon cannot be attacked from behind by the methoxide ion. Methoxide is a strong base and removes a β-hydrogen instead, so elimination wins and the product is 2-methylpropene. Also worth knowing: (1) 2-Methoxy-2-methylpropane is the answer a student expects from Williamson's synthesis, but that synthesis works well only with primary halides. (2) To make this ether, reverse the roles: use bromomethane with sodium tert-butoxide. (3) In general a bulky halide, a strong base and heat all favour elimination over substitution.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 6: Haloalkanes and Haloarenes",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_07",
+      "subject": "Botany",
+      "topic": "Ecosystem",
+      "question": "In a grassland the gross primary productivity is 1200 g m⁻² yr⁻¹ and the plants use 500 g m⁻² yr⁻¹ in respiration. The biomass available to herbivores each year is:",
+      "options": [
+        "1700 g m⁻²",
+        "700 g m⁻²",
+        "500 g m⁻²",
+        "120 g m⁻²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Net primary productivity = gross primary productivity − respiratory loss = 1200 − 500 = 700 g m⁻² yr⁻¹. This is the biomass available for consumption by heterotrophs. Also worth knowing: (1) 120 comes from wrongly using the ten per cent law here; that law is about energy passed from one trophic level to the next, not about GPP and NPP. (2) Secondary productivity is the rate at which CONSUMERS form new organic matter. (3) Of the annual net primary productivity of the whole biosphere, about 170 billion tons, the oceans give only 55 billion tons although they cover 70 per cent of the surface.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 12: Ecosystem",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_08",
+      "subject": "Botany",
+      "topic": "Morphology of Flowering Plants",
+      "question": "The tendrils of a pea plant, which help it to climb, are modified:",
+      "options": [
+        "Stems",
+        "Leaves",
+        "Roots",
+        "Flowers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In pea some leaflets of the compound leaf are changed into thin coiled tendrils that hold a support. Also worth knowing: (1) In cucumber, pumpkin, watermelon and grapevine the tendrils are modified STEMS, as they develop from axillary buds, so always check which plant the question names. (2) Leaves are modified into spines in cacti for defence, while the thorns of Citrus and Bougainvillea are modified stems. (3) In onion and garlic the leaves become fleshy and store food.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 5: Morphology of Flowering Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_09",
+      "subject": "Zoology",
+      "topic": "Human Reproduction",
+      "question": "A woman has a regular 28-day menstrual cycle, and her menstruation began on 2 January. Ovulation is most likely to take place around:",
+      "options": [
+        "8 January",
+        "22 January",
+        "29 January",
+        "15 January"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first day of menstruation is counted as day 1. In a 28-day cycle ovulation takes place on about day 14, and day 14 counted from 2 January is 15 January. Also worth knowing: (1) It is brought on by the LH surge, the rapid rise of LH to its highest level in the middle of the cycle. (2) Counting 14 days forward and choosing 16 January is the usual slip, since 2 January itself is day 1. (3) If the egg is not fertilised, the corpus luteum degenerates, progesterone falls and the next menstruation would begin on about 30 January.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 2: Human Reproduction",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270102_en_10",
+      "subject": "Zoology",
+      "topic": "Chemical Coordination and Integration",
+      "question": "Which of the following hormones enters its target cell and acts through an intracellular receptor?",
+      "options": [
+        "Follicle stimulating hormone",
+        "Glucagon",
+        "Estradiol",
+        "Adrenaline"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Estradiol is a steroid. Being soluble in lipids, it crosses the cell membrane, binds to a receptor inside the cell and the hormone-receptor complex then regulates gene expression. Also worth knowing: (1) Peptide and protein hormones such as FSH and glucagon, and catecholamines such as adrenaline, cannot cross the membrane. They bind to receptors on the surface and act through second messengers such as cyclic AMP, IP₃ and Ca²⁺. (2) Thyroid hormones, though made from an amino acid, also act through intracellular receptors. (3) Steroid hormones act slowly but for longer, because new proteins have to be made.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 19: Chemical Coordination and Integration",
+      "language": "en"
+    }
+  ]
+}
