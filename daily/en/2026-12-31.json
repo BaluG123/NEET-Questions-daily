@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-31",
+  "language": "en",
+  "title": "Daily Dose — 31 Dec 2026",
+  "questions": [
+    {
+      "id": "daily_20261231_en_01",
+      "subject": "Physics",
+      "topic": "Rotational Motion",
+      "question": "A solid cylinder rolls without slipping down an inclined plane that makes an angle of 30° with the horizontal. The acceleration of its centre of mass is:",
+      "options": [
+        "g/2",
+        "g/3",
+        "5g/14",
+        "g/4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For a body rolling without slipping down an incline, a = g sin θ/(1 + I/MR²). For a solid cylinder I = MR²/2, so a = (g/2)/(3/2) = g/3. Also worth knowing: (1) g/2 is the acceleration of a block sliding down the same incline without friction. A rolling body is slower because part of the energy goes into spinning it. (2) The acceleration depends only on the shape, not on the mass or the radius: on this incline a solid sphere has 5g/14 and a ring has g/4. (3) Static friction supplies the torque that makes the cylinder turn, yet it does no work as long as there is no slipping, so mechanical energy is conserved. (4) The smallest coefficient of friction that lets a solid cylinder roll without slipping is (tan θ)/3, which is about 0.19 here.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 6: System of Particles and Rotational Motion",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_02",
+      "subject": "Physics",
+      "topic": "Current Electricity",
+      "question": "A cell sends a current of 2 A through an external resistance of 2 Ω, and a current of 1 A when this is replaced by 5 Ω. The internal resistance of the cell is:",
+      "options": [
+        "0.5 Ω",
+        "2 Ω",
+        "3 Ω",
+        "1 Ω"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The emf is the same in both cases, so E = 2(2 + r) = 1(5 + r). This gives 4 + 2r = 5 + r, and so r = 1 Ω. Also worth knowing: (1) Putting r back gives E = 2 × 3 = 6 V, which is often the second part of this question. (2) The terminal voltage is 4 V with the 2 Ω resistor and 5 V with the 5 Ω resistor: the larger the current, the larger the voltage lost inside the cell. (3) If the terminal voltage V is plotted against the current I, the graph is a straight line whose slope is −r and whose intercept on the V-axis is E. (4) This cell would give the greatest power to an external resistance equal to its own internal resistance, 1 Ω, and that power would be E²/4r = 9 W.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 3: Current Electricity",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_03",
+      "subject": "Physics",
+      "topic": "Units and Measurements",
+      "question": "If force (F), velocity (V) and time (T) are chosen as the base quantities, the dimensional formula of pressure is:",
+      "options": [
+        "[F V⁻² T⁻²]",
+        "[F V⁻¹ T⁻¹]",
+        "[F V T]",
+        "[F V⁻¹ T]"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pressure is force per unit area. In this system a length is velocity × time, so an area is V²T². Therefore pressure = F/(V²T²) = [F V⁻² T⁻²]. Also worth knowing: (1) [F V⁻¹ T⁻¹] is force divided by one length, which is surface tension. (2) [F V T] is force multiplied by a length, which is work or energy. (3) [F V⁻¹ T] is force divided by acceleration, which is mass; an earlier medical entrance paper (AIPMT) asked for this one directly. (4) The quick method is always the same: first write length, mass or acceleration in terms of the new base quantities, then substitute them in the definition of the quantity you need. There is no need to solve three equations for the powers.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 1: Units and Measurements",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_04",
+      "subject": "Chemistry",
+      "topic": "Coordination Compounds",
+      "question": "The spin-only magnetic moments of [Fe(H₂O)₆]³⁺ and [Fe(CN)₆]³⁻ are respectively (atomic number of Fe = 26):",
+      "options": [
+        "1.73 BM and 5.92 BM",
+        "5.92 BM and 5.92 BM",
+        "5.92 BM and 1.73 BM",
+        "4.90 BM and 0 BM"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both complexes contain Fe³⁺, a d⁵ ion. Water is a weak field ligand, so all five electrons stay unpaired and μ = √(5 × 7) = 5.92 BM. Cyanide is a strong field ligand that forces pairing, leaving one unpaired electron, so μ = √(1 × 3) = 1.73 BM. Also worth knowing: (1) 4.90 BM and 0 BM belong to the corresponding Fe²⁺ (d⁶) complexes, [Fe(H₂O)₆]²⁺ and [Fe(CN)₆]⁴⁻, so always work out the oxidation state first. (2) In valence bond language the aqua complex is outer orbital, sp³d², and the cyanido complex is inner orbital, d²sp³. (3) In crystal field language Δ₀ is smaller than the pairing energy with water and larger than it with cyanide. (4) A quick check: 1, 2, 3, 4 and 5 unpaired electrons give 1.73, 2.83, 3.87, 4.90 and 5.92 BM.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 5: Coordination Compounds",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_05",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "question": "At a certain temperature the vapour pressures of pure liquids A and B are 150 mm Hg and 50 mm Hg. An ideal solution is made by mixing 1 mol of A with 3 mol of B. The mole fraction of A in the vapour above it is:",
+      "options": [
+        "0.25",
+        "0.50",
+        "0.75",
+        "0.33"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the liquid x(A) = 1/4 and x(B) = 3/4. By Raoult's law p(A) = 0.25 × 150 = 37.5 mm Hg and p(B) = 0.75 × 50 = 37.5 mm Hg, 75 mm Hg in all. So the mole fraction of A in the vapour = 37.5/75 = 0.50. Also worth knowing: (1) 0.25 is the composition of the LIQUID. The vapour is always richer in the more volatile component, here A. (2) 0.75 comes from comparing the two pure vapour pressures, 150/200, and forgetting the composition of the solution. (3) The total pressure of an ideal solution must lie between the two pure values; 75 mm Hg lies between 50 and 150, a useful check. (4) This enrichment of the vapour at every step is what makes fractional distillation work.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 1: Solutions",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_06",
+      "subject": "Chemistry",
+      "topic": "Hydrocarbons",
+      "question": "An alkyne X of formula C₄H₆ gives a white precipitate with ammoniacal silver nitrate. On warming with dilute H₂SO₄ and HgSO₄, X gives Y. Y is:",
+      "options": [
+        "Butanal",
+        "Butan-2-ol",
+        "Butanoic acid",
+        "Butan-2-one"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A white precipitate with ammoniacal silver nitrate shows a hydrogen on a triply bonded carbon, so X is the terminal alkyne but-1-yne, CH₃CH₂C≡CH. Water adds according to Markovnikov's rule to give an enol, which at once changes into the ketone CH₃CH₂COCH₃, butan-2-one. Also worth knowing: (1) But-2-yne, the other alkyne with this formula, also gives butan-2-one on hydration, so it is the silver nitrate test that fixes the position of the triple bond. (2) Ethyne is the only alkyne that gives an aldehyde, ethanal, in this reaction. (3) The hydrogen is acidic because the carbon holding it is sp hybridised and has 50% s character. (4) Y contains the CH₃CO– group, so it gives the iodoform test but does not reduce Tollens' reagent.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 9: Hydrocarbons",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_07",
+      "subject": "Botany",
+      "topic": "Photosynthesis in Higher Plants",
+      "question": "How many molecules of ATP and NADPH are used in the Calvin cycle of a C₃ plant to make one molecule of glucose?",
+      "options": [
+        "18 ATP and 12 NADPH",
+        "3 ATP and 2 NADPH",
+        "30 ATP and 12 NADPH",
+        "12 ATP and 18 NADPH"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each turn of the Calvin cycle fixes one CO₂ and uses 3 ATP and 2 NADPH. Glucose has six carbon atoms, so six turns are needed: 6 × 3 = 18 ATP and 6 × 2 = 12 NADPH. Also worth knowing: (1) 3 ATP and 2 NADPH is the need for ONE CO₂, so read carefully whether the question says per CO₂ or per glucose. (2) A C₄ plant spends 2 extra ATP per CO₂ to regenerate PEP, so it needs 30 ATP and 12 NADPH for one glucose. (3) Of the 3 ATP used per CO₂, two are spent in the reduction step and one in regenerating RuBP. (4) The cycle needs more ATP than NADPH, and cyclic photophosphorylation, which makes only ATP, probably helps to meet this difference.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 11: Photosynthesis in Higher Plants",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_08",
+      "subject": "Botany",
+      "topic": "The Living World",
+      "question": "Which of the following is the correct way to write the scientific name of potato according to the rules of binomial nomenclature?",
+      "options": [
+        "solanum Tuberosum",
+        "Solanum Tuberosum",
+        "Solanum tuberosum",
+        "solanum tuberosum"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In a biological name the first word is the genus and begins with a capital letter, and the second word is the specific epithet and begins with a small letter. So the correct form is Solanum tuberosum. Also worth knowing: (1) The name is printed in italics. When written by hand, the two words are underlined separately to show their Latin origin. (2) The name of the author may follow in short form, as in Mangifera indica Linn., which shows that Linnaeus first described the species. (3) Names are in Latin or made Latin-like whatever their origin, so that they are the same everywhere in the world. (4) Brinjal (Solanum melongena) shares the genus Solanum with potato, which tells you at once that the two plants are close relatives.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 1: The Living World",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_09",
+      "subject": "Zoology",
+      "topic": "Breathing and Exchange of Gases",
+      "question": "A person has a tidal volume of 500 mL, an inspiratory reserve volume of 2800 mL, an expiratory reserve volume of 1000 mL and a residual volume of 1200 mL. The functional residual capacity and the vital capacity are respectively:",
+      "options": [
+        "1200 mL and 5500 mL",
+        "2200 mL and 4300 mL",
+        "3300 mL and 4300 mL",
+        "2200 mL and 5500 mL"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Functional residual capacity is the air left after a normal expiration: ERV + RV = 1000 + 1200 = 2200 mL. Vital capacity is the largest volume that can be breathed out after a forced inspiration: TV + IRV + ERV = 500 + 2800 + 1000 = 4300 mL. Also worth knowing: (1) Residual volume is never part of the vital capacity, because that air cannot be breathed out at all. (2) Adding the residual volume to the vital capacity gives the total lung capacity, 5500 mL here. (3) 3300 mL is the inspiratory capacity, TV + IRV. (4) A spirometer measures only air that moves in or out, so it cannot give the residual volume, nor the functional residual capacity and total lung capacity that depend on it.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 14: Breathing and Exchange of Gases",
+      "language": "en"
+    },
+    {
+      "id": "daily_20261231_en_10",
+      "subject": "Zoology",
+      "topic": "Locomotion and Movement",
+      "question": "Rapid spasms (wild contractions) in the muscles caused by a low level of calcium ions in the body fluid are called:",
+      "options": [
+        "Myasthenia gravis",
+        "Muscular dystrophy",
+        "Gout",
+        "Tetany"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When the calcium ion level of the body fluid falls, nerves and muscles become too easily excited and the muscles go into rapid spasms. This disorder is tetany. Also worth knowing: (1) Parathyroid hormone raises the calcium level of the blood, so too little of this hormone can bring on tetany, a link that joins two chapters. (2) Myasthenia gravis is an autoimmune disorder that affects the neuromuscular junction and leads to fatigue, weakening and paralysis of skeletal muscles. (3) Muscular dystrophy is the progressive degeneration of skeletal muscle, mostly because of a genetic disorder, and gout is the inflammation of joints by uric acid crystals. (4) Do not confuse tetany with tetanus, which is an infection caused by the bacterium Clostridium tetani.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 17: Locomotion and Movement",
+      "language": "en"
+    }
+  ]
+}

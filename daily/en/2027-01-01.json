@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-01",
+  "language": "en",
+  "title": "Daily Dose — 1 Jan 2027",
+  "questions": [
+    {
+      "id": "daily_20270101_en_01",
+      "subject": "Physics",
+      "topic": "Moving Charges and Magnetism",
+      "question": "Two long straight parallel wires, 12 cm apart, carry currents of 2 A and 4 A in the same direction. The magnetic field is zero at a point between them whose distance from the 2 A wire is:",
+      "options": [
+        "6 cm",
+        "8 cm",
+        "4 cm",
+        "12 cm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Between two wires carrying currents in the same direction, the two magnetic fields point in opposite directions, so they can cancel. If the point is x cm from the 2 A wire, 2/x = 4/(12 − x), which gives 24 − 2x = 4x and x = 4 cm. Also worth knowing: (1) 8 cm is the distance from the OTHER wire. The null point always lies nearer the wire with the smaller current. (2) The midpoint, 6 cm, would be the answer only if the two currents were equal. (3) If the currents were in opposite directions, the null point would lie outside, 12 cm from the 2 A wire on the side away from the 4 A wire. (4) These wires attract each other, with a force per metre of μ₀I₁I₂/2πd ≈ 1.3 × 10⁻⁵ N.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 4: Moving Charges and Magnetism",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_02",
+      "subject": "Physics",
+      "topic": "Work, Energy and Power",
+      "question": "A bullet enters a fixed wooden block and its speed falls to one third of the original value after it has gone 4 cm into the wood. If the resistance of the wood is constant, the further distance it travels before stopping is:",
+      "options": [
+        "0.5 cm",
+        "2 cm",
+        "1 cm",
+        "4 cm"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Kinetic energy depends on v², so at one third of the speed only 1/9 of the energy is left: 8/9 of it was used up in the first 4 cm. With a constant resisting force, the energy lost is proportional to the distance. The remaining 1/9 is therefore used up in 4/8 = 0.5 cm. Also worth knowing: (1) 2 cm is the trap: it assumes that the SPEED falls evenly with distance, but it is the kinetic energy that does. (2) The whole depth is 4.5 cm, made up of nine equal parts of energy, eight used first and one left. (3) The equation v² = u² − 2as gives the same result, since a constant force means a constant retardation. (4) Notice that neither the mass nor the actual speed of the bullet is needed.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 11, Chapter 5: Work, Energy and Power",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_03",
+      "subject": "Physics",
+      "topic": "Dual Nature of Radiation and Matter",
+      "question": "Photons of energy 4.5 eV falling on a metal eject photoelectrons of maximum kinetic energy 2.5 eV. If light with photons of energy 3.5 eV and twice the intensity is used instead, the stopping potential will be:",
+      "options": [
+        "2.5 V",
+        "3.0 V",
+        "3.5 V",
+        "1.5 V"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Work function = 4.5 − 2.5 = 2.0 eV. With 3.5 eV photons the maximum kinetic energy is 3.5 − 2.0 = 1.5 eV, so the stopping potential is 1.5 V. Also worth knowing: (1) Doubling the intensity doubles the number of photons, and so the photocurrent, but it does nothing to the energy of each electron. 3.0 V is the trap for those who double the answer. (2) The stopping potential in volts has the same number as the maximum kinetic energy in electron volts, which saves a conversion. (3) The threshold wavelength of this metal is 1240/2.0 = 620 nm; light of longer wavelength ejects no electrons, however bright it is. (4) A graph of stopping potential against frequency is a straight line of slope h/e, the same for every metal.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Physics Class 12, Chapter 11: Dual Nature of Radiation and Matter",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_04",
+      "subject": "Chemistry",
+      "topic": "Electrochemistry",
+      "question": "The limiting molar conductivities of HCl, NaCl and CH₃COONa are 426, 126 and 91 S cm² mol⁻¹ respectively. If the molar conductivity of an acetic acid solution is 19.55 S cm² mol⁻¹, its degree of dissociation is:",
+      "options": [
+        "0.038",
+        "0.050",
+        "0.155",
+        "0.215"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By Kohlrausch's law, Λ°m(CH₃COOH) = Λ°m(HCl) + Λ°m(CH₃COONa) − Λ°m(NaCl) = 426 + 91 − 126 = 391 S cm² mol⁻¹. Degree of dissociation α = Λm/Λ°m = 19.55/391 = 0.050, or 5%. Also worth knowing: (1) 0.038 comes from adding 426 and 91 and forgetting to subtract the value for NaCl. (2) This roundabout method is needed because the limiting value for a weak electrolyte cannot be found by extending its graph to zero concentration; the curve rises too steeply there. (3) Once α is known, the dissociation constant follows from Ka = cα²/(1 − α), the usual next part of the question. (4) On dilution α and Λm of acetic acid increase, while its conductivity κ falls because there are fewer ions in each cm³.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 2: Electrochemistry",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_05",
+      "subject": "Chemistry",
+      "topic": "Structure of Atom",
+      "question": "If a₀ is the radius of the first Bohr orbit of hydrogen, the de Broglie wavelength of the electron in the third orbit is:",
+      "options": [
+        "2πa₀",
+        "18πa₀",
+        "6πa₀",
+        "9πa₀"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The radius of the third orbit is 3²a₀ = 9a₀, so its circumference is 18πa₀. An allowed orbit holds a whole number of waves equal to n, so 3λ = 18πa₀ and λ = 6πa₀. Also worth knowing: (1) 18πa₀ is the whole circumference, which contains three waves, not one. (2) In general λ = 2πn a₀ for hydrogen, so the wavelength grows in simple proportion to n: 2πa₀ in the first orbit, 4πa₀ in the second and so on. (3) With a₀ = 52.9 pm this wavelength is about 1 nm, far larger than the atom in its ground state. (4) The condition 2πr = nλ is the same as Bohr's rule mvr = nh/2π, so de Broglie's idea explains why only certain orbits are allowed.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 11, Chapter 2: Structure of Atom",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_06",
+      "subject": "Chemistry",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "question": "A compound C₅H₁₀O does not reduce Tollens' reagent, gives a yellow precipitate with I₂ and NaOH, and forms n-pentane on Clemmensen reduction. The compound is:",
+      "options": [
+        "Pentan-2-one",
+        "Pentan-3-one",
+        "Pentanal",
+        "3-Methylbutan-2-one"
+      ],
+      "correctAnswer": 0,
+      "explanation": "No reaction with Tollens' reagent rules out an aldehyde. The yellow precipitate is iodoform, which shows a CH₃CO– group. Reduction to n-pentane shows that the carbon chain is not branched. Only pentan-2-one, CH₃COCH₂CH₂CH₃, fits all three facts. Also worth knowing: (1) Pentan-3-one is a ketone with a straight chain, but it has no CH₃CO– group and so fails the iodoform test. (2) 3-Methylbutan-2-one passes the first two tests; only the last one removes it, because it would give 2-methylbutane. (3) In the iodoform reaction pentan-2-one loses one carbon and becomes the sodium salt of butanoic acid. (4) Clemmensen reduction uses zinc amalgam and concentrated HCl and turns C=O into CH₂; Wolff-Kishner reduction does the same job in a basic medium.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Chemistry Class 12, Chapter 8: Aldehydes, Ketones and Carboxylic Acids",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_07",
+      "subject": "Botany",
+      "topic": "Cell Cycle and Cell Division",
+      "question": "The male gamete of a plant contains 8 pg of DNA. The amount of DNA in a root tip cell of the same plant at the G₂ phase is:",
+      "options": [
+        "16 pg",
+        "32 pg",
+        "8 pg",
+        "64 pg"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A gamete is haploid and has the 1C amount, 8 pg. A root tip cell is diploid, so in G₁ it has 2C = 16 pg. DNA is doubled in the S phase, so in G₂ the cell has 4C = 32 pg. Also worth knowing: (1) 16 pg is the G₁ value and the usual wrong answer, so always note the phase the question mentions. (2) The chromosome number does not change in the S phase: the cell is 2n in both G₁ and G₂, but in G₂ each chromosome has two sister chromatids. (3) After mitosis each daughter cell is back to 16 pg. (4) In a cell going through meiosis the amount falls in two steps, from 32 pg to 16 pg after meiosis I and to 8 pg after meiosis II, the value we began with.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 10: Cell Cycle and Cell Division",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_08",
+      "subject": "Botany",
+      "topic": "Plant Growth and Development",
+      "question": "The chemical 2,4-D, widely used to kill dicotyledonous weeds, is a synthetic:",
+      "options": [
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid",
+        "Auxin"
+      ],
+      "correctAnswer": 3,
+      "explanation": "2,4-D (2,4-dichlorophenoxyacetic acid) is a synthetic auxin. It kills broad-leaved dicot weeds but does not affect mature monocot plants, so it can be used in wheat fields and on lawns. Also worth knowing: (1) IAA and IBA are natural auxins found in plants, while NAA and 2,4-D are synthetic ones. (2) Auxins help stem cuttings to form roots, and they prevent the early fall of leaves and fruits. (3) They also bring about parthenocarpy, the formation of fruit without fertilisation, for example in tomatoes. (4) Auxin from the growing tip suppresses the side buds, which is called apical dominance. Cutting the tips of tea plants and hedges removes this control and makes them bushy.",
+      "difficulty": "Easy",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 13: Plant Growth and Development",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_09",
+      "subject": "Zoology",
+      "topic": "Excretory Products and their Elimination",
+      "question": "When blood flow to the atria of the heart increases, a factor is released from the atrial walls. This factor:",
+      "options": [
+        "Constricts blood vessels and raises blood pressure",
+        "Increases water reabsorption in the collecting duct",
+        "Dilates blood vessels and lowers blood pressure",
+        "Makes the adrenal cortex release aldosterone"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The factor is Atrial Natriuretic Factor (ANF). It causes vasodilation, that is, it widens the blood vessels, and so lowers the blood pressure. In this way it acts as a check on the renin-angiotensin mechanism. Also worth knowing: (1) The renin-angiotensin mechanism works the other way: a fall in glomerular blood pressure or flow makes the JG cells release renin, which leads to the formation of angiotensin II. (2) Angiotensin II is a powerful vasoconstrictor and also makes the adrenal cortex release aldosterone. (3) Aldosterone causes reabsorption of Na⁺ and water from the distal parts of the tubule, which raises blood pressure and GFR. (4) ADH increases water reabsorption and can also constrict blood vessels, so it too tends to raise the blood pressure.",
+      "difficulty": "Hard",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 11, Chapter 16: Excretory Products and their Elimination",
+      "language": "en"
+    },
+    {
+      "id": "daily_20270101_en_10",
+      "subject": "Zoology",
+      "topic": "Evolution",
+      "question": "Fossils discovered in Java in 1891 belonged to a human ancestor with a brain size of about 900 cc. It was:",
+      "options": [
+        "Homo erectus",
+        "Homo habilis",
+        "Neanderthal man",
+        "Australopithecus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Java fossils of 1891 revealed Homo erectus, who lived about 1.5 million years ago, had a brain of around 900 cc and probably ate meat. Also worth knowing: (1) Homo habilis came earlier, had a smaller brain of 650 to 800 cc and probably did not eat meat. (2) Neanderthal man had a brain of about 1400 cc, lived in near east and central Asia between 1,00,000 and 40,000 years ago, used hides to protect the body and buried the dead. (3) Australopithecines lived in the grasslands of East Africa about 2 million years ago; they hunted with stone weapons but essentially ate fruit. (4) Questions often ask for the order of brain size, so remember it as a rising list: Homo habilis, Homo erectus, then Neanderthal man.",
+      "difficulty": "Medium",
+      "isNCERTBased": true,
+      "ncertReference": "Biology Class 12, Chapter 6: Evolution",
+      "language": "en"
+    }
+  ]
+}
